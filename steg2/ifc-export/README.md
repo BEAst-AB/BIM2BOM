@@ -40,7 +40,7 @@ Exporten görs med **Revits egen IFC-export** (Revit 2026) från `BIMRAM - Gener
 | Manufacturer, ProductName | `Manufacturer`, `Model` | Ja |
 | MMI | `MMI` (projektparameter) | Ja |
 | LotNumberID | `LotNumberID` (projektparameter) | Ja |
-| `type name id`, `BSAB 96` | `Type Mark`, `Keynote` | Ja. Övergångsnamn för steg 1-transformern |
+| `type name id`, `BSAB 96` | `Type Mark`, `Keynote` | Ja. Övergångsnamn för steg 1-transformern. Transformern v2.2 läser `TypeID` och `BSABe` och upprepar inte aliasen. De kan tas bort vid nästa export |
 | **AuthoringToolID** | Revits ElementId | Ingen parameter. Revits export skriver ElementId i `IfcElement.Tag`, och IDS:en kontrollerar `Tag` |
 
 `IFCParameterTemplate.ImportPropertySetupFromFile` läste inte in `BIP-steg2.txt` (0 psets i varken UTF-8, UTF-16 eller ANSI). Mallen byggdes därför med `AddPropertyMappingInfo`. Exporten använder ändå den klassiska filen (se iterationslogg), så mallens mappning är bara ett komplement för den som exporterar från dialogen.
@@ -74,6 +74,8 @@ En export tar cirka 6 minuter (RBP startar Revit, öppnar modellen och exportera
 4. exporterar IFC4 RV från vyn `Export - Hus 2` med `BIP-steg2.txt` via named options, vilket ger `…_klassisk.ifc`. `--variants mall,klassisk` exporterar även via mallen.
 
 Resultatet hamnar i `iterationer/<name>/` tillsammans med `result.json`. Mät det sedan med `iterate.py`.
+
+**Blockerat 2026-11-03:** efter en Revit-uppdatering (26.4.10.51 → 26.5.10.38, tilläggen återaktiverades 2026-11-02 14:31) startar RBP:s IronPython-värd inte. `BatchRvt.exe` ger `System.ArgumentException: Type doesn't have a method with a given name and signature` vid Revit-start, före taskskriptet, och ett felfönster hänger processen. Iteration 004 gjordes i 26.4.10.51 och gäller. Nästa export kräver en RBP-version som stöder Revit 2026.5, eller Revit 26.4. Ett försök att ta bort övergångsaliasen `type name id` och `BSAB 96` ur exporten (iteration 005) kunde därför inte verifieras och är återställt.
 
 ## Export med RTV Xporter Pro
 

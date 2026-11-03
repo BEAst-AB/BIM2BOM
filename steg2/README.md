@@ -50,6 +50,8 @@ Testfallen körs mot SBUF-modellen **Kv. Exemplet, Hus 2 (A-40-V-02, IFC4)** och
 
 **Status 2026-11-02:** IFC-exporten är löst ([ifc-export](ifc-export/README.md), iteration 004). Revit 2026 körs via RBP med MMI, LotNumberID och `BIP-steg2.txt`. Alla 1 237 testfallsobjekt får full BIP, IDS:en är grön och exporten ger 1 237 Catalogue-rader i 26 inköpspaket.
 
+**Status 2026-11-03:** transformern (XSLT v2.2) ger en komplett Catalogue per testfall, 394 + 565 + 132 + 146 rader, med AuthoringToolId från `Tag`. Lokala kontroller och Peppols validator (T19) är gröna. Meddelandekedjan Order → Despatch Advice återstår. Se [pipeline](pipeline/README.md).
+
 **Ursprungliga gap mot SBUF-modellen** (detaljer i [SBUF-modell.md §4](testfall/SBUF-modell.md#4-gap-som-blockerar-testfallen-gäller-alla-tf)):
 - Modellen saknar `BIP.MMI`. Transformerns filter `MMI ≥ 375` ger därför en **tom Catalogue**.
 - `BIM2BOM.ids` använder andra BIP-namn än modellen. Alla objekt fallerar.
@@ -121,6 +123,7 @@ Testfallen körs mot SBUF-modellen **Kv. Exemplet, Hus 2 (A-40-V-02, IFC4)** och
 steg2/
 ├── README.md                ← detta dokument
 ├── ifc-export/              ← IFC-exportkonfiguration (BIP-pset, shared parameters, IDS) + iterationer
+├── pipeline/                ← IFC → Catalogue per testfall (run_pipeline.py, check_catalogue.py)
 ├── scripts/
 │   └── testfall_scope.py    ← tar ut objekt i scope per TF ur A-40-V-02 (IFC4)
 └── testfall/
