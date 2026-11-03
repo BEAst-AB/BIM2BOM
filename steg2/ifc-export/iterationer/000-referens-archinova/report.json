@@ -1,0 +1,247 @@
+{
+ "name": "000-referens-archinova",
+ "config": {
+  "psets_sha256": "820d6fc9a64ee8f62f8384a7c45cc7cbc8bc0666fcdaa5ef88c1489a849421d4",
+  "ids_sha256": "4fd616289afbf97b38c621cbe32712fe92b4f57707cd6223debb4d3c273d0f89"
+ },
+ "source": {
+  "ifc": "C:\\Users\\JonatanJacobsson\\Downloads\\A-40-V-02 - IFC4.ifc",
+  "sha256": "1ef8d889e11beaefdc8985877d3852d05facb4f0f225c6d4d7fe44797d66ce9e",
+  "header": "IFC4, Autodesk Revit 2025 (ENU) 2025"
+ },
+ "elements": 6812,
+ "elements_bip": 6398,
+ "elements_multi_bip": 0,
+ "coverage": {
+  "TF1-fonster-MTO": {
+   "objects": 394,
+   "found": 394,
+   "tag": 394,
+   "filled": {
+    "TypeID": 394,
+    "TypeDescription": 394,
+    "BSABe": 394,
+    "BSABwr": 394,
+    "StatusConstruction": 394,
+    "StoreyName": 394,
+    "Appartment": 194,
+    "Material": 196
+   }
+  },
+  "TF2-vagg-nedbruten-MTS": {
+   "objects": 565,
+   "found": 565,
+   "tag": 565,
+   "filled": {
+    "TypeID": 565,
+    "TypeDescription": 565,
+    "BSABe": 565,
+    "BSABwr": 565,
+    "StatusConstruction": 565,
+    "StoreyName": 565,
+    "Appartment": 556
+   }
+  },
+  "TF3-vaggelement-MTO": {
+   "objects": 132,
+   "found": 132,
+   "tag": 132,
+   "filled": {
+    "TypeID": 132,
+    "TypeDescription": 132,
+    "BSABe": 132,
+    "BSABwr": 132,
+    "StatusConstruction": 132,
+    "StoreyName": 132,
+    "Appartment": 67
+   }
+  },
+  "TF4-prefab-ETO": {
+   "objects": 146,
+   "found": 146,
+   "tag": 146,
+   "filled": {
+    "TypeID": 146,
+    "TypeDescription": 146,
+    "BSABe": 146,
+    "BSABwr": 146,
+    "StatusConstruction": 146,
+    "StoreyName": 146,
+    "Appartment": 112,
+    "FireRating": 112
+   }
+  }
+ },
+ "ids": [
+  {
+   "spec": "TF1 Fönster – BIP grund",
+   "applicable": 198,
+   "failed": 198,
+   "failing_requirements": {
+    "LotNumberID": 198,
+    "MMI": 198
+   }
+  },
+  {
+   "spec": "TF1 Fönster – ID-kontrakt",
+   "applicable": 198,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF1 Droppbleck – BIP grund",
+   "applicable": 196,
+   "failed": 196,
+   "failing_requirements": {
+    "LotNumberID": 196,
+    "MMI": 196
+   }
+  },
+  {
+   "spec": "TF1 Droppbleck – ID-kontrakt",
+   "applicable": 196,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF2 Innervägg – BIP grund",
+   "applicable": 565,
+   "failed": 565,
+   "failing_requirements": {
+    "LotNumberID": 565,
+    "MMI": 565
+   }
+  },
+  {
+   "spec": "TF2 Innervägg – ID-kontrakt",
+   "applicable": 565,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF3 Ytterväggselement – BIP grund",
+   "applicable": 85,
+   "failed": 85,
+   "failing_requirements": {
+    "LotNumberID": 85,
+    "MMI": 85
+   }
+  },
+  {
+   "spec": "TF3 Ytterväggselement – ID-kontrakt",
+   "applicable": 85,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF3 Tilläggsisolering – BIP grund",
+   "applicable": 47,
+   "failed": 47,
+   "failing_requirements": {
+    "LotNumberID": 47,
+    "MMI": 47
+   }
+  },
+  {
+   "spec": "TF3 Tilläggsisolering – ID-kontrakt",
+   "applicable": 47,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF4 Stominnervägg – BIP grund",
+   "applicable": 112,
+   "failed": 112,
+   "failing_requirements": {
+    "LotNumberID": 112,
+    "MMI": 112
+   }
+  },
+  {
+   "spec": "TF4 Stominnervägg – ID-kontrakt",
+   "applicable": 112,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF4 Pelare – BIP grund",
+   "applicable": 15,
+   "failed": 15,
+   "failing_requirements": {
+    "LotNumberID": 15,
+    "MMI": 15
+   }
+  },
+  {
+   "spec": "TF4 Pelare – ID-kontrakt",
+   "applicable": 15,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF4 Bjälklag – BIP grund",
+   "applicable": 19,
+   "failed": 19,
+   "failing_requirements": {
+    "LotNumberID": 19,
+    "MMI": 19
+   }
+  },
+  {
+   "spec": "TF4 Bjälklag – ID-kontrakt",
+   "applicable": 19,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF1 Fönster – utvändigt",
+   "applicable": 198,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF3 Ytterväggselement – bärande och utvändig",
+   "applicable": 85,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF4 Stominnervägg – brandklass",
+   "applicable": 112,
+   "failed": 0,
+   "failing_requirements": {}
+  }
+ ],
+ "ref_elements": 6812,
+ "compare": {
+  "TypeID": {
+   "lika": 1237
+  },
+  "TypeDescription": {
+   "lika": 1237
+  },
+  "BSABe": {
+   "lika": 1237
+  },
+  "BSABwr": {
+   "lika": 1237
+  },
+  "StatusConstruction": {
+   "lika": 1237
+  },
+  "StoreyName": {
+   "lika": 1237
+  },
+  "Appartment": {
+   "lika": 929
+  },
+  "Material": {
+   "lika": 196
+  },
+  "FireRating": {
+   "lika": 112
+  }
+ },
+ "compare_examples": {},
+ "catalogue": {}
+}

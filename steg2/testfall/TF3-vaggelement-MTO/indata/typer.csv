@@ -1,0 +1,3 @@
+﻿TypeID;IfcClass;TypeName;BSABe;BSABwr;Antal;Area_m2;NetVolume_m3;Layers
+ISO01;IfcCovering;Basic Wall:YV - 200 mm Tilläggsisolering;27.C;IBE.2;47;1556.4;0.0;
+YVB01;IfcWall;Basic Wall:YVB - 200 mm Betong;27.C;GSC.51;85;1214.2;246.88;

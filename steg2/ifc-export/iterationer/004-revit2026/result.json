@@ -1,0 +1,48 @@
+{
+  "exports": {
+    "klassisk": {
+      "path": "C:\\Users\\JonatanJacobsson\\Byggstyrning\\BIMRAM - General\\BIM2BOM\\.claude\\worktrees\\forbered-steg-2-rapporter-3c5153\\steg2\\ifc-export\\iterationer\\004-revit2026\\A-40-V-00_Hus2_klassisk.ifc", 
+      "returned": true, 
+      "size": 52525203
+    }, 
+    "mall": {
+      "path": "C:\\Users\\JonatanJacobsson\\Byggstyrning\\BIMRAM - General\\BIM2BOM\\.claude\\worktrees\\forbered-steg-2-rapporter-3c5153\\steg2\\ifc-export\\iterationer\\004-revit2026\\A-40-V-00_Hus2_mall.ifc", 
+      "returned": true, 
+      "size": 47249360
+    }
+  }, 
+  "parameters": {
+    "bound": {
+      "LotNumberID": true, 
+      "MMI": true
+    }, 
+    "categories": 125
+  }, 
+  "revit": "26.4.10.51", 
+  "rvt": "C:\\Users\\JonatanJacobsson\\AppData\\Local\\Temp\\claude\\C--Users-JonatanJacobsson-Byggstyrning-BIMRAM---General-BIM2BOM--claude-worktrees-forbered-steg-2-rapporter-3c5153\\854b0f97-f7e0-490d-be60-e0e6c46b20de\\scratchpad\\rbp-004\\A-40-V-00.rvt", 
+  "template": {
+    "in_session": "<In-Session Setup>", 
+    "mappings": [
+      "TypeID", 
+      "TypeDescription", 
+      "BSABe", 
+      "BSABwr", 
+      "StatusConstruction", 
+      "StoreyName", 
+      "Appartment", 
+      "Material", 
+      "FireRating", 
+      "Manufacturer", 
+      "ProductName", 
+      "MMI", 
+      "LotNumberID", 
+      "type name id", 
+      "BSAB 96"
+    ], 
+    "name": "Export - Hus 2"
+  }, 
+  "values": {
+    "missing": [], 
+    "set": 1237
+  }
+}
