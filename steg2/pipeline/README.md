@@ -51,7 +51,32 @@ Första valideringen gav 1 237 fel, ett per rad: `PEPPOL-T19-R012` (varje artike
 
 Övergångsaliasen finns kvar i `BIP-steg2.txt`. Att ta bort dem ur exporten är inte gjort, se [ifc-export](../ifc-export/README.md).
 
+## Meddelandekedjan (T01, T76, T16)
+
+```bash
+python steg2/pipeline/make_messages.py --tf TF1-fonster-MTO --lot TF1-FONSTER-P11
+```
+
+Ett inköpspaket (LotNumberID) blir en Order. Pilotpaketet `TF1-FONSTER-P11` har 72 rader. Filerna hamnar i `testfall/TF1-fonster-MTO/xml/meddelanden/TF1-FONSTER-P11/`. Parter, org.nummer (Luhn-giltiga platshållare), leveransadress, datum och GTIN är påhittade (G13).
+
+**Peppols validator 2026-11-03: Order 3.4 (T01), Order Response 3.2 (T76) och Despatch Advice 3.2 (T16) är alla VALID.** Första körningen gav fel som rättades:
+
+| Meddelande | Fel | Åtgärd |
+|---|---|---|
+| Alla | `PEPPOL-COMMON-R049`, svenskt org.nummer måste ha giltig kontrollsiffra | Luhn-giltiga platshållare |
+| Order | Varning `T01-R002` om giltighetstid | `ValidityPeriod/EndDate` |
+| Order Response | `T76-B00801`, felaktig svarskod | `AP` i stället för 29 |
+| Order Response | `T76-R008`, AP får inte ha orderrader | Svaret är bara rubrik. Avvikelser skulle ge `CA` med rader |
+| Order Response | `PartyName`, `PostalAddress` och `Item/Description` ryms inte i modellen | Borttagna |
+| Despatch Advice | `DespatchAdviceTypeCode`, `PartyName` och `Item/Description` ryms inte | Borttagna |
+
+**Vad ID-kontraktet visar:**
+- **Order:** `CDEGuid` och `AuthoringToolId` kan bäras som `AdditionalItemProperty` på orderraden.
+- **Despatch Advice:** samma egenskaper, `ItemInstance/LotIdentification` (LotNumberID) och GTIN (schemeID 0160) godkänns på följesedelsraden.
+- **Order Response:** bär ingen `AdditionalItemProperty` och ingen GTIN. Kopplingen till modellen är orderradens nummer via `OrderLineReference/LineID`. Förslag till AP1: använd GlobalId som orderradens ID, så att nyckeln följer hela kedjan.
+
+Lokalt: de 72 GlobalId i Order och Despatch Advice är identiska, i samma ordning, och motsvarar katalogens rader för paketet.
+
 ## Kvar
 
-- Meddelandekedjan Order, Order Response och Despatch Advice för TF1
 - `OrderableUnit` per make-process (G11), parter och projektinformation i rubriken (G13)
