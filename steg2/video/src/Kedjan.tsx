@@ -1134,6 +1134,69 @@ const DespatchScene = () => (
   />
 );
 
+// återskrivningen (processkartan 2.19) steg för steg: vad som finns och vad som saknas
+const WRITE_BACK: { who: number; title: string; text: string; built: boolean | "key" }[] = [
+  {
+    who: 2,
+    title: "Följesedeln tas emot",
+    text: `T16 är VALID och bär CDEGuid, AuthoringToolId, GTIN och ${LOT} på rad ${d.despatch.lineId}.`,
+    built: true,
+  },
+  {
+    who: 2,
+    title: "Inköpssystemet skickar leveransdatan till CDE",
+    text: "Saknas: inget API och inget format är bestämt för flödet inköp → CDE.",
+    built: false,
+  },
+  {
+    who: 1,
+    title: "CDE hittar objektet",
+    text: `Nyckeln finns: DespatchLine CDEGuid = IfcWindow GlobalId ${d.guid}. Matchningen är inte byggd.`,
+    built: "key",
+  },
+  {
+    who: 1,
+    title: "CDE skriver produktdata på objektet",
+    text: "Saknas: egenskaper för GTIN, leveransdatum, LotNumberID och deklarerat Uw, t.ex. i Pset BIP (förslag, inte överenskommet).",
+    built: false,
+  },
+  {
+    who: 0,
+    title: "Projektören får in datan i BIM-modellen",
+    text: `Nyckeln finns: AuthoringToolId ${d.ifc.tag} = element-ID i Revit. Import eller plugin saknas.`,
+    built: "key",
+  },
+];
+
+const WriteBack = () => (
+  <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+    <Rise delay={24}>
+      <div style={{ fontSize: 24, fontWeight: 700 }}>Återskrivningen steg för steg</div>
+    </Rise>
+    {WRITE_BACK.map((s, i) => {
+      const mark = s.built === true ? { sign: "✓", color: C.ok, label: "finns" } : s.built === "key" ? { sign: "◐", color: C.lot, label: "nyckel finns" } : { sign: "✕", color: C.warn, label: "saknas" };
+      return (
+        <Rise key={s.title} delay={36 + i * 22}>
+          <div style={{ display: "flex", gap: 16, alignItems: "flex-start", background: C.panel, border: `1.5px ${s.built === true ? "solid" : "dashed"} ${C.line}`, borderRadius: RADIUS, padding: "10px 16px" }}>
+            <div style={{ width: 34, fontSize: 30, fontWeight: 700, color: mark.color === C.lot ? "#ca8a04" : mark.color, textAlign: "center", lineHeight: "34px" }}>{mark.sign}</div>
+            <div style={{ flex: 1 }}>
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
+                <span style={{ fontSize: 22, fontWeight: 700 }}>
+                  {i + 1}. {s.title}
+                </span>
+                <span style={{ fontSize: 16, color: ACTOR[s.who] }}>
+                  {Object.keys(WHO)[s.who]} · {mark.label}
+                </span>
+              </div>
+              <div style={{ fontSize: 19, color: "#374151", marginTop: 2 }}>{s.text}</div>
+            </div>
+          </div>
+        </Rise>
+      );
+    })}
+  </div>
+);
+
 const TwinScene = () => (
   <StepLayout
     heading="Tillbaka till modellen"
@@ -1148,16 +1211,13 @@ const TwinScene = () => (
             { label: "Levererat", value: d.despatch.date },
           ]}
         />
-        <Note delay={70} color={C.muted}>
-          Följesedeln bär både GlobalId och AuthoringToolId, så produktdata kan skrivas tillbaka 1:1 till IFC och BIM-modellen. Återskrivningen är inte byggd ännu.
+        <Note delay={70} color={C.warn}>
+          <b>Ej byggt</b> betyder att kedjan stannar vid följesedeln. Nycklarna finns hela vägen, men inget skickar leveransdatan vidare till CDE eller BIM-modellen. Stegen till höger visar vad
+          som finns och vad som saknas.
         </Note>
       </>
     }
-    right={
-      <div style={{ display: "flex", justifyContent: "center" }}>
-        <WindowDrawing scale={0.28} />
-      </div>
-    }
+    right={<WriteBack />}
   />
 );
 
@@ -1227,6 +1287,271 @@ const Matrix = () => {
   );
 };
 
+// ---------------------------------------------------------------- fönstrets data efter hela kedjan
+
+const stepProp = (name: string) => stepValue(new RegExp(`'${name}',\\$,IFC\\w+\\('([^']*)'`));
+const perimeter = mm(stepValue(/'Perimeter','',\$,([\d.]+),/));
+const LOT_ROW = d.lots.find((l) => l.lot === LOT);
+
+type Row = { label: string; value: string; hl?: boolean; ok?: boolean; warn?: boolean };
+type Card = { who: number; src: string; title: string; rows?: Row[]; sketch?: boolean; mbom?: boolean };
+
+const SHEET: Card[][] = [
+  [
+    {
+      who: 0,
+      src: "IFC4",
+      title: "Identitet",
+      rows: [
+        { label: "GlobalId", value: d.guid, hl: true },
+        { label: "AuthoringToolId", value: d.ifc.tag, hl: true },
+        { label: "IFC-klass", value: `${d.ifc.class} .WINDOW.` },
+        { label: "Revit-typ", value: d.ifc.typeName },
+      ],
+    },
+    {
+      who: 0,
+      src: "IFC4 · Pset BIP",
+      title: "Klassning och placering",
+      rows: [
+        { label: "TypeID", value: d.ifc.typeId },
+        { label: "Beskrivning", value: stepProp("TypeDescription") },
+        { label: "BSAB · AMA", value: `${d.ifc.bsab} · ${d.ifc.bsabwr}` },
+        { label: "Status · MMI", value: `${stepProp("StatusConstruction")} · ${stepProp("MMI")}` },
+        { label: "Placering", value: `${d.ifc.storey} · lgh ${d.ifc.apartment}` },
+      ],
+    },
+    {
+      who: 0,
+      src: "IFC4 · Qto",
+      title: "Mått",
+      rows: [
+        { label: "Bredd × höjd", value: `${mm(d.ifc.width)} × ${mm(d.ifc.height)} mm` },
+        { label: "Overall", value: `${overallW} × ${overallH} mm` },
+        { label: "Area", value: `${Number(d.ifc.area).toFixed(2).replace(".", ",")} m²` },
+        { label: "Omkrets", value: `${kr(perimeter)} mm` },
+      ],
+    },
+    {
+      who: 0,
+      src: "TB 11.1 (42.DB)",
+      title: "Projektörens krav",
+      rows: [
+        { label: "Uw", value: "≤ 0,9 W/m²K" },
+        { label: "Material", value: "trä, utv. aluminium" },
+        { label: "Standard", value: "SS-EN 14351-1" },
+        { label: "Beslag", value: "säkerhetsbeslag" },
+      ],
+    },
+  ],
+  [
+    {
+      who: 1,
+      src: "eBOM · T19",
+      title: "eBOM till inköp",
+      rows: [
+        { label: "Catalogue", value: d.catalogue.id },
+        { label: "Radens ID", value: "= GlobalId" },
+        { label: "Rader", value: `${d.catalogue.lines} (MMI ≥ 375)` },
+        { label: "Validering", value: "VALID", ok: true },
+      ],
+    },
+    {
+      who: 2,
+      src: "Inköpssystem",
+      title: "Inköpspaket",
+      rows: [
+        { label: "LotNumberID", value: LOT, hl: true },
+        { label: "I paketet", value: `${LOT_ROW?.windows} fönster, ${LOT_ROW?.drip} bleck` },
+        { label: "Köparens tillägg", value: "+ droppbleck DPB02" },
+        { label: "Leverantör", value: "fönstertillverkare (MTO)" },
+      ],
+    },
+    {
+      who: 2,
+      src: "Catalogue Response · T58",
+      title: "Accept",
+      sketch: true,
+      rows: [
+        { label: "ID", value: `CR-${QUOTE_ID}` },
+        { label: "Svarskod", value: "AP (accepterad)", ok: true },
+      ],
+    },
+    {
+      who: 2,
+      src: "Order · T01",
+      title: "Order",
+      rows: [
+        { label: "Order-ID", value: d.order.id, hl: true },
+        { label: "Orderrad", value: `${d.order.lineId} av ${d.order.lines}`, hl: true },
+        { label: "Antal", value: `${d.order.quantity} ${d.order.unit} (styck)` },
+        { label: "Leveransdatum", value: d.order.delivery },
+        { label: "Validering", value: "VALID", ok: true },
+      ],
+    },
+  ],
+  [
+    {
+      who: 3,
+      src: "Offert · T19",
+      title: "Offert",
+      sketch: true,
+      rows: [
+        { label: "Offert-ID", value: QUOTE_ID, hl: true },
+        { label: "GTIN (0160)", value: d.despatch.gtin, hl: true },
+        { label: "Uw", value: "0,8 W/m²K (krav ≤ 0,9)", ok: true },
+        { label: "Pris", value: `${PRICE_TOTAL} kr/st`, ok: true },
+      ],
+    },
+    { who: 3, src: "Säljsystem · 4.14", title: "mBOM med recept", sketch: true, mbom: true },
+  ],
+  [
+    {
+      who: 3,
+      src: "Order Response · T76",
+      title: "Ordersvar",
+      rows: [
+        { label: "ID", value: d.orderResponse.id },
+        { label: "Svarskod", value: `${d.orderResponse.code} (accepterad)`, ok: true },
+        { label: "Orderrader", value: "inga i AP-svar", warn: true },
+        { label: "CDEGuid", value: "bärs inte", warn: true },
+        { label: "Validering", value: "VALID", ok: true },
+      ],
+    },
+    {
+      who: 3,
+      src: "Despatch Advice · T16",
+      title: "Följesedel",
+      rows: [
+        { label: "ID", value: d.despatch.id },
+        { label: "Rad", value: `${d.despatch.lineId} → orderrad ${d.despatch.orderLineRef}`, hl: true },
+        { label: "GTIN (0160)", value: d.despatch.gtin, hl: true },
+        { label: "LotNumberID", value: d.despatch.lot, hl: true },
+        { label: "Levererat", value: d.despatch.date },
+        { label: "Validering", value: "VALID", ok: true },
+      ],
+    },
+    {
+      who: 1,
+      src: "Produktdata · 2.19",
+      title: "Tillbaka till modellen",
+      rows: [
+        { label: "Nyckel", value: "GlobalId + Tag, finns", ok: true },
+        { label: "Ska skrivas", value: "GTIN, lot, datum, Uw" },
+        { label: "Inköp → CDE", value: "saknas: API, format", warn: true },
+        { label: "Match i CDE", value: "ej byggd", warn: true },
+        { label: "Pset för data", value: "saknas: förslag BIP", warn: true },
+        { label: "CDE → Revit", value: "saknas: import", warn: true },
+      ],
+    },
+  ],
+];
+
+const SheetRow: React.FC<{ r: Row }> = ({ r }) => (
+  <div style={{ display: "flex", alignItems: "baseline", padding: "4px 0", borderBottom: `1px dashed ${C.line}` }}>
+    <div style={{ width: 152, flexShrink: 0, fontSize: 17, color: C.muted }}>{r.label}</div>
+    <div
+      style={{
+        fontFamily: MONO,
+        fontSize: 18,
+        minWidth: 0,
+        color: r.warn ? C.warn : r.ok ? C.ok : C.text,
+        fontWeight: r.hl || r.ok ? 600 : 400,
+        background: r.hl ? ID_HL : undefined,
+        padding: r.hl ? "0 5px" : undefined,
+        borderRadius: 4,
+      }}
+    >
+      {r.value}
+    </div>
+  </div>
+);
+
+const MbomRows = () => (
+  <div>
+    <div style={{ fontSize: 19, padding: "3px 0 5px", borderBottom: `1px solid ${C.line}` }}>
+      <b>
+        {d.ifc.typeId} · {mm(d.ifc.width)} × {mm(d.ifc.height)}
+      </b>
+      <span style={{ fontFamily: MONO, fontSize: 16, color: C.muted }}> · samma GlobalId</span>
+    </div>
+    {MBOM_CHILDREN.map((c) => (
+      <div key={c.id} style={{ padding: "4px 0 4px 16px", borderBottom: `1px dashed ${C.line}` }}>
+        <div style={{ display: "flex", justifyContent: "space-between", fontSize: 19 }}>
+          <span>{c.name}</span>
+          <span style={{ fontFamily: MONO }}>{kr(c.price)} kr</span>
+        </div>
+        <div style={{ fontFamily: MONO, fontSize: 16, color: C.muted }}>
+          <span style={{ background: ID_HL, color: C.text, padding: "0 4px", borderRadius: 3 }}>{c.id}</span> · {c.qty}
+        </div>
+      </div>
+    ))}
+    <div style={{ display: "flex", justifyContent: "space-between", fontSize: 20, fontWeight: 700, paddingTop: 6 }}>
+      <span>Summa per fönster</span>
+      <span style={{ fontFamily: MONO, color: C.ok }}>{PRICE_TOTAL} kr</span>
+    </div>
+  </div>
+);
+
+const SheetCard: React.FC<{ c: Card; delay: number }> = ({ c, delay }) => (
+  <Rise delay={delay}>
+    <div
+      style={{
+        position: "relative",
+        background: "#ffffff",
+        border: `1.5px ${c.sketch ? "dashed" : "solid"} ${C.line}`,
+        borderRadius: RADIUS,
+        padding: "10px 12px 10px 18px",
+      }}
+    >
+      <div style={{ position: "absolute", left: 4, top: 8, bottom: 8, width: 5, borderRadius: 3, background: ACTOR[c.who] }} />
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: 2 }}>
+        <span style={{ fontSize: 23, fontWeight: 700 }}>{c.title}</span>
+        <span style={{ fontSize: 15, color: ACTOR[c.who] }}>
+          {c.src}
+          {c.sketch ? " · skiss" : ""}
+        </span>
+      </div>
+      {c.mbom ? <MbomRows /> : c.rows!.map((r) => <SheetRow key={r.label} r={r} />)}
+    </div>
+  </Rise>
+);
+
+const DataSheet = () => (
+  <AbsoluteFill style={{ padding: "30px 50px" }}>
+    <Rise>
+      <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between" }}>
+        <div style={{ fontSize: 46, fontWeight: 700 }}>Allt fönstret har samlat på vägen</div>
+        <div style={{ fontSize: 20, display: "flex", gap: 22 }}>
+          {Object.entries(WHO).map(([name, k]) => (
+            <span key={name} style={{ color: ACTOR[k] }}>
+              ■ {name}
+            </span>
+          ))}
+        </div>
+      </div>
+      <div style={{ fontSize: 22, color: C.muted, marginTop: 2 }}>
+        {d.ifc.typeId} · 2-luft {d.ifc.typeName.toLowerCase()} · {d.ifc.storey}, lgh {d.ifc.apartment} ·{" "}
+        <span style={{ fontFamily: MONO, color: C.text, background: ID_HL, padding: "0 6px", borderRadius: 4 }}>{d.guid}</span>
+      </div>
+    </Rise>
+    <div style={{ display: "grid", gridTemplateColumns: "repeat(4, minmax(0, 1fr))", gap: 16, marginTop: 18, alignItems: "start" }}>
+      {SHEET.map((col, i) => (
+        <div key={i} style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+          {col.map((c, j) => (
+            <SheetCard key={c.title} c={c} delay={14 + i * 14 + j * 8} />
+          ))}
+        </div>
+      ))}
+    </div>
+    <Rise delay={90} style={{ position: "absolute", left: 50, right: 50, bottom: 26 }}>
+      <div style={{ fontSize: 19, color: C.muted }}>
+        Streckad ram = skiss: offert, mBOM och accept finns inte genererade i testfallet än, och recept och priser är exempel. Gult = ID som binder ihop raderna.
+      </div>
+    </Rise>
+  </AbsoluteFill>
+);
+
 // ---------------------------------------------------------------- tidslinje
 
 const OVERVIEW_LEN = 30 + COLS.length * OVERVIEW_SPACING + 90;
@@ -1244,8 +1569,9 @@ const SCENES: { node: React.ReactNode; len: number; map?: MapProps; sound?: MapP
   { node: <OrderScene />, len: 13 * S, map: { active: COL.Order, hopLen: 40 } },
   { node: <OrsScene />, len: 12 * S, map: { active: COL.Ordersvar, hopLen: 40 } },
   { node: <DespatchScene />, len: 13 * S, map: { active: COL["Följesedel"], hopLen: 40 } },
-  { node: <TwinScene />, len: 9 * S, map: { active: COL.Produktdata } },
+  { node: <TwinScene />, len: 18 * S, map: { active: COL.Produktdata } },
   { node: <Matrix />, len: 13 * S },
+  { node: <DataSheet />, len: 20 * S },
 ];
 export const TOTAL_FRAMES = SCENES.reduce((s, x) => s + x.len, 0);
 const SCENE_STARTS = SCENES.map((_, i) => SCENES.slice(0, i).reduce((s, x) => s + x.len, 0));
@@ -1268,7 +1594,7 @@ const MapFade: React.FC<{ children: React.ReactNode; first: boolean; last: boole
 // ---------------------------------------------------------------- ljud (public/audio, från make_audio.py)
 
 type Cue = { at: number; file: string; volume: number };
-const MATRIX_START = SCENE_STARTS[SCENES.length - 1];
+const MATRIX_START = SCENE_STARTS[SCENES.length - 2];
 const CUES: Cue[] = [
   ...SCENE_STARTS.slice(1).map((at) => ({ at: at - 6, file: "scene", volume: 0.25 })),
   // utskick och ankomst för varje meddelande som rör sig på kartan
