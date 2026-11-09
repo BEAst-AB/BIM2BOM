@@ -3,7 +3,10 @@
   "private": true,
   "scripts": {
     "data": "python extract_data.py",
+    "audio": "python make_audio.py",
+    "prestudio": "python make_audio.py",
     "studio": "remotion studio",
+    "prerender": "python make_audio.py",
     "render": "remotion render Kedjan out/kedjan-tf1.mp4",
     "still": "remotion still Kedjan out/still.png"
   },

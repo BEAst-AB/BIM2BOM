@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Sequence, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Audio, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { loadFont } from "@remotion/google-fonts/Inter";
 import data from "./data.json";
 
@@ -81,7 +81,7 @@ const LAYERS = [
 ];
 const LANE_H = 72;
 const GAP = 28;
-const LABEL_W = 250;
+const LABEL_W = 300;
 const MAP_LEFT = 50;
 const MAP_RIGHT = 1870;
 const laneTop = (i: number) => 14 + i * (LANE_H + GAP);
@@ -110,7 +110,15 @@ const BOX_W = COL_W - 14;
 const BOX_H = 48;
 const colX = (i: number) => MAP_LEFT + LABEL_W + COL_W * (i + 0.5);
 
-const LaneMap: React.FC<{ active?: number; lane?: number; play?: boolean; start?: number; hopLen?: number; spacing?: number }> = ({
+type MapProps = { active?: number; lane?: number; play?: boolean; start?: number; hopLen?: number; spacing?: number };
+// när kolumn i skickas och når fram (frame inom scenen); används av kartan och av ljudet
+const mapTiming = ({ active = -1, play, start = 12, hopLen = 30, spacing = 60 }: MapProps) => {
+  const send = (i: number) => (play ? start + i * spacing : i === active ? start : -1);
+  const arrive = (i: number) => send(i) + Math.max(COLS[i].path.length - 1, 1) * hopLen;
+  return { send, arrive };
+};
+
+const LaneMap: React.FC<MapProps> = ({
   active = -1,
   lane = -1,
   play,
@@ -119,14 +127,11 @@ const LaneMap: React.FC<{ active?: number; lane?: number; play?: boolean; start?
   spacing = 60,
 }) => {
   const frame = useCurrentFrame();
+  const { send, arrive } = mapTiming({ active, play, start, hopLen, spacing });
+  const arrival = (i: number) => arrive(i);
   const progress = (i: number) => {
-    const hops = COLS[i].path.length - 1;
-    const len = Math.max(hops, 1);
-    if (play) {
-      const s = start + i * spacing;
-      return interpolate(frame, [s, s + len * hopLen], [0, len], clamp);
-    }
-    if (i === active) return interpolate(frame, [start, start + len * hopLen], [0, len], clamp);
+    const len = Math.max(COLS[i].path.length - 1, 1);
+    if (play || i === active) return interpolate(frame, [send(i), arrive(i)], [0, len], clamp);
     return i < active ? len : 0;
   };
   return (
@@ -161,6 +166,8 @@ const LaneMap: React.FC<{ active?: number; lane?: number; play?: boolean; start?
         const y0 = laneMid(c.path[0]);
         const yEnd = laneMid(c.path[hops]);
         const down = yEnd > y0;
+        // pilspetsen möter kuvertets kant; kuvertet landar mitt i mottagarens bana
+        const tipY = yEnd + (down ? -17 : 17);
         const hot = c.reply ? C.ok : C.envelope;
         const seg = Math.min(Math.floor(t), Math.max(hops - 1, 0));
         const frac = t - seg;
@@ -171,14 +178,14 @@ const LaneMap: React.FC<{ active?: number; lane?: number; play?: boolean; start?
           <g key={c.doc}>
             {hops > 0 && (
               <>
-                <RLine x1={x} y1={y0} x2={x} y2={yEnd + (down ? -12 : 12)} seed={40 + i} stroke={C.line} strokeWidth={1.4} dash={[4, 6]} opacity={0.6} />
+                <RLine x1={x} y1={y0} x2={x} y2={tipY + (down ? -12 : 12)} seed={40 + i} stroke={C.line} strokeWidth={1.4} dash={[4, 6]} opacity={0.6} />
                 <clipPath id={clipId}>
                   <rect x={x - 20} y={Math.min(y0, ey)} width={40} height={Math.abs(ey - y0)} />
                 </clipPath>
                 <g clipPath={`url(#${clipId})`}>
-                  <RLine x1={x} y1={y0} x2={x} y2={yEnd + (down ? -12 : 12)} seed={60 + i} stroke={hot} strokeWidth={3.2} />
+                  <RLine x1={x} y1={y0} x2={x} y2={tipY + (down ? -12 : 12)} seed={60 + i} stroke={hot} strokeWidth={3.2} />
                 </g>
-                {t >= hops && <RArrowHead x={x} y={yEnd} down={down} color={hot} seed={80 + i} />}
+                {t >= hops && <RArrowHead x={x} y={tipY} down={down} color={hot} seed={80 + i} />}
                 {/* format på varje passage genom ett transaktionslager, ligger kvar */}
                 {c.path.slice(0, -1).map((from, h) => {
                   const o = interpolate(t, [h + 0.35, h + 0.65], [0, 1], clamp);
@@ -214,15 +221,20 @@ const LaneMap: React.FC<{ active?: number; lane?: number; play?: boolean; start?
                 {c.ref}
               </text>
             </g>
-            {/* kuvert i rörelse */}
-            {(isActive || play) && hops > 0 && t > 0 && t < hops && (
-              <g>
-                <RRect x={x - 62} y={ey - 17} w={124} h={34} seed={120 + i} fill={hot} stroke={hot} roughness={0.9} />
-                <text x={x} y={ey + 6} textAnchor="middle" fontSize={18} fontWeight={700} fill="#ffffff">
-                  ✉ {c.doc}
-                </text>
-              </g>
-            )}
+            {/* kuvert i rörelse; efter ankomst ligger det kvar vid pilspetsen i mottagarens bana */}
+            {hops > 0 && t > 0 && (isActive || play || t >= hops) && (() => {
+              const landed = t >= hops;
+              const cy = landed ? yEnd : ey;
+              const pop = landed && (isActive || play) ? 1 + 0.12 * Math.max(0, 1 - (frame - arrival(i)) / 8) : 1;
+              return (
+                <g transform={`translate(${x} ${cy}) scale(${pop})`}>
+                  <RRect x={-62} y={-17} w={124} h={34} seed={120 + i} fill={hot} stroke={hot} />
+                  <text x={0} y={6} textAnchor="middle" fontSize={c.doc.length > 9 ? 15 : 18} fontWeight={700} fill="#ffffff">
+                    ✉ {c.doc}
+                  </text>
+                </g>
+              );
+            })()}
           </g>
         );
       })}
@@ -644,6 +656,7 @@ const WindowHub: React.FC<{ start: number; spacing: number; hopLen: number }> = 
 };
 
 const OVERVIEW_SPACING = 62;
+const OVERVIEW_MAP: MapProps = { play: true, start: 30, spacing: OVERVIEW_SPACING, hopLen: 26 };
 const Overview = () => (
   <AbsoluteFill>
     <div style={{ padding: "28px 50px 6px" }}>
@@ -656,7 +669,7 @@ const Overview = () => (
         </div>
       </Rise>
     </div>
-    <LaneMap play hopLen={26} spacing={OVERVIEW_SPACING} start={30} />
+    <LaneMap {...OVERVIEW_MAP} />
     <WindowHub start={30} spacing={OVERVIEW_SPACING} hopLen={26} />
   </AbsoluteFill>
 );
@@ -1217,21 +1230,21 @@ const Matrix = () => {
 // ---------------------------------------------------------------- tidslinje
 
 const OVERVIEW_LEN = 30 + COLS.length * OVERVIEW_SPACING + 90;
-const SCENES: { node: React.ReactNode; len: number; map?: React.ReactNode }[] = [
+const SCENES: { node: React.ReactNode; len: number; map?: MapProps; sound?: MapProps }[] = [
   { node: <Title />, len: 5 * S },
-  { node: <Overview />, len: OVERVIEW_LEN },
-  { node: <WindowScene />, len: 11 * S, map: <LaneMap lane={0} /> },
-  { node: <IfcScene />, len: 13 * S, map: <LaneMap active={COL.IFC4} hopLen={45} /> },
-  { node: <EbomScene />, len: 12 * S, map: <LaneMap active={COL.eBOM} hopLen={40} /> },
-  { node: <LotScene />, len: 15 * S, map: <LaneMap active={COL.Paket} /> },
-  { node: <RequestScene />, len: 11 * S, map: <LaneMap active={COL["Förfrågan"]} hopLen={45} /> },
-  { node: <MbomScene />, len: 14 * S, map: <LaneMap active={COL.mBOM} /> },
-  { node: <QuoteScene />, len: 12 * S, map: <LaneMap active={COL.Offert} hopLen={45} /> },
-  { node: <AcceptScene />, len: 11 * S, map: <LaneMap active={COL.Accept} hopLen={45} /> },
-  { node: <OrderScene />, len: 13 * S, map: <LaneMap active={COL.Order} hopLen={40} /> },
-  { node: <OrsScene />, len: 12 * S, map: <LaneMap active={COL.Ordersvar} hopLen={40} /> },
-  { node: <DespatchScene />, len: 13 * S, map: <LaneMap active={COL["Följesedel"]} hopLen={40} /> },
-  { node: <TwinScene />, len: 9 * S, map: <LaneMap active={COL.Produktdata} /> },
+  { node: <Overview />, len: OVERVIEW_LEN, sound: OVERVIEW_MAP },
+  { node: <WindowScene />, len: 11 * S, map: { lane: 0 } },
+  { node: <IfcScene />, len: 13 * S, map: { active: COL.IFC4, hopLen: 45 } },
+  { node: <EbomScene />, len: 12 * S, map: { active: COL.eBOM, hopLen: 40 } },
+  { node: <LotScene />, len: 15 * S, map: { active: COL.Paket } },
+  { node: <RequestScene />, len: 11 * S, map: { active: COL["Förfrågan"], hopLen: 45 } },
+  { node: <MbomScene />, len: 14 * S, map: { active: COL.mBOM } },
+  { node: <QuoteScene />, len: 12 * S, map: { active: COL.Offert, hopLen: 45 } },
+  { node: <AcceptScene />, len: 11 * S, map: { active: COL.Accept, hopLen: 45 } },
+  { node: <OrderScene />, len: 13 * S, map: { active: COL.Order, hopLen: 40 } },
+  { node: <OrsScene />, len: 12 * S, map: { active: COL.Ordersvar, hopLen: 40 } },
+  { node: <DespatchScene />, len: 13 * S, map: { active: COL["Följesedel"], hopLen: 40 } },
+  { node: <TwinScene />, len: 9 * S, map: { active: COL.Produktdata } },
   { node: <Matrix />, len: 13 * S },
 ];
 export const TOTAL_FRAMES = SCENES.reduce((s, x) => s + x.len, 0);
@@ -1252,8 +1265,40 @@ const MapFade: React.FC<{ children: React.ReactNode; first: boolean; last: boole
   return <AbsoluteFill style={{ opacity: o }}>{children}</AbsoluteFill>;
 };
 
+// ---------------------------------------------------------------- ljud (public/audio, från make_audio.py)
+
+type Cue = { at: number; file: string; volume: number };
+const MATRIX_START = SCENE_STARTS[SCENES.length - 1];
+const CUES: Cue[] = [
+  ...SCENE_STARTS.slice(1).map((at) => ({ at: at - 6, file: "scene", volume: 0.25 })),
+  // utskick och ankomst för varje meddelande som rör sig på kartan
+  ...SCENES.flatMap((s, k) => {
+    const m = s.sound ?? s.map;
+    if (!m) return [];
+    const { send, arrive } = mapTiming(m);
+    return COLS.flatMap((c, i) => {
+      if (send(i) < 0) return [];
+      const at = SCENE_STARTS[k];
+      const land = { at: at + arrive(i), file: c.reply ? "reply" : "arrive", volume: c.reply ? 0.28 : 0.38 };
+      return c.path.length > 1 ? [{ at: at + send(i), file: "send", volume: 0.35 }, land] : [{ ...land, at: at + send(i) }];
+    });
+  }),
+  { at: MATRIX_START + 70, file: "valid", volume: 0.32 },
+];
+
+const Music = () => {
+  const fadeOut = (f: number) => interpolate(f, [TOTAL_FRAMES - 90, TOTAL_FRAMES], [1, 0], clamp);
+  return <Audio src={staticFile("audio/music.wav")} volume={(f) => 0.18 * fadeOut(f)} />;
+};
+
 export const Kedjan: React.FC = () => (
   <AbsoluteFill style={{ background: C.bg, color: C.text, fontFamily: FONT }}>
+    <Music />
+    {CUES.map((c, i) => (
+      <Sequence key={`cue-${i}`} from={c.at} durationInFrames={60}>
+        <Audio src={staticFile(`audio/${c.file}.wav`)} volume={c.volume} />
+      </Sequence>
+    ))}
     {SCENES.map((s, i) => (
       <Sequence key={i} from={SCENE_STARTS[i]} durationInFrames={s.len}>
         <SceneFade len={s.len}>{s.node}</SceneFade>
@@ -1263,7 +1308,7 @@ export const Kedjan: React.FC = () => (
       s.map ? (
         <Sequence key={`map-${i}`} from={SCENE_STARTS[i]} durationInFrames={s.len}>
           <MapFade first={i === MAP_FIRST} last={i === MAP_LAST} len={s.len}>
-            {s.map}
+            <LaneMap {...s.map} />
           </MapFade>
         </Sequence>
       ) : null,
