@@ -23,7 +23,7 @@ Kräver `lxml==6.0.2` (se AGENTS.md). Körningen tar under en minut.
 - bara `SE:BIP-koder` och `ORG:BEAst` som `listID`, ingen rad med MMI under 375
 - täckning mot `scope.csv`: inget saknas, inget utanför, och `AuthoringToolId` stämmer med ElementId i scope-filen (från Archinova-exporten, alltså en oberoende källa)
 
-Kontrollen är lokal och ersätter inte Peppols Schematron. Peppols validator körs med `POC-Leverables/validate_all.py` utan `--local`. Den skickar filen till `validator.logiq.no`, så kör den bara med användarens OK.
+Kontrollen är lokal och ersätter inte Peppols Schematron. Peppols validator körs med `POC-Leverables/validate_all.py` från grenen `steg1`, utan `--local`. Den skickar filen till `validator.logiq.no`, så kör den bara med användarens OK.
 
 ## Resultat (iteration 004, 2026-11-03)
 

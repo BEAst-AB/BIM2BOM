@@ -16,8 +16,8 @@ Mall för testfall som AP1 tar fram och lämnar över till AP2. Kopiera till `st
 
 ## 2. Indata
 
-- IFC-modell: `models/...`
-- IDS: `BIM2BOM.ids` (specifikationer: ...)
+- IFC-modell: `steg2/ifc-export/iterationer/NNN-*/...` (ignoreras av git)
+- IDS: `steg2/ifc-export/BIM2BOM-steg2.ids` (specifikationer: ...)
 - Objekt i scope (antal, IFC-klass, BIP.TypeID):
 
 ## 3. Flöde och meddelanden

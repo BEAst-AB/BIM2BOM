@@ -61,6 +61,8 @@ Testfallen körs mot SBUF-modellen **Kv. Exemplet, Hus 2 (A-40-V-02, IFC4)** och
 
 ## 2. Utgångsläge i repot (efter steg 1)
 
+Komponenterna i tabellen ligger på grenen `steg1`. På master finns bara XSLT:n i `peppol-transformer/` och `IfcConvert/` kvar.
+
 | Komponent | Finns | Saknas för steg 2 |
 |---|---|---|
 | `BIM2BOM.ids`, `BEAst-ifctester`, `BEAst-BIP-type-tester` | IDS och validering för väggar och dörrar (Pset BIP, MMI ≥ 375) | IDS-specifikationer för **fönster, väggelement och prefab**. Projektinformation (part, projektnr) enligt bilaga B. Anläggning (APx) |
@@ -77,7 +79,7 @@ Testfallen körs mot SBUF-modellen **Kv. Exemplet, Hus 2 (A-40-V-02, IFC4)** och
 
 ### 3.1 AP1: implementationsguiden (månad 1–4)
 
-1. **Kartlägga Peppols valideringsregler mot BIM2BOM.** Gå igenom Schematron-reglerna för Catalogue, Order, Order Response och Despatch Advice och dokumentera vilka som stöder och vilka som blockerar BIM2BOM-fälten (AdditionalItemProperty, ComponentRelatedItem, CDEGuid, AuthoringToolID, LotNumberID). Använd `POC-Leverables/validate_all.py` som grund och utöka den till fler dokumenttyper.
+1. **Kartlägga Peppols valideringsregler mot BIM2BOM.** Gå igenom Schematron-reglerna för Catalogue, Order, Order Response och Despatch Advice och dokumentera vilka som stöder och vilka som blockerar BIM2BOM-fälten (AdditionalItemProperty, ComponentRelatedItem, CDEGuid, AuthoringToolID, LotNumberID). Använd `POC-Leverables/validate_all.py` (grenen `steg1`) som grund och utöka den till fler dokumenttyper.
 2. **Fastställa ID-kontraktet.** Följande frågor står öppna i processkartan och ska avgöras i guiden:
    - AuthoringToolID (obligatoriskt, och även i `ItemSpecificationDocumentReference`, PEPPOL-T19-B19401) vs IFC GlobalId vs CDEGuid
    - IFCGuid i `AdditionalItemProperty` eller i `BuyersItemIdentification`
@@ -92,8 +94,8 @@ Testfallen körs mot SBUF-modellen **Kv. Exemplet, Hus 2 (A-40-V-02, IFC4)** och
 ### 3.2 AP2: verifiering (månad 4–8)
 
 1. **Nya meddelandetyper i pipelinen.** Gå från Catalogue till Order, därifrån till Order Response och sedan till Despatch Advice, med bevarade ID:n. Placering i repot: utöka `peppol-transformer/` eller skapa en ny `peppol-messages/`.
-2. **Referensmeddelanden per testfall** under `steg2/testfall/TFn/xml/`, validerade med `validate_all.py` (både extern validator och `--local`).
-3. **IDS per produktkategori.** Utöka `BIM2BOM.ids` med fönster, väggelement och prefab, och lägg till exempelmodeller i `models/`.
+2. **Referensmeddelanden per testfall** under `steg2/testfall/TFn/xml/`, validerade med `validate_all.py` från grenen `steg1` (både extern validator och `--local`).
+3. **IDS per produktkategori.** Utöka `BIM2BOM.ids` (grenen `steg1`) med fönster, väggelement och prefab, och lägg till exempelmodeller i `models/`. Steg 2 gör det i `steg2/ifc-export/BIM2BOM-steg2.ids`.
 4. **Jämförelse mellan krav och uppfyllnad.** Ett verktyg som för varje objekt (GlobalId) jämför kravställda BIP-värden från IFC och IDS med levererade egenskaper från Quote eller Despatch Advice. Resultatet blir en avvikelserapport.
 5. **Återskrivning till den digitala tvillingen.** Tillämpa produktdata 1:1 (GTIN, brandklass, leveransstatus och MMI) på IFC (IfcOpenShell) och Revit (pyRevit eller Interaxo). Utgå från det befintliga Python-skriptet för Revit-status. Revit-delen kan testas med pyRevit-MCP mot `A-40-V-00.rvt`.
 6. **Ändringsflöde.** Spela upp Catalogue UC2–UC4 (Update, Replace, Delete) samt BCF-ändringsförfrågan (processkartan 3.16f) i minst ett testfall.
