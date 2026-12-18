@@ -1,0 +1,129 @@
+{
+  "guid": "1DtzMD96H7lwdR7naakSYK",
+  "ifc": {
+    "class": "IfcWindow",
+    "tag": "3266994",
+    "typeId": "FO03",
+    "typeName": "16x14 Inåtgående",
+    "storey": "Plan 11",
+    "apartment": "2-1104",
+    "bsab": "42.DB",
+    "bsabwr": "NSC.11",
+    "width": "1580.0",
+    "height": "1680.0",
+    "area": "2.654"
+  },
+  "catalogue": {
+    "id": "SBUF-HUS2-TF1",
+    "lines": 394,
+    "lineId": "1DtzMD96H7lwdR7naakSYK",
+    "authoringToolId": "3266994",
+    "lot": "TF1-FONSTER-P11",
+    "sellersId": "FO03"
+  },
+  "order": {
+    "id": "ORD-TF1-FONSTER-P11",
+    "lines": 72,
+    "lineId": "51",
+    "quantity": "1",
+    "unit": "C62",
+    "delivery": "2026-12-01"
+  },
+  "orderResponse": {
+    "id": "ORS-TF1-FONSTER-P11",
+    "code": "AP"
+  },
+  "despatch": {
+    "id": "DES-TF1-FONSTER-P11-1",
+    "lines": 72,
+    "lineId": "51",
+    "orderLineRef": "51",
+    "gtin": "7359900005763",
+    "lot": "TF1-FONSTER-P11",
+    "date": "2026-12-01"
+  },
+  "lots": [
+    {
+      "lot": "TF1-FONSTER-P10",
+      "windows": 25,
+      "drip": 23
+    },
+    {
+      "lot": "TF1-FONSTER-P11",
+      "windows": 36,
+      "drip": 36
+    },
+    {
+      "lot": "TF1-FONSTER-P12",
+      "windows": 36,
+      "drip": 36
+    },
+    {
+      "lot": "TF1-FONSTER-P13",
+      "windows": 36,
+      "drip": 36
+    },
+    {
+      "lot": "TF1-FONSTER-P14",
+      "windows": 36,
+      "drip": 36
+    },
+    {
+      "lot": "TF1-FONSTER-P15",
+      "windows": 29,
+      "drip": 29
+    }
+  ],
+  "xml": {
+    "catalogueHeader": "<Catalogue>\n  <cbc:CustomizationID>urn:fdc:peppol.eu:poacc:trns:catalogue:3</cbc:CustomizationID>\n  <cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:catalogue_only:3</cbc:ProfileID>\n  <cbc:ID>SBUF-HUS2-TF1</cbc:ID>\n  <cbc:ActionCode>Add</cbc:ActionCode>\n  <cbc:Name>SBUF Hus 2 - TF1 Fönster (MTO)</cbc:Name>\n  <cbc:IssueDate>2026-11-02</cbc:IssueDate>\n  <cac:ValidityPeriod>\n    <cbc:StartDate>2026-11-02</cbc:StartDate>\n    <cbc:EndDate>2026-11-02</cbc:EndDate>\n  </cac:ValidityPeriod>\n  <cac:ReferencedContract>\n    <cbc:ID>CONTRACT-SBUF-HUS2-TF1</cbc:ID>\n  </cac:ReferencedContract>\n</Catalogue>",
+    "catalogue": "<cac:CatalogueLine>\n  <cbc:ID>1DtzMD96H7lwdR7naakSYK</cbc:ID>\n  <cbc:ActionCode>Add</cbc:ActionCode>\n  <cbc:OrderableIndicator>true</cbc:OrderableIndicator>\n  <cbc:OrderableUnit>MTR</cbc:OrderableUnit>\n  <cac:Item>\n    <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3266994</cbc:Name>\n    <cbc:Keyword>42.DB</cbc:Keyword>\n    <cac:BuyersItemIdentification>\n      <cbc:ID>FO03</cbc:ID>\n    </cac:BuyersItemIdentification>\n    <cac:SellersItemIdentification>\n      <cbc:ID>FO03</cbc:ID>\n    </cac:SellersItemIdentification>\n    <cac:AdditionalItemProperty>\n      <cbc:Name>CDEGuid</cbc:Name>\n      <cbc:Value>1DtzMD96H7lwdR7naakSYK</cbc:Value>\n    </cac:AdditionalItemProperty>\n    <cac:AdditionalItemProperty>\n      <cbc:Name>AuthoringToolId</cbc:Name>\n      <cbc:Value>3266994</cbc:Value>\n    </cac:AdditionalItemProperty>\n    <cac:ItemInstance>\n      <cac:LotIdentification>\n        <cbc:LotNumberID>TF1-FONSTER-P11</cbc:LotNumberID>\n      </cac:LotIdentification>\n    </cac:ItemInstance>\n  </cac:Item>\n</cac:CatalogueLine>\n  ",
+    "order": "<cac:LineItem>\n  <cbc:ID>51</cbc:ID>\n  <cbc:Quantity unitCode=\"C62\">1</cbc:Quantity>\n  <cac:Item>\n    <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3266994</cbc:Name>\n    <cac:BuyersItemIdentification>\n      <cbc:ID>FO03</cbc:ID>\n    </cac:BuyersItemIdentification>\n    <cac:SellersItemIdentification>\n      <cbc:ID>FO03</cbc:ID>\n    </cac:SellersItemIdentification>\n    <cac:AdditionalItemProperty>\n      <cbc:Name>CDEGuid</cbc:Name>\n      <cbc:Value>1DtzMD96H7lwdR7naakSYK</cbc:Value>\n    </cac:AdditionalItemProperty>\n    <cac:AdditionalItemProperty>\n      <cbc:Name>AuthoringToolId</cbc:Name>\n      <cbc:Value>3266994</cbc:Value>\n    </cac:AdditionalItemProperty>\n  </cac:Item>\n</cac:LineItem>\n  ",
+    "orderResponse": "<OrderResponse>\n  <cbc:CustomizationID>urn:fdc:peppol.eu:poacc:trns:order_response:3</cbc:CustomizationID>\n  <cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:ordering:3</cbc:ProfileID>\n  <cbc:ID>ORS-TF1-FONSTER-P11</cbc:ID>\n  <cbc:IssueDate>2026-11-03</cbc:IssueDate>\n  <cbc:OrderResponseCode>AP</cbc:OrderResponseCode>\n  <cbc:DocumentCurrencyCode>SEK</cbc:DocumentCurrencyCode>\n  <cac:OrderReference>\n    <cbc:ID>ORD-TF1-FONSTER-P11</cbc:ID>\n  </cac:OrderReference>\n</OrderResponse>",
+    "despatch": "<cac:DespatchLine>\n  <cbc:ID>51</cbc:ID>\n  <cbc:DeliveredQuantity unitCode=\"C62\">1</cbc:DeliveredQuantity>\n  <cac:OrderLineReference>\n    <cbc:LineID>51</cbc:LineID>\n  </cac:OrderLineReference>\n  <cac:Item>\n    <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3266994</cbc:Name>\n    <cac:BuyersItemIdentification>\n      <cbc:ID>FO03</cbc:ID>\n    </cac:BuyersItemIdentification>\n    <cac:SellersItemIdentification>\n      <cbc:ID>FO03</cbc:ID>\n    </cac:SellersItemIdentification>\n    <cac:StandardItemIdentification>\n      <cbc:ID schemeID=\"0160\">7359900005763</cbc:ID>\n    </cac:StandardItemIdentification>\n    <cac:AdditionalItemProperty>\n      <cbc:Name>CDEGuid</cbc:Name>\n      <cbc:Value>1DtzMD96H7lwdR7naakSYK</cbc:Value>\n    </cac:AdditionalItemProperty>\n    <cac:AdditionalItemProperty>\n      <cbc:Name>AuthoringToolId</cbc:Name>\n      <cbc:Value>3266994</cbc:Value>\n    </cac:AdditionalItemProperty>\n    <cac:ItemInstance>\n      <cac:LotIdentification>\n        <cbc:LotNumberID>TF1-FONSTER-P11</cbc:LotNumberID>\n      </cac:LotIdentification>\n    </cac:ItemInstance>\n  </cac:Item>\n</cac:DespatchLine>\n  "
+  },
+  "format": {
+    "catalogue": {
+      "root": "Catalogue",
+      "customization": "urn:fdc:peppol.eu:poacc:trns:catalogue:3",
+      "profile": "urn:fdc:peppol.eu:poacc:bis:catalogue_only:3"
+    },
+    "order": {
+      "root": "Order",
+      "customization": "urn:fdc:peppol.eu:poacc:trns:order:3",
+      "profile": "urn:fdc:peppol.eu:poacc:bis:ordering:3"
+    },
+    "orderResponse": {
+      "root": "OrderResponse",
+      "customization": "urn:fdc:peppol.eu:poacc:trns:order_response:3",
+      "profile": "urn:fdc:peppol.eu:poacc:bis:ordering:3"
+    },
+    "despatch": {
+      "root": "DespatchAdvice",
+      "customization": "urn:fdc:peppol.eu:poacc:trns:despatch_advice:3",
+      "profile": "urn:fdc:peppol.eu:poacc:bis:despatch_advice:3"
+    }
+  },
+  "step": {
+    "lines": [
+      "#74287=IFCWINDOW('1DtzMD96H7lwdR7naakSYK',#6,'ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3266994',$,$,#525903,#74283,'3266994',1710.0000000000075,1609.9999999999977,.WINDOW.,.NOTDEFINED.,$);",
+      "#74306=IFCPROPERTYSET('2Oqxkekx5a0ah$j6mi_zI5',#6,'BIP','',(#74295,#74296,#74297,#74298,#74299,#74300,#74301,#74302,#74303,#74304,#74305));",
+      "#74295=IFCPROPERTYSINGLEVALUE('TypeID',$,IFCLABEL('FO03'),$);",
+      "#74296=IFCPROPERTYSINGLEVALUE('TypeDescription',$,IFCTEXT('Fönster och fönsterdörrar'),$);",
+      "#74297=IFCPROPERTYSINGLEVALUE('BSABe',$,IFCLABEL('42.DB'),$);",
+      "#74298=IFCPROPERTYSINGLEVALUE('BSABwr',$,IFCLABEL('NSC.11'),$);",
+      "#74299=IFCPROPERTYSINGLEVALUE('StatusConstruction',$,IFCLABEL('Nytt'),$);",
+      "#74300=IFCPROPERTYSINGLEVALUE('StoreyName',$,IFCLABEL('Plan 11'),$);",
+      "#74301=IFCPROPERTYSINGLEVALUE('Appartment',$,IFCLABEL('2-1104'),$);",
+      "#74302=IFCPROPERTYSINGLEVALUE('MMI',$,IFCLABEL('375'),$);",
+      "#74303=IFCPROPERTYSINGLEVALUE('LotNumberID',$,IFCLABEL('TF1-FONSTER-P11'),$);",
+      "#74304=IFCPROPERTYSINGLEVALUE('type name id',$,IFCLABEL('FO03'),$);",
+      "#74305=IFCPROPERTYSINGLEVALUE('BSAB 96',$,IFCLABEL('42.DB'),$);",
+      "#74314=IFCELEMENTQUANTITY('2ddzdrTdyD6tQjhUfEhKFJ',#6,'Qto_WindowBaseQuantities',$,$,(#74310,#74311,#74312,#74313));",
+      "#74310=IFCQUANTITYLENGTH('Width','',$,1580.,$);",
+      "#74311=IFCQUANTITYLENGTH('Height','',$,1680.,$);",
+      "#74312=IFCQUANTITYLENGTH('Perimeter','',$,3859.9999999999991,$);",
+      "#74313=IFCQUANTITYAREA('Area','',$,2.6543999999999999,$);"
+    ],
+    "fileName": "FILE_NAME('A-40-V-00_Hus2_klassisk.ifc','2026-11-02T13:30:00+01:00',(''),(''),'ODA SDAI 25.12','Autodesk - Revit 26.4.10.51 (ENU) - 26.4.1.0','');"
+  }
+}

@@ -1,0 +1,14 @@
+﻿TypeID;IfcClass;TypeName;BSABe;BSABwr;Antal;Area_m2;NetVolume_m3;Layers
+DPB01;IfcCovering;ARC_Generic Models_Droppbleck:8M;45.B;JTJ.5221;46;8.0;0.0;
+DPB02;IfcCovering;ARC_Generic Models_Droppbleck:16M;45.B;JTJ.5221;140;48.4;0.0;
+DPB03;IfcCovering;ARC_Generic Models_Droppbleck:20M;45.B;JTJ.5221;7;3.0;0.0;
+DPB04;IfcCovering;ARC_Generic Models_Droppbleck:27M;45.B;JTJ.5221;3;1.7;0.0;
+FD01;IfcWindow;ARC_Window Door_Dubbel med omfattning (anpassningsbart djup):16x21 Fönsterdörr 1-luft Inåtgående;42.DB;NSC.11;25;84.9;0.0;
+FD02;IfcWindow;ARC_Window Door_Dubbel med omfattning (anpassningsbart djup):16x23 Fönsterdörr 1-luft Inåtgående;42.DB;NSC.11;2;7.4;0.0;
+FF01;IfcWindow;ARC_Windows_1-luft med omfattning (anpassningsbart djup):16x22 Fast;42.DB;NSC.11;1;3.6;0.0;
+FF02;IfcWindow;ARC_Windows_1-luft med omfattning (anpassningsbart djup):20x22 Fast;42.DB;NSC.11;7;31.1;0.0;
+FF03;IfcWindow;ARC_Windows_1-luft med omfattning (anpassningsbart djup):27x22 Fast;42.DB;NSC.11;3;18.0;0.0;
+FO01;IfcWindow;ARC_Windows_1-luft med omfattning (anpassningsbart djup):8x14 Inåtgående;42.DB;NSC.11;43;59.6;0.0;
+FO02;IfcWindow;ARC_Windows_1-luft med omfattning (anpassningsbart djup):8x16 Inåtgående;42.DB;NSC.11;3;4.2;0.0;
+FO03;IfcWindow;ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående;42.DB;NSC.11;105;278.7;0.0;
+FO04;IfcWindow;ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x16 Inåtgående;42.DB;NSC.11;9;23.9;0.0;

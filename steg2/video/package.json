@@ -1,0 +1,24 @@
+{
+  "name": "bim2bom-kedjan-video",
+  "private": true,
+  "scripts": {
+    "data": "python extract_data.py",
+    "audio": "python make_audio.py",
+    "prestudio": "python make_audio.py",
+    "studio": "remotion studio",
+    "prerender": "python make_audio.py",
+    "render": "remotion render Kedjan out/kedjan-tf1.mp4",
+    "still": "remotion still Kedjan out/still.png"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.540",
+    "@remotion/google-fonts": "4.0.540",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.540"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}

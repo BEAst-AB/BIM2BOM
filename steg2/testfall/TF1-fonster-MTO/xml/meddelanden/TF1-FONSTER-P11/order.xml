@@ -1,0 +1,1805 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Order xmlns="urn:oasis:names:specification:ubl:schema:xsd:Order-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+  <cbc:CustomizationID>urn:fdc:peppol.eu:poacc:trns:order:3</cbc:CustomizationID>
+  <cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:ordering:3</cbc:ProfileID>
+  <cbc:ID>ORD-TF1-FONSTER-P11</cbc:ID>
+  <cbc:IssueDate>2026-11-03</cbc:IssueDate>
+  <cbc:DocumentCurrencyCode>SEK</cbc:DocumentCurrencyCode>
+  <cac:ValidityPeriod>
+    <cbc:EndDate>2026-12-05</cbc:EndDate>
+  </cac:ValidityPeriod>
+  <cac:QuotationDocumentReference>
+    <cbc:ID>QUOTE-TF1-FONSTER-P11</cbc:ID>
+  </cac:QuotationDocumentReference>
+  <cac:Contract>
+    <cbc:ID>CONTRACT-SBUF-HUS2-TF1</cbc:ID>
+  </cac:Contract>
+  <cac:BuyerCustomerParty>
+    <cac:Party>
+      <cbc:EndpointID schemeID="0007">5560000001</cbc:EndpointID>
+      <cac:PartyIdentification>
+        <cbc:ID schemeID="0007">5560000001</cbc:ID>
+      </cac:PartyIdentification>
+      <cac:PartyName>
+        <cbc:Name>Köpare (placeholder)</cbc:Name>
+      </cac:PartyName>
+      <cac:PostalAddress>
+        <cbc:StreetName>Köparvägen 1</cbc:StreetName>
+        <cbc:CityName>Stockholm</cbc:CityName>
+        <cbc:PostalZone>11120</cbc:PostalZone>
+        <cac:Country>
+          <cbc:IdentificationCode>SE</cbc:IdentificationCode>
+        </cac:Country>
+      </cac:PostalAddress>
+      <cac:PartyLegalEntity>
+        <cbc:RegistrationName>Köpare (placeholder)</cbc:RegistrationName>
+      </cac:PartyLegalEntity>
+    </cac:Party>
+  </cac:BuyerCustomerParty>
+  <cac:SellerSupplierParty>
+    <cac:Party>
+      <cbc:EndpointID schemeID="0007">5560000019</cbc:EndpointID>
+      <cac:PartyIdentification>
+        <cbc:ID schemeID="0007">5560000019</cbc:ID>
+      </cac:PartyIdentification>
+      <cac:PartyName>
+        <cbc:Name>Leverantör (placeholder)</cbc:Name>
+      </cac:PartyName>
+      <cac:PostalAddress>
+        <cbc:StreetName>Fabriksgatan 2</cbc:StreetName>
+        <cbc:CityName>Nässjö</cbc:CityName>
+        <cbc:PostalZone>57131</cbc:PostalZone>
+        <cac:Country>
+          <cbc:IdentificationCode>SE</cbc:IdentificationCode>
+        </cac:Country>
+      </cac:PostalAddress>
+      <cac:PartyLegalEntity>
+        <cbc:RegistrationName>Leverantör (placeholder)</cbc:RegistrationName>
+      </cac:PartyLegalEntity>
+    </cac:Party>
+  </cac:SellerSupplierParty>
+  <cac:Delivery>
+    <cac:DeliveryLocation>
+      <cac:Address>
+        <cbc:StreetName>Kv. Exemplet Hus 2</cbc:StreetName>
+        <cbc:CityName>Göteborg</cbc:CityName>
+        <cbc:PostalZone>41101</cbc:PostalZone>
+        <cac:Country>
+          <cbc:IdentificationCode>SE</cbc:IdentificationCode>
+        </cac:Country>
+      </cac:Address>
+    </cac:DeliveryLocation>
+    <cac:RequestedDeliveryPeriod>
+      <cbc:StartDate>2026-12-01</cbc:StartDate>
+      <cbc:EndDate>2026-12-05</cbc:EndDate>
+    </cac:RequestedDeliveryPeriod>
+  </cac:Delivery>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>1</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:8M:4170287</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX30m</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4170287</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>2</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:8M:4170466</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX33z</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4170466</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>3</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:8M:4170525</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX342</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4170525</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>4</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:8M:4170576</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX35F</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4170576</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>5</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:8M:4170611</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX35i</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4170611</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>6</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:8M:4170644</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX36B</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4170644</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>7</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:8M:4170182</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3FP</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4170182</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>8</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:8M:4168178</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>3yYA44ea1B9wicN3jWJ_em</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4168178</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>9</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:8M:4167883</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>3yYA44ea1B9wicN3jWJ_i9</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4167883</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>10</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4170362</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX31b</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4170362</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>11</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4169796</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX39R</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4169796</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>12</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4169861</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3AQ</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4169861</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>13</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4170004</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3CB</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4170004</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>14</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4170105</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3Dc</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4170105</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>15</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4171269</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3GQ</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4171269</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>16</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4171354</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3H5</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4171354</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>17</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4171445</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3Ig</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4171445</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>18</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4171492</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3Jx</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4171492</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>19</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4171531</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3KK</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4171531</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>20</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4171610</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3L5</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4171610</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>21</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4171687</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3Mu</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4171687</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>22</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4170815</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3OW</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4170815</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>23</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4170964</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3RB</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4170964</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>24</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4171023</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3SG</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4171023</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>25</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4171094</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3T9</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4171094</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>26</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4171153</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3UE</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4171153</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>27</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4171206</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3VP</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4171206</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>28</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4171848</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3fN</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4171848</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>29</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4171919</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3gG</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4171919</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>30</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4171974</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3hP</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4171974</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>31</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4172041</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>08QgtkIQrA5vlszYjpX3iM</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4172041</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>32</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4168296</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>3yYA44ea1B9wicN3jWJ_cg</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4168296</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>33</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4168140</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>3yYA44ea1B9wicN3jWJ_eE</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4168140</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>34</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4168152</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>3yYA44ea1B9wicN3jWJ_eQ</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4168152</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>35</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4168162</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>3yYA44ea1B9wicN3jWJ_eW</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4168162</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>36</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönsterbleck, droppbleck, listbeslag e d</cbc:Description>
+        <cbc:Name>ARC_Generic Models_Droppbleck:16M:4167702</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>DPB02</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>3yYA44ea1B9wicN3jWJ_lK</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>4167702</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>37</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Window Door_Dubbel med omfattning (anpassningsbart djup):16x21 Fönsterdörr 1-luft Inåtgående:3328105</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FD01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FD01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1Q4kt5oC5FLw7ygpaYzxHT</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3328105</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>38</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Window Door_Dubbel med omfattning (anpassningsbart djup):16x21 Fönsterdörr 1-luft Inåtgående:3328552</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FD01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FD01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1Q4kt5oC5FLw7ygpaYzxOS</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3328552</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>39</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Window Door_Dubbel med omfattning (anpassningsbart djup):16x21 Fönsterdörr 1-luft Inåtgående:3328728</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FD01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FD01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1Q4kt5oC5FLw7ygpaYzxRi</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3328728</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>40</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Window Door_Dubbel med omfattning (anpassningsbart djup):16x21 Fönsterdörr 1-luft Inåtgående:3328729</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FD01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FD01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1Q4kt5oC5FLw7ygpaYzxRj</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3328729</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>41</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Window Door_Dubbel med omfattning (anpassningsbart djup):16x21 Fönsterdörr 1-luft Inåtgående:3323231</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FD01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FD01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1mZjLBD09A0Qz3HMmrayR6</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3323231</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>42</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_1-luft med omfattning (anpassningsbart djup):8x14 Inåtgående:3280167</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1DtzMD96H7lwdR7naakXm1</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3280167</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>43</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_1-luft med omfattning (anpassningsbart djup):8x14 Inåtgående:3280499</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1DtzMD96H7lwdR7naakXzL</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3280499</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>44</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_1-luft med omfattning (anpassningsbart djup):8x14 Inåtgående:3328393</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1Q4kt5oC5FLw7ygpaYzxMz</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3328393</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>45</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_1-luft med omfattning (anpassningsbart djup):8x14 Inåtgående:3328520</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1Q4kt5oC5FLw7ygpaYzxOy</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3328520</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>46</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_1-luft med omfattning (anpassningsbart djup):8x14 Inåtgående:3328674</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1Q4kt5oC5FLw7ygpaYzxQM</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3328674</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>47</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_1-luft med omfattning (anpassningsbart djup):8x14 Inåtgående:3328727</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1Q4kt5oC5FLw7ygpaYzxRZ</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3328727</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>48</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_1-luft med omfattning (anpassningsbart djup):8x14 Inåtgående:3426416</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>21z5F0NqP0pOaYv0zVMhGY</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3426416</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>49</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_1-luft med omfattning (anpassningsbart djup):8x14 Inåtgående:3427293</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>21z5F0NqP0pOaYv0zVMhUF</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3427293</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>50</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_1-luft med omfattning (anpassningsbart djup):8x14 Inåtgående:3334778</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO01</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO01</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>3dvY0Fc$HEixlHS4z90rzz</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3334778</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>51</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3266994</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1DtzMD96H7lwdR7naakSYK</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3266994</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>52</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3266640</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1DtzMD96H7lwdR7naakSbs</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3266640</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>53</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3267347</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1DtzMD96H7lwdR7naakSer</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3267347</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>54</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3267772</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1DtzMD96H7lwdR7naakSsQ</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3267772</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>55</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3281135</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1DtzMD96H7lwdR7naakW79</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3281135</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>56</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3282538</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1DtzMD96H7lwdR7naakWTC</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3282538</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>57</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3282566</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1DtzMD96H7lwdR7naakWUW</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3282566</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>58</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3328157</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1Q4kt5oC5FLw7ygpaYzxIf</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3328157</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>59</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3328318</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1Q4kt5oC5FLw7ygpaYzxKA</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3328318</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>60</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3328518</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1Q4kt5oC5FLw7ygpaYzxOo</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3328518</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>61</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3328519</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1Q4kt5oC5FLw7ygpaYzxOp</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3328519</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>62</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3328676</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1Q4kt5oC5FLw7ygpaYzxQG</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3328676</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>63</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3328675</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1Q4kt5oC5FLw7ygpaYzxQN</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3328675</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>64</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3328724</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1Q4kt5oC5FLw7ygpaYzxRW</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3328724</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>65</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3328725</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1Q4kt5oC5FLw7ygpaYzxRX</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3328725</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>66</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3328723</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1Q4kt5oC5FLw7ygpaYzxRd</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3328723</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>67</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3323961</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>1mZjLBD09A0Qz3HMmraykW</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3323961</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>68</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3434710</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>21z5F0NqP0pOaYv0zVMfI4</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3434710</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>69</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3434708</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>21z5F0NqP0pOaYv0zVMfI6</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3434708</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>70</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3434709</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>21z5F0NqP0pOaYv0zVMfI7</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3434709</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>71</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3426550</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>21z5F0NqP0pOaYv0zVMhIa</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3426550</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+  <cac:OrderLine>
+    <cac:LineItem>
+      <cbc:ID>72</cbc:ID>
+      <cbc:Quantity unitCode="C62">1</cbc:Quantity>
+      <cac:Item>
+        <cbc:Description>Fönster och fönsterdörrar</cbc:Description>
+        <cbc:Name>ARC_Windows_2-luft (V) med omfattning (anpassningsbart djup):16x14 Inåtgående:3427115</cbc:Name>
+        <cac:BuyersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:BuyersItemIdentification>
+        <cac:SellersItemIdentification>
+          <cbc:ID>FO03</cbc:ID>
+        </cac:SellersItemIdentification>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>CDEGuid</cbc:Name>
+          <cbc:Value>21z5F0NqP0pOaYv0zVMhTv</cbc:Value>
+        </cac:AdditionalItemProperty>
+        <cac:AdditionalItemProperty>
+          <cbc:Name>AuthoringToolId</cbc:Name>
+          <cbc:Value>3427115</cbc:Value>
+        </cac:AdditionalItemProperty>
+      </cac:Item>
+    </cac:LineItem>
+  </cac:OrderLine>
+</Order>

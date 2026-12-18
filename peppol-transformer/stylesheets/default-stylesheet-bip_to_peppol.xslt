@@ -5,8 +5,8 @@
     This stylesheet transforms IFC XML files (exported from Revit or other BIM tools)
     into Peppol BIS Catalogue format with BIP (BIM In Production) property mapping.
     
-    Version: 2.1
-    Date: 2025-10-29
+    Version: 2.2
+    Date: 2026-11-03
     XSLT Version: 2.0
     
     Input: IFC XML file with IFC building elements (IfcWall, IfcDoor, IfcWindow, IfcSlab, 
@@ -14,6 +14,12 @@
     Output: Peppol Catalogue (UBL 2.1) with cac:AdditionalItemProperty for BIP properties
     
     Change Log:
+    - v2.2 (2026-11-03): Steg 2. AuthoringToolId now comes from IfcElement/@Tag (Revit ElementId),
+                         CDEGuid stays the IFC GlobalId. BSABe is read as BSAB code when 'BSAB 96'
+                         is missing. The transitional aliases 'type name id' and 'BSAB 96' are not
+                         repeated as AdditionalItemProperty when TypeID/BSABe exist in the same pset.
+                         SellersItemIdentification added (PEPPOL-T19-R012). cac:Item children are written in UBL 2.1 sequence (Keyword before BrandName;
+                         AdditionalItemProperty, ManufacturerParty, ItemInstance last).
     - v2.1 (2025-10-29): Added MMI filter - only processes IFC elements with MMI >= 375
                          in BIP property set (Model Maturity Index filtering)
     - v2.0 (2025-10-29): Made stylesheet generic to process all IFC element types,
@@ -220,10 +226,18 @@
                 <xsl:variable name="materials" select="$propSet/IfcPropertySingleValue[@Name='materials/components']/@NominalValue"/>
                 <xsl:variable name="typeId" select="$propSet/IfcPropertySingleValue[@Name='type name id']/@NominalValue"/>
                 <xsl:variable name="bipTypeID" select="$propSet/IfcPropertySingleValue[@Name='TypeID']/@NominalValue"/>
-                <xsl:variable name="bsabCode" select="$propSet/IfcPropertySingleValue[@Name='BSAB 96']/@NominalValue"/>
+                <xsl:variable name="bsabCode" select="($propSet/IfcPropertySingleValue[@Name='BSAB 96']/@NominalValue | $propSet/IfcPropertySingleValue[@Name='BSABe']/@NominalValue)[1]"/>
+                <!-- AuthoringToolId = authoring tool id (Revit ElementId, exported in IfcElement/@Tag); fall back to the GlobalId -->
+                <xsl:variable name="authoringToolId">
+                    <xsl:choose>
+                        <xsl:when test="$ifcElement/@Tag != ''"><xsl:value-of select="$ifcElement/@Tag"/></xsl:when>
+                        <xsl:otherwise><xsl:value-of select="$ifcElement/@id"/></xsl:otherwise>
+                    </xsl:choose>
+                </xsl:variable>
+                <xsl:variable name="lotNumber" select="$propSet/IfcPropertySingleValue[@Name='LotNumberID']/@NominalValue"/>
                 <xsl:variable name="manufacturer" select="$propSet/IfcPropertySingleValue[@Name='Manufacturer']/@NominalValue"/>
                 
-                <!-- 1. Description (Ref §8.1) -- before Name per UBL 2.1 sequence -->
+                <!-- 1. Description (Ref §8.1), before Name per UBL 2.1 sequence -->
                 <xsl:if test="$typeDesc">
                     <cbc:Description>
                         <xsl:value-of select="$typeDesc"/>
@@ -234,17 +248,10 @@
                     </cbc:Description>
                 </xsl:if>
                 
-                <!-- 2. Name (Ref §8.2 -- REQUIRED) -->
+                <!-- 2. Name (Ref §8.2, REQUIRED) -->
                 <cbc:Name>
                     <xsl:value-of select="$ifcElement/@Name"/>
                 </cbc:Name>
-                
-                <!-- 3. BrandName -->
-                <xsl:if test="$manufacturer">
-                    <cbc:BrandName>
-                        <xsl:value-of select="$manufacturer"/>
-                    </cbc:BrandName>
-                </xsl:if>
                 
                 <!-- 4. Keywords -->
                 <xsl:if test="$bsabCode">
@@ -270,7 +277,14 @@
                     </cbc:Keyword>
                 </xsl:if>
                 
-                <!-- 5. BuyersItemIdentification (Ref §7.1) -- from BIP TypeID -->
+                <!-- 4b. BrandName (after Keyword in UBL 2.1 sequence) -->
+                <xsl:if test="$manufacturer">
+                    <cbc:BrandName>
+                        <xsl:value-of select="$manufacturer"/>
+                    </cbc:BrandName>
+                </xsl:if>
+                
+                <!-- 5. BuyersItemIdentification (Ref §7.1), from BIP TypeID -->
                 <xsl:if test="$bipTypeID">
                     <cac:BuyersItemIdentification>
                         <cbc:ID>
@@ -278,6 +292,18 @@
                         </cbc:ID>
                     </cac:BuyersItemIdentification>
                 </xsl:if>
+                
+                <!-- 5b. SellersItemIdentification (Ref §7.2). PEPPOL-T19-R012 requires a seller or standard identifier.
+                     In a buyer request the type code is used as placeholder article id (the seller replaces it in the Quote); GlobalId if no type code -->
+                <cac:SellersItemIdentification>
+                    <cbc:ID>
+                        <xsl:choose>
+                            <xsl:when test="$bipTypeID"><xsl:value-of select="$bipTypeID"/></xsl:when>
+                            <xsl:when test="$typeId"><xsl:value-of select="$typeId"/></xsl:when>
+                            <xsl:otherwise><xsl:value-of select="$ifcElement/@id"/></xsl:otherwise>
+                        </xsl:choose>
+                    </cbc:ID>
+                </cac:SellersItemIdentification>
                 
                 <!-- 6. ManufacturersItemIdentification (Ref §7.3) -->
                 <xsl:if test="$typeId">
@@ -288,6 +314,22 @@
                     </cac:ManufacturersItemIdentification>
                 </xsl:if>
                 
+                <!-- 9. AdditionalItemProperty, BEAst (Ref §10.1) -->
+                <cac:AdditionalItemProperty>
+                    <cbc:Name>CDEGuid</cbc:Name>
+                    <cbc:NameCode listID="ORG:BEAst">CDEGuid</cbc:NameCode>
+                    <cbc:Value><xsl:value-of select="$ifcElement/@id"/></cbc:Value>
+                </cac:AdditionalItemProperty>
+                <cac:AdditionalItemProperty>
+                    <cbc:Name>AuthoringToolId</cbc:Name>
+                    <cbc:NameCode listID="ORG:BEAst">AuthoringToolId</cbc:NameCode>
+                    <cbc:Value><xsl:value-of select="$authoringToolId"/></cbc:Value>
+                </cac:AdditionalItemProperty>
+                
+                <!-- 10. AdditionalItemProperty, BIP (Ref §10.2) -->
+                <xsl:apply-templates select="$propSet/IfcPropertySingleValue" mode="bip-property"/>
+                
+                <!-- 11. ManufacturerParty and ItemInstance come after AdditionalItemProperty in UBL 2.1 -->
                 <!-- 7. ManufacturerParty -->
                 <xsl:if test="$manufacturer">
                     <cac:ManufacturerParty>
@@ -300,7 +342,6 @@
                 </xsl:if>
                 
                 <!-- 8. ItemInstance -->
-                <xsl:variable name="lotNumber" select="$propSet/IfcPropertySingleValue[@Name='LotNumberID']/@NominalValue"/>
                 <xsl:if test="$lotNumber">
                     <cac:ItemInstance>
                         <cac:LotIdentification>
@@ -311,20 +352,6 @@
                     </cac:ItemInstance>
                 </xsl:if>
                 
-                <!-- 9. AdditionalItemProperty -- BEAst (Ref §10.1) -->
-                <cac:AdditionalItemProperty>
-                    <cbc:Name>CDEGuid</cbc:Name>
-                    <cbc:NameCode listID="ORG:BEAst">CDEGuid</cbc:NameCode>
-                    <cbc:Value><xsl:value-of select="$ifcElement/@id"/></cbc:Value>
-                </cac:AdditionalItemProperty>
-                <cac:AdditionalItemProperty>
-                    <cbc:Name>AuthoringToolId</cbc:Name>
-                    <cbc:NameCode listID="ORG:BEAst">AuthoringToolId</cbc:NameCode>
-                    <cbc:Value><xsl:value-of select="$ifcElement/@id"/></cbc:Value>
-                </cac:AdditionalItemProperty>
-                
-                <!-- 10. AdditionalItemProperty -- BIP (Ref §10.2) -->
-                <xsl:apply-templates select="$propSet/IfcPropertySingleValue" mode="bip-property"/>
             </xsl:if>
         </xsl:for-each>
     </xsl:template>
@@ -338,7 +365,9 @@
         <xsl:variable name="propertyValue" select="@NominalValue"/>
         
         <!-- Only process properties with values -->
-        <xsl:if test="$propertyValue and $propertyValue != ''">
+        <xsl:if test="$propertyValue and $propertyValue != ''
+                      and not(@Name='type name id' and ../IfcPropertySingleValue[@Name='TypeID'])
+                      and not(@Name='BSAB 96' and ../IfcPropertySingleValue[@Name='BSABe'])">
             <cac:AdditionalItemProperty>
                 <!-- Property Name -->
                 <cbc:Name>

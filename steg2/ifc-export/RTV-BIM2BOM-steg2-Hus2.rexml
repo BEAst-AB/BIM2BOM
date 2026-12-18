@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--www.rtvtools.com -->
+<!--BIM2BOM steg 2: SBUF Hus 2, vy Export - Hus 2, 2026-11-02-->
+<!--Build: 1.0.538.0-->
+<Type>
+  <IFC>
+    <SplitWallsColumns>False</SplitWallsColumns>
+    <ExportBaseQty>True</ExportBaseQty>
+    <SpaceBoundaries>None</SpaceBoundaries>
+    <IFCVersion>IFC 4 Reference View</IFCVersion>
+    <FileType>IFC</FileType>
+    <ExportVisibleElementsCurrView>True</ExportVisibleElementsCurrView>
+    <ExportRoomsInView>False</ExportRoomsInView>
+    <ExportInternalRevitPropertySets>False</ExportInternalRevitPropertySets>
+    <ExportIFCCommonPropertySets>True</ExportIFCCommonPropertySets>
+    <ExportSchedulesAsPsets>False</ExportSchedulesAsPsets>
+    <ExportCeilingGrids>False</ExportCeilingGrids>
+    <ExportBarsInUniformSetsAsSeparateIFCEntities>False</ExportBarsInUniformSetsAsSeparateIFCEntities>
+    <UseTypePropertiesInInstacePSets>True</UseTypePropertiesInInstacePSets>
+    <ExportUserDefinedPsets>True</ExportUserDefinedPsets>
+    <ExportUserDefinedPsetsFileName>C:\Users\JonatanJacobsson\Byggstyrning\BIMRAM - General\BIM2BOM\steg2\ifc-export\BIP-steg2.txt</ExportUserDefinedPsetsFileName>
+    <ExportUserDefinedParameterMappingTable>False</ExportUserDefinedParameterMappingTable>
+    <UseFamilyAndTypeNameForReference>False</UseFamilyAndTypeNameForReference>
+    <Use2DRoomBoundaryForVolume>False</Use2DRoomBoundaryForVolume>
+    <IncludeSiteElevation>False</IncludeSiteElevation>
+    <TessellationLevelOfDetail>Medium</TessellationLevelOfDetail>
+    <ExportSpecificSchedules>False</ExportSpecificSchedules>
+    <UseActiveViewGeometry>True</UseActiveViewGeometry>
+    <IncludeSteelElements>False</IncludeSteelElements>
+    <StoreIFCGUID>False</StoreIFCGUID>
+    <ExportPartsAsBuildingElements>False</ExportPartsAsBuildingElements>
+    <ExportAnnotations>False</ExportAnnotations>
+    <ExportBoundingBox>False</ExportBoundingBox>
+    <ExportSolidModelRep>False</ExportSolidModelRep>
+    <ExportMaterialPsets>False</ExportMaterialPsets>
+    <ExportLinks>0</ExportLinks>
+    <ActivePhase>Nytt</ActivePhase>
+    <SitePlacement>Shared Coordinates</SitePlacement>
+    <ExchangeRequirement />
+    <GeoRefEPSGCode />
+    <ExportVisibleElementsInView>True</ExportVisibleElementsInView>
+    <KeepTessellatedGeometryTriangulation>True</KeepTessellatedGeometryTriangulation>
+    <UseTypeNameOnlyForIfcType>False</UseTypeNameOnlyForIfcType>
+    <UseVisibleRevitNameAsEntityName>False</UseVisibleRevitNameAsEntityName>
+    <ExportHostAsSingleEntity>False</ExportHostAsSingleEntity>
+    <OwnerHistoryLastModified>False</OwnerHistoryLastModified>
+    <CategoryMapping>&lt;In-Session Setup&gt;</CategoryMapping>
+    <COBieCICompanyType />
+    <COBieCICompanyName />
+    <COBieCIStreetAddress />
+    <COBieCICity />
+    <COBieCIStateRegion />
+    <COBieCIPostalCode />
+    <COBieCICompanyPhone />
+    <COBieCICountry />
+    <COBieCICompanyEmail />
+    <COBiePIBuildingNameNumber />
+    <COBiePIBuildingType />
+    <COBiePIBuildingDescription />
+    <COBiePIProjectName />
+    <COBiePIProjectDescription />
+    <COBiePIProjectPhase />
+    <COBiePISiteLocation />
+    <COBiePISiteDescription />
+    <ClassificationName />
+    <ClassificationSource />
+    <ClassificationLocation />
+    <ClassificationFieldName />
+    <ClassificationEdition />
+    <ClassificationEditionDateDay>1</ClassificationEditionDateDay>
+    <ClassificationEditionDateMonth>1</ClassificationEditionDateMonth>
+    <ClassificationEditionDateYear>1</ClassificationEditionDateYear>
+    <SelectedSite>Internal</SelectedSite>
+    <ExcludeFilter />
+    <IFCExportFolder>C:\Users\JonatanJacobsson\Byggstyrning\BIMRAM - General\BIM2BOM\steg2\ifc-export\iterationer\003-revit2026</IFCExportFolder>
+    <UseLocalTemporaryFolder>False</UseLocalTemporaryFolder>
+    <ExportLocalTemporaryFolder />
+    <UseCommonExportFolder>False</UseCommonExportFolder>
+    <CommonExportFolder>C:\Users\JonatanJacobsson\Byggstyrning\BIMRAM - General\BIM2BOM\steg2\ifc-export\iterationer\003-revit2026</CommonExportFolder>
+    <FileNameTemplate>A-40-V-00_&lt;VN&gt;</FileNameTemplate>
+    <FileNameTemplateDateFormat>dd-MM-yyyy</FileNameTemplateDateFormat>
+    <FileNameTemplateDateDelimiter>-</FileNameTemplateDateDelimiter>
+    <ReplaceInvalidChar>True</ReplaceInvalidChar>
+    <ReplacementChar />
+    <ExcludeChar>False</ExcludeChar>
+    <ExclusionChar />
+    <ReplaceChars>False</ReplaceChars>
+    <ReplaceCharsOrginal />
+    <ReplaceCharsReplacement />
+    <RemoveSpaces>False</RemoveSpaces>
+    <FilenameCaseMode>0</FilenameCaseMode>
+    <AutoSeparatorChar>(none)</AutoSeparatorChar>
+    <RemoveNullParameterDelimiter>False</RemoveNullParameterDelimiter>
+    <OpenExportFolder>False</OpenExportFolder>
+    <DeleteExportFolderFiles>False</DeleteExportFolderFiles>
+  </IFC>
+</Type>

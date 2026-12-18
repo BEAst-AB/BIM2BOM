@@ -1,0 +1,310 @@
+{
+ "name": "004-revit2026-klassisk",
+ "config": {
+  "psets_sha256": "a70574dfe4877a9119f5de2da0cbe7de5867346fd14c30a04a6acb8469671b97",
+  "ids_sha256": "4fd616289afbf97b38c621cbe32712fe92b4f57707cd6223debb4d3c273d0f89"
+ },
+ "source": {
+  "ifc": "C:\\Users\\JonatanJacobsson\\Byggstyrning\\BIMRAM - General\\BIM2BOM\\.claude\\worktrees\\forbered-steg-2-rapporter-3c5153\\steg2\\ifc-export\\iterationer\\004-revit2026\\A-40-V-00_Hus2_klassisk.ifc",
+  "sha256": "d513b689294063a0eca637bae085cb0bf5f1572e596c011c77192e4f882a9746",
+  "header": "IFC4, Autodesk Revit 2026 (ENU) 2026"
+ },
+ "elements": 6808,
+ "elements_bip": 5758,
+ "elements_multi_bip": 0,
+ "coverage": {
+  "TF1-fonster-MTO": {
+   "objects": 394,
+   "found": 394,
+   "tag": 394,
+   "filled": {
+    "TypeID": 394,
+    "TypeDescription": 394,
+    "BSABe": 394,
+    "BSABwr": 394,
+    "StatusConstruction": 394,
+    "StoreyName": 394,
+    "Appartment": 194,
+    "Material": 196,
+    "MMI": 394,
+    "LotNumberID": 394
+   }
+  },
+  "TF2-vagg-nedbruten-MTS": {
+   "objects": 565,
+   "found": 565,
+   "tag": 565,
+   "filled": {
+    "TypeID": 565,
+    "TypeDescription": 565,
+    "BSABe": 565,
+    "BSABwr": 565,
+    "StatusConstruction": 565,
+    "StoreyName": 565,
+    "Appartment": 556,
+    "MMI": 565,
+    "LotNumberID": 565
+   }
+  },
+  "TF3-vaggelement-MTO": {
+   "objects": 132,
+   "found": 132,
+   "tag": 132,
+   "filled": {
+    "TypeID": 132,
+    "TypeDescription": 132,
+    "BSABe": 132,
+    "BSABwr": 132,
+    "StatusConstruction": 132,
+    "StoreyName": 132,
+    "MMI": 132,
+    "LotNumberID": 132,
+    "Appartment": 67
+   }
+  },
+  "TF4-prefab-ETO": {
+   "objects": 146,
+   "found": 146,
+   "tag": 146,
+   "filled": {
+    "TypeID": 146,
+    "TypeDescription": 146,
+    "BSABe": 146,
+    "BSABwr": 146,
+    "StatusConstruction": 146,
+    "StoreyName": 146,
+    "MMI": 146,
+    "LotNumberID": 146,
+    "Appartment": 112,
+    "FireRating": 112
+   }
+  }
+ },
+ "ids": [
+  {
+   "spec": "TF1 Fönster – BIP grund",
+   "applicable": 198,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF1 Fönster – ID-kontrakt",
+   "applicable": 198,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF1 Droppbleck – BIP grund",
+   "applicable": 196,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF1 Droppbleck – ID-kontrakt",
+   "applicable": 196,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF2 Innervägg – BIP grund",
+   "applicable": 565,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF2 Innervägg – ID-kontrakt",
+   "applicable": 565,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF3 Ytterväggselement – BIP grund",
+   "applicable": 85,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF3 Ytterväggselement – ID-kontrakt",
+   "applicable": 85,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF3 Tilläggsisolering – BIP grund",
+   "applicable": 47,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF3 Tilläggsisolering – ID-kontrakt",
+   "applicable": 47,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF4 Stominnervägg – BIP grund",
+   "applicable": 112,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF4 Stominnervägg – ID-kontrakt",
+   "applicable": 112,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF4 Pelare – BIP grund",
+   "applicable": 15,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF4 Pelare – ID-kontrakt",
+   "applicable": 15,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF4 Bjälklag – BIP grund",
+   "applicable": 19,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF4 Bjälklag – ID-kontrakt",
+   "applicable": 19,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF1 Fönster – utvändigt",
+   "applicable": 198,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF3 Ytterväggselement – bärande och utvändig",
+   "applicable": 85,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF4 Stominnervägg – brandklass",
+   "applicable": 112,
+   "failed": 0,
+   "failing_requirements": {}
+  }
+ ],
+ "ref_elements": 6812,
+ "compare": {
+  "TypeID": {
+   "lika": 1237
+  },
+  "TypeDescription": {
+   "lika": 1237
+  },
+  "BSABe": {
+   "lika": 1237
+  },
+  "BSABwr": {
+   "lika": 1237
+  },
+  "StatusConstruction": {
+   "lika": 1237
+  },
+  "StoreyName": {
+   "lika": 1237
+  },
+  "Appartment": {
+   "lika": 929
+  },
+  "Material": {
+   "lika": 196
+  },
+  "FireRating": {
+   "lika": 112
+  }
+ },
+ "compare_examples": {},
+ "catalogue": {
+  "TF1-FONSTER-P10": {
+   "i testfall": 48
+  },
+  "TF1-FONSTER-P11": {
+   "i testfall": 72
+  },
+  "TF1-FONSTER-P12": {
+   "i testfall": 72
+  },
+  "TF1-FONSTER-P13": {
+   "i testfall": 72
+  },
+  "TF1-FONSTER-P14": {
+   "i testfall": 72
+  },
+  "TF1-FONSTER-P15": {
+   "i testfall": 58
+  },
+  "TF2-INNERVAGG-P10": {
+   "i testfall": 37
+  },
+  "TF2-INNERVAGG-P11": {
+   "i testfall": 110
+  },
+  "TF2-INNERVAGG-P12": {
+   "i testfall": 110
+  },
+  "TF2-INNERVAGG-P13": {
+   "i testfall": 110
+  },
+  "TF2-INNERVAGG-P14": {
+   "i testfall": 110
+  },
+  "TF2-INNERVAGG-P15": {
+   "i testfall": 88
+  },
+  "TF3-YTTERVAGG-P10": {
+   "i testfall": 25
+  },
+  "TF3-YTTERVAGG-P11": {
+   "i testfall": 23
+  },
+  "TF3-YTTERVAGG-P12": {
+   "i testfall": 21
+  },
+  "TF3-YTTERVAGG-P13": {
+   "i testfall": 21
+  },
+  "TF3-YTTERVAGG-P14": {
+   "i testfall": 21
+  },
+  "TF3-YTTERVAGG-P15": {
+   "i testfall": 19
+  },
+  "TF3-YTTERVAGG-P16": {
+   "i testfall": 2
+  },
+  "TF4-STOMME-P10": {
+   "i testfall": 23
+  },
+  "TF4-STOMME-P11": {
+   "i testfall": 24
+  },
+  "TF4-STOMME-P12": {
+   "i testfall": 24
+  },
+  "TF4-STOMME-P13": {
+   "i testfall": 24
+  },
+  "TF4-STOMME-P14": {
+   "i testfall": 24
+  },
+  "TF4-STOMME-P15": {
+   "i testfall": 19
+  },
+  "TF4-STOMME-P16": {
+   "i testfall": 8
+  }
+ }
+}

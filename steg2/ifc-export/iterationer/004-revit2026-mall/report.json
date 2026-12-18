@@ -1,0 +1,189 @@
+{
+ "name": "004-revit2026-mall",
+ "config": {
+  "psets_sha256": "a70574dfe4877a9119f5de2da0cbe7de5867346fd14c30a04a6acb8469671b97",
+  "ids_sha256": "4fd616289afbf97b38c621cbe32712fe92b4f57707cd6223debb4d3c273d0f89"
+ },
+ "source": {
+  "ifc": "C:\\Users\\JonatanJacobsson\\Byggstyrning\\BIMRAM - General\\BIM2BOM\\.claude\\worktrees\\forbered-steg-2-rapporter-3c5153\\steg2\\ifc-export\\iterationer\\004-revit2026\\A-40-V-00_Hus2_mall.ifc",
+  "sha256": "f308adbf49ea5ca9c5c060b22649f64f3acffe1332dcb7fab34340e53c23b275",
+  "header": "IFC4, Autodesk Revit 2026 (ENU) 2026"
+ },
+ "elements": 6808,
+ "elements_bip": 0,
+ "elements_multi_bip": 0,
+ "coverage": {
+  "TF1-fonster-MTO": {
+   "objects": 394,
+   "found": 394,
+   "tag": 394,
+   "filled": {}
+  },
+  "TF2-vagg-nedbruten-MTS": {
+   "objects": 565,
+   "found": 565,
+   "tag": 565,
+   "filled": {}
+  },
+  "TF3-vaggelement-MTO": {
+   "objects": 132,
+   "found": 132,
+   "tag": 132,
+   "filled": {}
+  },
+  "TF4-prefab-ETO": {
+   "objects": 146,
+   "found": 146,
+   "tag": 146,
+   "filled": {}
+  }
+ },
+ "ids": [
+  {
+   "spec": "TF1 Fönster – BIP grund",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF1 Fönster – ID-kontrakt",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF1 Droppbleck – BIP grund",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF1 Droppbleck – ID-kontrakt",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF2 Innervägg – BIP grund",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF2 Innervägg – ID-kontrakt",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF3 Ytterväggselement – BIP grund",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF3 Ytterväggselement – ID-kontrakt",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF3 Tilläggsisolering – BIP grund",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF3 Tilläggsisolering – ID-kontrakt",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF4 Stominnervägg – BIP grund",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF4 Stominnervägg – ID-kontrakt",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF4 Pelare – BIP grund",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF4 Pelare – ID-kontrakt",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF4 Bjälklag – BIP grund",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF4 Bjälklag – ID-kontrakt",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF1 Fönster – utvändigt",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF3 Ytterväggselement – bärande och utvändig",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  },
+  {
+   "spec": "TF4 Stominnervägg – brandklass",
+   "applicable": 0,
+   "failed": 0,
+   "failing_requirements": {}
+  }
+ ],
+ "ref_elements": 6812,
+ "compare": {
+  "TypeID": {
+   "saknas": 1237
+  },
+  "TypeDescription": {
+   "saknas": 1237
+  },
+  "BSABe": {
+   "saknas": 1237
+  },
+  "BSABwr": {
+   "saknas": 1237
+  },
+  "StatusConstruction": {
+   "saknas": 1237
+  },
+  "StoreyName": {
+   "saknas": 1237
+  },
+  "Appartment": {
+   "saknas": 929
+  },
+  "Material": {
+   "saknas": 196
+  },
+  "FireRating": {
+   "saknas": 112
+  }
+ },
+ "compare_examples": {},
+ "catalogue": {}
+}

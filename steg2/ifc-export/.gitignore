@@ -1,0 +1,3 @@
+iterationer/*/*.ifc
+iterationer/*/diagnostics.json
+iterationer/*/export.log
