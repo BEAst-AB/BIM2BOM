@@ -11,6 +11,16 @@ Steg 2 (SBUF 14489) prövar kedjan på fyra testfall i SBUF-modellen Hus 2.
 | Meddelanden | Catalogue (T19), Order (T01), Order Response (T76), Despatch Advice (T16) |
 | ID-kontrakt | `CDEGuid` = IFC GlobalId, `AuthoringToolId` = Revit ElementId, `LotNumberID` = inköpspaket |
 
+## Implementationsguiden
+
+Implementationsguiden (AP1:s huvudleverans) ligger i ett eget repo i Lovable-format.
+
+| Repo | Innehåll |
+|---|---|
+| [BEAst-AB/bim2bom-implementationsguide](https://github.com/BEAst-AB/bim2bom-implementationsguide) | Implementationsguiden för BIM2BOM steg 2 (Lovable-app, privat repo) |
+
+Det här repot har pipelinen, testfallen och de genererade meddelandena som guiden bygger på.
+
 ## Steg 1 ligger på grenen `steg1`
 
 Allt från steg 1 finns kvar på grenen [`steg1`](https://github.com/BEAst-AB/BIM2BOM/tree/steg1).

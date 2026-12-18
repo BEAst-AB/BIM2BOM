@@ -10,6 +10,8 @@ BIM2BOM steg 2 (SBUF 14489): IFC-modell → Peppol-meddelanden för testfallen T
 | `peppol-transformer/stylesheets/default-stylesheet-bip_to_peppol.xslt` | XSLT:n som pipelinen använder. Inget annat ligger kvar i mappen |
 | `IfcConvert/` | `IfcConvert.exe` (Windows) och `IfcConvert` (Linux ELF) |
 
+Implementationsguiden ligger i repot `BEAst-AB/bim2bom-implementationsguide` (Lovable-format). Ändringar i ID-kontrakt eller meddelanden här kan behöva följas upp där.
+
 Steg 1 (React-appar, POC, BEAst-testare, steg 1-modellen, steg 1-pipelinen) ligger på grenen `steg1`. Lägg inte tillbaka steg 1-delar på master. Hämta dem från `steg1` om de behövs.
 
 ## Köra
