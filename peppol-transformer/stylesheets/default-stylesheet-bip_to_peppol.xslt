@@ -5,8 +5,8 @@
     This stylesheet transforms IFC XML files (exported from Revit or other BIM tools)
     into Peppol BIS Catalogue format with BIP (BIM In Production) property mapping.
     
-    Version: 2.2
-    Date: 2026-11-03
+    Version: 2.3
+    Date: 2026-12-18
     XSLT Version: 2.0
     
     Input: IFC XML file with IFC building elements (IfcWall, IfcDoor, IfcWindow, IfcSlab, 
@@ -14,6 +14,16 @@
     Output: Peppol Catalogue (UBL 2.1) with cac:AdditionalItemProperty for BIP properties
     
     Change Log:
+    - v2.3 (2026-12-18): Steg 2, IFC 4.3. Reads the standard carriers when the BIP pset does not have them:
+                         Item/Name = type name (IfcTypeObject.Name), Pset_[Class]Common (instance first, then
+                         type) gives IsExternal, FireRating, AcousticRating, ThermalTransmittance (D55) and
+                         LoadBearing as AdditionalItemProperty, SE:BSAB IfcClassificationReference and
+                         PredefinedType give CommodityClassification (listID ZZZ), OverallWidth/OverallHeight
+                         give Dimension WD/HT. Only Status NEW is ordered (lines with another Status are skipped).
+                         IfcConvert does not write classifications or enumerated values: run_pipeline.py adds
+                         them to the XML first (IfcClassificationReference children, NominalValue on
+                         IfcPropertyEnumeratedValue). For older IFC files the BIP output is unchanged; the standard
+                         properties, PredefinedType and Item/Name (type name) are added there too when present.
     - v2.2 (2026-11-03): Steg 2. AuthoringToolId now comes from IfcElement/@Tag (Revit ElementId),
                          CDEGuid stays the IFC GlobalId. BSABe is read as BSAB code when 'BSAB 96'
                          is missing. The transitional aliases 'type name id' and 'BSAB 96' are not
@@ -64,6 +74,15 @@
     
     <!-- Key for efficient PropertySet lookup by ID -->
     <xsl:key name="propertySetById" match="//IfcPropertySet" use="@id"/>
+    <!-- v2.3: property sets and types by reference (xlink:href="#id"); a node-set argument gives the union -->
+    <xsl:key name="psetByHref" match="IfcPropertySet[@id]" use="concat('#', @id)"/>
+    <xsl:key name="typeByHref" match="types/*[@id]" use="concat('#', @id)"/>
+    <xsl:variable name="lengthUnitCode">
+        <xsl:choose>
+            <xsl:when test="/*/units/IfcSIUnit[@UnitType='LENGTHUNIT']/@Prefix = 'MILLI'">MMT</xsl:when>
+            <xsl:otherwise>MTR</xsl:otherwise>
+        </xsl:choose>
+    </xsl:variable>
     
     <!-- ========================================
          Root Template - Generate Catalogue
@@ -179,8 +198,16 @@
             </xsl:for-each>
         </xsl:variable>
         
+        <!-- v2.3: Pset_[Class]Common.Status, only NEW is ordered (empty = no status, kept) -->
+        <xsl:variable name="statusValue">
+            <xsl:call-template name="commonValue">
+                <xsl:with-param name="ifcElement" select="."/>
+                <xsl:with-param name="property" select="'Status'"/>
+            </xsl:call-template>
+        </xsl:variable>
+        
         <!-- Only process if MMI >= 375 -->
-        <xsl:if test="$mmiValue != '' and number($mmiValue) &gt;= 375">
+        <xsl:if test="$mmiValue != '' and number($mmiValue) &gt;= 375 and ($statusValue = '' or $statusValue = 'NEW')">
         <cac:CatalogueLine>
             <!-- Line ID: instance GlobalID -->
             <cbc:ID>
@@ -248,17 +275,29 @@
                     </cbc:Description>
                 </xsl:if>
                 
-                <!-- 2. Name (Ref §8.2, REQUIRED) -->
+                <!-- 2. Name (Ref §8.2, REQUIRED). v2.3: type name (IfcTypeObject.Name), element name if no type -->
+                <xsl:variable name="typeElement" select="key('typeByHref', $ifcElement/*/@xlink:href)[1]"/>
                 <cbc:Name>
-                    <xsl:value-of select="$ifcElement/@Name"/>
+                    <xsl:choose>
+                        <xsl:when test="$typeElement/@Name != ''"><xsl:value-of select="$typeElement/@Name"/></xsl:when>
+                        <xsl:otherwise><xsl:value-of select="$ifcElement/@Name"/></xsl:otherwise>
+                    </xsl:choose>
                 </cbc:Name>
+                <xsl:variable name="bsabRefs" select="$ifcElement/IfcClassificationReference[@System='SE:BSAB']"/>
                 
                 <!-- 4. Keywords -->
-                <xsl:if test="$bsabCode">
-                    <cbc:Keyword>
-                        <xsl:value-of select="$bsabCode"/>
-                    </cbc:Keyword>
-                </xsl:if>
+                <xsl:choose>
+                    <xsl:when test="$bsabCode">
+                        <cbc:Keyword>
+                            <xsl:value-of select="$bsabCode"/>
+                        </cbc:Keyword>
+                    </xsl:when>
+                    <xsl:when test="$bsabRefs">
+                        <cbc:Keyword>
+                            <xsl:value-of select="$bsabRefs[1]/@Identification"/>
+                        </cbc:Keyword>
+                    </xsl:when>
+                </xsl:choose>
                 
                 <xsl:variable name="elementType" select="$ifcElement/@ObjectType"/>
                 <xsl:if test="$elementType">
@@ -267,8 +306,20 @@
                     </cbc:Keyword>
                 </xsl:if>
                 
-                <xsl:variable name="isExternal" select="$propSet/IfcPropertySingleValue[@Name='is external']/@NominalValue"/>
-                <xsl:if test="$isExternal">
+                <xsl:variable name="isExternalCommon">
+                    <xsl:call-template name="commonValue">
+                        <xsl:with-param name="ifcElement" select="$ifcElement"/>
+                        <xsl:with-param name="property" select="'IsExternal'"/>
+                    </xsl:call-template>
+                </xsl:variable>
+                <xsl:variable name="isExternalBip" select="$propSet/IfcPropertySingleValue[@Name='is external']/@NominalValue"/>
+                <xsl:variable name="isExternal">
+                    <xsl:choose>
+                        <xsl:when test="$isExternalBip"><xsl:value-of select="$isExternalBip"/></xsl:when>
+                        <xsl:otherwise><xsl:value-of select="$isExternalCommon"/></xsl:otherwise>
+                    </xsl:choose>
+                </xsl:variable>
+                <xsl:if test="$isExternal != ''">
                     <cbc:Keyword>
                         <xsl:choose>
                             <xsl:when test="translate($isExternal, 'TRUE', 'true') = 'true'">external</xsl:when>
@@ -314,6 +365,30 @@
                     </cac:ManufacturersItemIdentification>
                 </xsl:if>
                 
+                <!-- 6b. CommodityClassification (v2.3): IFC PredefinedType and SE:BSAB (listID ZZZ = mutually defined) -->
+                <xsl:variable name="predefinedType">
+                    <xsl:choose>
+                        <xsl:when test="$ifcElement/@PredefinedType != '' and $ifcElement/@PredefinedType != 'NOTDEFINED'">
+                            <xsl:value-of select="$ifcElement/@PredefinedType"/>
+                        </xsl:when>
+                        <xsl:otherwise><xsl:value-of select="$typeElement/@PredefinedType"/></xsl:otherwise>
+                    </xsl:choose>
+                </xsl:variable>
+                <xsl:if test="$predefinedType != '' and $predefinedType != 'NOTDEFINED' and $predefinedType != 'USERDEFINED'">
+                    <cac:CommodityClassification>
+                        <cbc:ItemClassificationCode listID="ZZZ" name="IFC">
+                            <xsl:value-of select="concat(local-name($ifcElement), $predefinedType)"/>
+                        </cbc:ItemClassificationCode>
+                    </cac:CommodityClassification>
+                </xsl:if>
+                <xsl:for-each select="$bsabRefs[@Identification != '']">
+                    <cac:CommodityClassification>
+                        <cbc:ItemClassificationCode listID="ZZZ" name="SE:BSAB">
+                            <xsl:value-of select="@Identification"/>
+                        </cbc:ItemClassificationCode>
+                    </cac:CommodityClassification>
+                </xsl:for-each>
+                
                 <!-- 9. AdditionalItemProperty, BEAst (Ref §10.1) -->
                 <cac:AdditionalItemProperty>
                     <cbc:Name>CDEGuid</cbc:Name>
@@ -328,6 +403,34 @@
                 
                 <!-- 10. AdditionalItemProperty, BIP (Ref §10.2) -->
                 <xsl:apply-templates select="$propSet/IfcPropertySingleValue" mode="bip-property"/>
+                
+                <!-- 10b. AdditionalItemProperty, Harmony properties from Pset_[Class]Common (v2.3).
+                     Skipped when the BIP pset already has a property with the same name. -->
+                <xsl:call-template name="harmonyProperty">
+                    <xsl:with-param name="ifcElement" select="$ifcElement"/>
+                    <xsl:with-param name="propSet" select="$propSet"/>
+                    <xsl:with-param name="property" select="'IsExternal'"/>
+                </xsl:call-template>
+                <xsl:call-template name="harmonyProperty">
+                    <xsl:with-param name="ifcElement" select="$ifcElement"/>
+                    <xsl:with-param name="propSet" select="$propSet"/>
+                    <xsl:with-param name="property" select="'FireRating'"/>
+                </xsl:call-template>
+                <xsl:call-template name="harmonyProperty">
+                    <xsl:with-param name="ifcElement" select="$ifcElement"/>
+                    <xsl:with-param name="propSet" select="$propSet"/>
+                    <xsl:with-param name="property" select="'AcousticRating'"/>
+                </xsl:call-template>
+                <xsl:call-template name="harmonyProperty">
+                    <xsl:with-param name="ifcElement" select="$ifcElement"/>
+                    <xsl:with-param name="propSet" select="$propSet"/>
+                    <xsl:with-param name="property" select="'ThermalTransmittance'"/>
+                </xsl:call-template>
+                <xsl:call-template name="harmonyProperty">
+                    <xsl:with-param name="ifcElement" select="$ifcElement"/>
+                    <xsl:with-param name="propSet" select="$propSet"/>
+                    <xsl:with-param name="property" select="'LoadBearing'"/>
+                </xsl:call-template>
                 
                 <!-- 11. ManufacturerParty and ItemInstance come after AdditionalItemProperty in UBL 2.1 -->
                 <!-- 7. ManufacturerParty -->
@@ -352,8 +455,75 @@
                     </cac:ItemInstance>
                 </xsl:if>
                 
+                <!-- 12. Dimension (v2.3, last in UBL 2.1 ItemType): OverallWidth/OverallHeight, UNCL6313 WD/HT -->
+                <xsl:if test="number($ifcElement/@OverallWidth) &gt; 0">
+                    <cac:Dimension>
+                        <cbc:AttributeID>WD</cbc:AttributeID>
+                        <cbc:Measure unitCode="{$lengthUnitCode}"><xsl:value-of select="format-number($ifcElement/@OverallWidth, '0.###')"/></cbc:Measure>
+                    </cac:Dimension>
+                </xsl:if>
+                <xsl:if test="number($ifcElement/@OverallHeight) &gt; 0">
+                    <cac:Dimension>
+                        <cbc:AttributeID>HT</cbc:AttributeID>
+                        <cbc:Measure unitCode="{$lengthUnitCode}"><xsl:value-of select="format-number($ifcElement/@OverallHeight, '0.###')"/></cbc:Measure>
+                    </cac:Dimension>
+                </xsl:if>
+                
             </xsl:if>
         </xsl:for-each>
+    </xsl:template>
+    
+    <!-- ========================================
+         Named Template (v2.3): value of a property in Pset_[Class]Common,
+         instance first, then the type. Empty string if missing.
+         ======================================== -->
+    
+    <xsl:template name="commonValue">
+        <xsl:param name="ifcElement"/>
+        <xsl:param name="property"/>
+        <xsl:variable name="instanceSets" select="key('psetByHref', $ifcElement/IfcPropertySet/@xlink:href)[starts-with(@Name, 'Pset_') and substring(@Name, string-length(@Name) - 5) = 'Common']"/>
+        <xsl:variable name="typeElement" select="key('typeByHref', $ifcElement/*/@xlink:href)[1]"/>
+        <xsl:variable name="typeSets" select="key('psetByHref', $typeElement/IfcPropertySet/@xlink:href)[starts-with(@Name, 'Pset_') and substring(@Name, string-length(@Name) - 5) = 'Common']"/>
+        <xsl:variable name="instanceValue" select="$instanceSets/*[@Name = $property and @NominalValue != ''][1]/@NominalValue"/>
+        <xsl:choose>
+            <xsl:when test="$instanceValue"><xsl:value-of select="$instanceValue"/></xsl:when>
+            <xsl:otherwise><xsl:value-of select="$typeSets/*[@Name = $property and @NominalValue != ''][1]/@NominalValue"/></xsl:otherwise>
+        </xsl:choose>
+    </xsl:template>
+    
+    <!-- ========================================
+         Named Template (v2.3): Harmony property to AdditionalItemProperty
+         ======================================== -->
+    
+    <xsl:template name="harmonyProperty">
+        <xsl:param name="ifcElement"/>
+        <xsl:param name="propSet"/>
+        <xsl:param name="property"/>
+        <xsl:variable name="value">
+            <xsl:call-template name="commonValue">
+                <xsl:with-param name="ifcElement" select="$ifcElement"/>
+                <xsl:with-param name="property" select="$property"/>
+            </xsl:call-template>
+        </xsl:variable>
+        <xsl:if test="$value != '' and not($propSet/IfcPropertySingleValue[@Name = $property])">
+            <cac:AdditionalItemProperty>
+                <cbc:Name><xsl:value-of select="$property"/></cbc:Name>
+                <xsl:choose>
+                    <xsl:when test="$property = 'ThermalTransmittance' and number($value) = number($value)">
+                        <cbc:Value><xsl:value-of select="concat(format-number($value, '0.###'), ' W/(m2K)')"/></cbc:Value>
+                        <cbc:ValueQuantity unitCode="D55"><xsl:value-of select="format-number($value, '0.###')"/></cbc:ValueQuantity>
+                    </xsl:when>
+                    <xsl:otherwise>
+                        <cbc:Value>
+                            <xsl:call-template name="formatValue">
+                                <xsl:with-param name="propertyName" select="$property"/>
+                                <xsl:with-param name="value" select="$value"/>
+                            </xsl:call-template>
+                        </cbc:Value>
+                    </xsl:otherwise>
+                </xsl:choose>
+            </cac:AdditionalItemProperty>
+        </xsl:if>
     </xsl:template>
     
     <!-- ========================================

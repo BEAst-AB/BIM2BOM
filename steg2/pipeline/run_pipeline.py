@@ -4,13 +4,15 @@
 
 Steg:
   1. IfcConvert (IfcConvert/IfcConvert.exe eller IfcConvert/IfcConvert) gör IFC till XML
+  1b. XML:en kompletteras med ifcopenshell: IfcConvert skriver inte klassificeringar (IfcClassificationReference)
+     och inte värdet i IfcPropertyEnumeratedValue (Pset_<Klass>Common.Status). Se enrich_xml
   2. peppol-transformer/stylesheets/default-stylesheet-bip_to_peppol.xslt gör en full Catalogue
   3. Catalogue delas per testfall med GlobalId ur testfall/TFn/indata/scope.csv. Rubriken (ID, Name, datum)
      sätts per testfall. Resultatet skrivs till testfall/TFn/xml/catalogue.xml
   4. check_catalogue.py kontrollerar varje fil (UBL-ordning, ID-kontrakt, täckning)
   5. inkopspaket.csv per testfall: antal rader per LotNumberID
 
-Kräver lxml (pinna lxml==6.0.2, se AGENTS.md).
+Kräver lxml (pinna lxml==6.0.2, se AGENTS.md) och ifcopenshell.
 """
 
 import argparse
@@ -49,6 +51,53 @@ def scope_ids(tf_dir):
         return [r["GlobalId"] for r in csv.DictReader(f, delimiter=";")]
 
 
+def enrich_xml(ifc_path, xml_path):
+    """Kompletterar IfcConvert-XML:en med det IfcConvert inte skriver ut (IFC 4.3-exporten, steg 2).
+
+    - <IfcClassificationReference Identification= Name= System=/> som barn till varje element med
+      klassificering (även ärvd från typen). XSLT:n gör CommodityClassification av SE:BSAB.
+    - NominalValue på IfcPropertyEnumeratedValue (t.ex. Pset_WindowCommon.Status = NEW).
+    Returnerar (antal element med klassificering, antal enum-värden).
+    """
+    import ifcopenshell
+    import ifcopenshell.util.classification as uc
+
+    model = ifcopenshell.open(str(ifc_path))
+    tree = etree.parse(str(xml_path))
+    n_cls = n_enum = 0
+    for el in tree.iter():
+        if not isinstance(el.tag, str) or not el.tag.startswith("Ifc"):
+            continue
+        gid = el.get("id")
+        if el.tag == "IfcPropertySet" and gid and el.find("IfcPropertyEnumeratedValue") is not None:
+            try:
+                pset = model.by_guid(gid)
+            except RuntimeError:
+                continue
+            values = {p.Name: p.EnumerationValues for p in getattr(pset, "HasProperties", None) or []
+                      if p.is_a("IfcPropertyEnumeratedValue")}
+            for ev in el.findall("IfcPropertyEnumeratedValue"):
+                if ev.get("NominalValue") is None and values.get(ev.get("Name")):
+                    ev.set("NominalValue", ",".join(str(v.wrappedValue) for v in values[ev.get("Name")]))
+                    n_enum += 1
+        elif gid and el.find("IfcPropertySet") is not None and el.getparent() is not None \
+                and el.getparent().tag != "types" and el.getparent().tag != "properties":
+            try:
+                entity = model.by_guid(gid)
+            except RuntimeError:
+                continue
+            if not entity.is_a("IfcElement"):
+                continue
+            refs = uc.get_references(entity)
+            for ref in refs:
+                system = uc.get_classification(ref)
+                etree.SubElement(el, "IfcClassificationReference", Identification=ref.Identification or "",
+                                 Name=ref.Name or "", System=(system.Name if system else "") or "")
+            n_cls += bool(refs)
+    tree.write(str(xml_path), xml_declaration=True, encoding="UTF-8")
+    return n_cls, n_enum
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--ifc", type=Path, required=True)
@@ -61,6 +110,9 @@ def main():
     xml.unlink(missing_ok=True)  # IfcConvert väntar på svar om utfilen redan finns
     subprocess.run([str(ifcconvert()), str(args.ifc), str(xml)], check=True, stdout=subprocess.DEVNULL,
                    stdin=subprocess.DEVNULL, timeout=600)
+
+    n_cls, n_enum = enrich_xml(args.ifc, xml)
+    print(f"1b. Kompletterat: klassificering på {n_cls} element, {n_enum} enum-värden")
 
     print("2. XSLT")
     transform = etree.XSLT(etree.parse(str(XSLT)))
