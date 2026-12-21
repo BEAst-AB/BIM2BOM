@@ -1,0 +1,60 @@
+{
+ "exports": {
+  "IFC4X3_mall": {
+   "path": "<repo>/steg2\\ifc-export\\iterationer\\012-ifc43-sessionsmall\\A-40-V-00_Hus2_IFC4X3_mall.ifc",
+   "returned": true,
+   "size": 40945720,
+   "version": "IFC4x3"
+  }
+ },
+ "revit": "27.0.10.13",
+ "rvt": "<temp>",
+ "sessionsmall": {
+  "IFC4X3_mall": {
+   "base_quantities": true,
+   "common": true,
+   "common_mappning": {
+    "Pset_ColumnCommon": ["Reference <- Type Mark", "Status <- Phase Created"],
+    "Pset_CoveringCommon": ["Reference <- Type Mark", "Status <- Phase Created"],
+    "Pset_SlabCommon": ["Reference <- Type Mark", "Status <- Phase Created"],
+    "Pset_WallCommon": ["Reference <- Type Mark", "Status <- Phase Created"],
+    "Pset_WindowCommon": ["Reference <- Type Mark", "Status <- Phase Created"]
+   },
+   "namn": "<In-Session Setup>",
+   "psets": [{
+     "klasser": 27,
+     "mappning": ["LotNumberID <- LotNumberID", "MMI <- MMI", "TypeID <- Type Mark"],
+     "namn": "BIP"
+    }],
+   "revit_psets": false,
+   "ud": true
+  }
+ },
+ "\u00e4ndringar": {
+  "kontroll": {
+   "LotNumberID": 1237,
+   "MMI": 1237,
+   "aktiv mall": {
+    "base_quantities": true,
+    "common": true,
+    "common_mappning": {
+     "Pset_ColumnCommon": ["Reference <- Type Mark"],
+     "Pset_CoveringCommon": ["Reference <- Type Mark"],
+     "Pset_SlabCommon": ["Reference <- Type Mark"],
+     "Pset_WallCommon": ["Reference <- Type Mark"],
+     "Pset_WindowCommon": ["Reference <- Type Mark"]
+    },
+    "namn": "BIM2BOM steg 2 IFC 4.3",
+    "psets": [{
+      "klasser": 27,
+      "mappning": ["LotNumberID <- LotNumberID", "MMI <- MMI", "TypeID <- Type Mark"],
+      "namn": "BIP"
+     }],
+    "revit_psets": false,
+    "ud": true
+   },
+   "objekt": 1237,
+   "ok": true
+  }
+ }
+}

@@ -1,0 +1,550 @@
+{
+ "name": "013-ifc43-mappningstabell",
+ "hypotes": "Mappningstabell (ExportUserDefinedParameterMapping): Reference <- Type Mark, Status <- Phase Created. BIP via pset-fil med legacy-läge.",
+ "source": {
+  "ifc": "iterationer\\013-ifc43-mappningstabell\\A-40-V-00_Hus2_IFC4X3.ifc",
+  "sha256": "f0242176158658ca1838457a2ad7f40d790f169099bcf628819a444f77493407",
+  "schema": "IFC4X3_ADD2",
+  "application": "Autodesk Revit 2027 (ENU) 2027"
+ },
+ "config": {
+  "BIM2BOM-steg2-ifc43.txt": "3d4d2e816613",
+  "BIM2BOM-steg2-ifc43.ids": "a74132c19af3",
+  "egenskapskontrakt-ifc43.json": "769609f52665",
+  "exempelvarden-ifc43.json": "5a8044f69cc8",
+  "exempelvarden.json": "7f3021556aa7",
+  "bim2bom_ifc43.py": "cd3ef89536ee",
+  "run_rbp_ifc43.py": "e67a3527f7c4"
+ },
+ "elements": 6788,
+ "identitet": {
+  "TF1 Droppbleck": {
+   "objekt": 196,
+   "GlobalId": 196,
+   "Tag = ElementId": 196,
+   "Reference = TypeID": 196,
+   "PredefinedType satt": 196,
+   "SE:BSAB": 196,
+   "Uniformat kvar": 0,
+   "LotNumberID rätt": 0,
+   "MMI ≥ 375": 0,
+   "dubbla Pset": 0
+  },
+  "TF1 Fönster": {
+   "objekt": 198,
+   "GlobalId": 198,
+   "Tag = ElementId": 198,
+   "Reference = TypeID": 198,
+   "PredefinedType satt": 198,
+   "SE:BSAB": 198,
+   "Uniformat kvar": 0,
+   "LotNumberID rätt": 0,
+   "MMI ≥ 375": 0,
+   "dubbla Pset": 0,
+   "OverallWidth/Height": 198,
+   "Status = NEW": 0
+  },
+  "TF2 Innervägg": {
+   "objekt": 565,
+   "GlobalId": 565,
+   "Tag = ElementId": 565,
+   "Reference = TypeID": 565,
+   "PredefinedType satt": 565,
+   "SE:BSAB": 565,
+   "Uniformat kvar": 0,
+   "LotNumberID rätt": 0,
+   "MMI ≥ 375": 0,
+   "dubbla Pset": 0
+  },
+  "TF3 Tilläggsisolering": {
+   "objekt": 47,
+   "GlobalId": 47,
+   "Tag = ElementId": 47,
+   "Reference = TypeID": 47,
+   "PredefinedType satt": 47,
+   "SE:BSAB": 47,
+   "Uniformat kvar": 0,
+   "LotNumberID rätt": 0,
+   "MMI ≥ 375": 0,
+   "dubbla Pset": 0
+  },
+  "TF3 Ytterväggselement": {
+   "objekt": 85,
+   "GlobalId": 85,
+   "Tag = ElementId": 85,
+   "Reference = TypeID": 85,
+   "PredefinedType satt": 85,
+   "SE:BSAB": 85,
+   "Uniformat kvar": 0,
+   "LotNumberID rätt": 0,
+   "MMI ≥ 375": 0,
+   "dubbla Pset": 0
+  },
+  "TF4 Bjälklag": {
+   "objekt": 19,
+   "GlobalId": 19,
+   "Tag = ElementId": 19,
+   "Reference = TypeID": 19,
+   "PredefinedType satt": 19,
+   "SE:BSAB": 19,
+   "Uniformat kvar": 0,
+   "LotNumberID rätt": 0,
+   "MMI ≥ 375": 0,
+   "dubbla Pset": 0
+  },
+  "TF4 Stominnervägg": {
+   "objekt": 112,
+   "GlobalId": 112,
+   "Tag = ElementId": 112,
+   "Reference = TypeID": 112,
+   "PredefinedType satt": 112,
+   "SE:BSAB": 112,
+   "Uniformat kvar": 0,
+   "LotNumberID rätt": 0,
+   "MMI ≥ 375": 0,
+   "dubbla Pset": 0
+  },
+  "TF4 Pelare": {
+   "objekt": 15,
+   "GlobalId": 15,
+   "Tag = ElementId": 15,
+   "Reference = TypeID": 15,
+   "PredefinedType satt": 15,
+   "SE:BSAB": 15,
+   "Uniformat kvar": 0,
+   "LotNumberID rätt": 0,
+   "MMI ≥ 375": 0,
+   "dubbla Pset": 0
+  }
+ },
+ "harmony": {
+  "TF1 Droppbleck": {
+   "IsExternal": {
+    "krav": 196,
+    "finns": 196,
+    "rätt datatyp": 196,
+    "rätt värde": 196
+   },
+   "FireRating": {
+    "krav": 196,
+    "finns": 196,
+    "rätt datatyp": 196
+   },
+   "AcousticRating": {
+    "krav": 196,
+    "finns": 196,
+    "rätt datatyp": 196
+   }
+  },
+  "TF1 Fönster": {
+   "IsExternal": {
+    "krav": 198,
+    "finns": 198,
+    "rätt datatyp": 198,
+    "rätt värde": 198
+   },
+   "FireRating": {
+    "krav": 198,
+    "finns": 198,
+    "rätt datatyp": 198
+   },
+   "AcousticRating": {
+    "krav": 198,
+    "finns": 198,
+    "rätt datatyp": 198
+   },
+   "ThermalTransmittance": {
+    "krav": 198,
+    "finns": 198,
+    "rätt datatyp": 198
+   }
+  },
+  "TF2 Innervägg": {
+   "IsExternal": {
+    "krav": 565,
+    "finns": 565,
+    "rätt datatyp": 565,
+    "rätt värde": 565
+   },
+   "FireRating": {
+    "krav": 565,
+    "finns": 565,
+    "rätt datatyp": 565
+   },
+   "AcousticRating": {
+    "krav": 565,
+    "finns": 565,
+    "rätt datatyp": 565
+   },
+   "LoadBearing": {
+    "krav": 565,
+    "finns": 565,
+    "rätt datatyp": 565,
+    "rätt värde": 565
+   }
+  },
+  "TF3 Tilläggsisolering": {
+   "IsExternal": {
+    "krav": 47,
+    "finns": 47,
+    "rätt datatyp": 47,
+    "rätt värde": 47
+   },
+   "FireRating": {
+    "krav": 47,
+    "finns": 47,
+    "rätt datatyp": 47
+   },
+   "AcousticRating": {
+    "krav": 47,
+    "finns": 47,
+    "rätt datatyp": 47
+   }
+  },
+  "TF3 Ytterväggselement": {
+   "IsExternal": {
+    "krav": 85,
+    "finns": 85,
+    "rätt datatyp": 85,
+    "rätt värde": 85
+   },
+   "FireRating": {
+    "krav": 85,
+    "finns": 85,
+    "rätt datatyp": 85
+   },
+   "AcousticRating": {
+    "krav": 85,
+    "finns": 85,
+    "rätt datatyp": 85
+   },
+   "ThermalTransmittance": {
+    "krav": 85,
+    "finns": 85,
+    "rätt datatyp": 85
+   },
+   "LoadBearing": {
+    "krav": 85,
+    "finns": 85,
+    "rätt datatyp": 85,
+    "rätt värde": 85
+   }
+  },
+  "TF4 Bjälklag": {
+   "IsExternal": {
+    "krav": 19,
+    "finns": 19,
+    "rätt datatyp": 19
+   },
+   "FireRating": {
+    "krav": 19,
+    "finns": 19,
+    "rätt datatyp": 19
+   },
+   "AcousticRating": {
+    "krav": 19,
+    "finns": 19,
+    "rätt datatyp": 19
+   },
+   "LoadBearing": {
+    "krav": 19,
+    "finns": 19,
+    "rätt datatyp": 19,
+    "rätt värde": 19
+   }
+  },
+  "TF4 Stominnervägg": {
+   "IsExternal": {
+    "krav": 112,
+    "finns": 112,
+    "rätt datatyp": 112,
+    "rätt värde": 112
+   },
+   "FireRating": {
+    "krav": 112,
+    "finns": 112,
+    "rätt datatyp": 112
+   },
+   "AcousticRating": {
+    "krav": 112,
+    "finns": 112,
+    "rätt datatyp": 112
+   },
+   "LoadBearing": {
+    "krav": 112,
+    "finns": 112,
+    "rätt datatyp": 112,
+    "rätt värde": 112
+   }
+  },
+  "TF4 Pelare": {
+   "IsExternal": {
+    "krav": 15,
+    "finns": 15,
+    "rätt datatyp": 15
+   },
+   "FireRating": {
+    "krav": 15,
+    "finns": 15,
+    "rätt datatyp": 15
+   },
+   "LoadBearing": {
+    "krav": 15,
+    "finns": 15,
+    "rätt datatyp": 15,
+    "rätt värde": 15
+   }
+  }
+ },
+ "geometri": {
+  "saknas": 252,
+  "lika": 3803,
+  "olika": 731
+ },
+ "geometri_exempel": [
+  {
+   "GlobalId": "1Q4kt5oC5FLw7ygpaYzxHT",
+   "mått": "Area",
+   "ref": "3.397",
+   "export": 4.175
+  },
+  {
+   "GlobalId": "1Q4kt5oC5FLw7ygpaYzxOS",
+   "mått": "Area",
+   "ref": "3.397",
+   "export": 4.175
+  },
+  {
+   "GlobalId": "1Q4kt5oC5FLw7ygpaYzxRi",
+   "mått": "Area",
+   "ref": "3.397",
+   "export": 4.175
+  },
+  {
+   "GlobalId": "1Q4kt5oC5FLw7ygpaYzxRj",
+   "mått": "Area",
+   "ref": "3.397",
+   "export": 4.175
+  },
+  {
+   "GlobalId": "1mZjLBD09A0Qz3HMmrayR6",
+   "mått": "Area",
+   "ref": "3.397",
+   "export": 4.175
+  }
+ ],
+ "dubbla_pset_objekt": 0,
+ "catalogue": {},
+ "reference_utanfor_testfall": {},
+ "ids": [
+  {
+   "spec": "TF1 Fönster – ID-kontrakt",
+   "applicable": 0,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF1 Fönster – Harmony",
+   "applicable": 0,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF1 Fönster – typ",
+   "applicable": 15,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF1 Droppbleck – ID-kontrakt",
+   "applicable": 0,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF1 Droppbleck – Harmony",
+   "applicable": 0,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF1 Droppbleck – typ",
+   "applicable": 4,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF2 Innervägg – ID-kontrakt",
+   "applicable": 0,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF2 Innervägg – Harmony",
+   "applicable": 0,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF2 Innervägg – typ",
+   "applicable": 9,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF3 Ytterväggselement – ID-kontrakt",
+   "applicable": 0,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF3 Ytterväggselement – Harmony",
+   "applicable": 0,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF3 Ytterväggselement – typ",
+   "applicable": 1,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF3 Tilläggsisolering – ID-kontrakt",
+   "applicable": 0,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF3 Tilläggsisolering – Harmony",
+   "applicable": 0,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF3 Tilläggsisolering – typ",
+   "applicable": 1,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF4 Stominnervägg – ID-kontrakt",
+   "applicable": 0,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF4 Stominnervägg – Harmony",
+   "applicable": 0,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF4 Stominnervägg – typ",
+   "applicable": 2,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF4 Pelare – ID-kontrakt",
+   "applicable": 0,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF4 Pelare – Harmony",
+   "applicable": 0,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF4 Pelare – typ",
+   "applicable": 10,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF4 Bjälklag – ID-kontrakt",
+   "applicable": 0,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF4 Bjälklag – Harmony",
+   "applicable": 0,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF4 Bjälklag – typ",
+   "applicable": 3,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  },
+  {
+   "spec": "TF1 Fönster – BOM-urval",
+   "applicable": 0,
+   "failed": 0,
+   "status": true,
+   "failing_requirements": {},
+   "examples": {}
+  }
+ ],
+ "stoppvillkor": {
+  "1237 objekt, ID-kontrakt (GlobalId, Tag, Reference, PredefinedType, SE:BSAB, LotNumberID)": false,
+  "IDS utan fel": false,
+  "full Harmony-täckning": true,
+  "inga dubbla Pset": true,
+  "0 utanför med LotNumberID": true,
+  "1237 Catalogue-rader i 26 paket": false
+ },
+ "grönt": false
+}

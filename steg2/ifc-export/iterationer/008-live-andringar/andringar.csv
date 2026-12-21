@@ -1,0 +1,2797 @@
+﻿andring;element_id;typ;kategori;niva;parameter;fore;efter
+Ä1-Ä2;4172366;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172366;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3481767;BJL01;Floors;instans;MMI;;375
+Ä1-Ä2;3481767;BJL01;Floors;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;3307017;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3307017;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3482174;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3482174;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3281135;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3281135;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3220085;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3220085;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;3159046;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3159046;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3482405;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3482405;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3479003;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3479003;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;4168152;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168152;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3307021;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3307021;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3310717;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3310717;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4172396;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172396;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3482817;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3482817;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;4170004;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4170004;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3628842;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3628842;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3478664;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3478664;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;3478013;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3478013;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3484089;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3484089;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3266994;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3266994;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3481848;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3481848;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;3481312;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3481312;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3310064;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3310064;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3480396;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3480396;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;3481425;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3481425;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;3484100;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3484100;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3480737;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3480737;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4657816;IVB01;Walls;instans;MMI;;375
+Ä1-Ä2;4657816;IVB01;Walls;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;3328676;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3328676;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3426550;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3426550;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4506171;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4506171;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3475585;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3475585;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3481583;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3481583;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4293201;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;4293201;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P16
+Ä1-Ä2;3479040;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3479040;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3475192;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3475192;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;4172334;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172334;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3479583;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3479583;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3481376;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3481376;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4937991;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;4937991;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3478021;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3478021;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3483501;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3483501;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3483516;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3483516;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3310773;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3310773;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3481810;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3481810;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3469784;FO04;Windows;instans;MMI;;375
+Ä1-Ä2;3469784;FO04;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3479930;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3479930;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3481314;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3481314;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3567828;FF03;Windows;instans;MMI;;375
+Ä1-Ä2;3567828;FF03;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3305081;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3305081;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3482710;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3482710;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3567236;FF02;Windows;instans;MMI;;375
+Ä1-Ä2;3567236;FF02;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3479029;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3479029;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3479070;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3479070;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3483161;IV02;Walls;instans;MMI;;375
+Ä1-Ä2;3483161;IV02;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3482706;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3482706;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3235889;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3235889;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;3334778;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3334778;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3481801;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3481801;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;4506126;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4506126;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4172406;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172406;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3478986;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3478986;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3475150;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3475150;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;3566755;FF02;Windows;instans;MMI;;375
+Ä1-Ä2;3566755;FF02;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3481433;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3481433;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;3570851;FF03;Windows;instans;MMI;;375
+Ä1-Ä2;3570851;FF03;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3482677;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3482677;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3477067;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3477067;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3478769;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3478769;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3478660;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3478660;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3427115;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3427115;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3220015;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3220015;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;4937807;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;4937807;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3481209;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3481209;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;3446088;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3446088;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;3475256;BJL01;Floors;instans;MMI;;375
+Ä1-Ä2;3475256;BJL01;Floors;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;4172379;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172379;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3629038;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3629038;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;4169840;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4169840;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3479923;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3479923;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3480432;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3480432;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3475000;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3475000;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;3475483;IV08;Walls;instans;MMI;;375
+Ä1-Ä2;3475483;IV08;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3483987;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3483987;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;4256612;LP01;Floors;instans;MMI;;375
+Ä1-Ä2;4256612;LP01;Floors;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3481260;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3481260;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3483169;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3483169;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;3481026;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3481026;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3419577;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3419577;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;4489929;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4489929;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3484087;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3484087;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3481434;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3481434;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;3480742;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3480742;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4172346;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172346;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3481780;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3481780;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;3402286;IV08;Walls;instans;MMI;;375
+Ä1-Ä2;3402286;IV08;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3478776;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3478776;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;4172306;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172306;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3466213;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3466213;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;3483196;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3483196;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3479926;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3479926;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4257301;PB02;Structural Columns;instans;MMI;;375
+Ä1-Ä2;4257301;PB02;Structural Columns;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3235924;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3235924;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;4168978;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168978;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3482703;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3482703;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3307132;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3307132;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3478644;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3478644;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3481319;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3481319;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3481430;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3481430;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;3475162;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3475162;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3482093;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3482093;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3629227;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3629227;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3477037;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3477037;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3478031;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3478031;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;2811711;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;2811711;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3483170;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3483170;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;3328727;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3328727;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3480375;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3480375;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3480295;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3480295;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4170576;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4170576;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4937130;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4937130;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3482702;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3482702;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;4941457;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4941457;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3479902;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3479902;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4170466;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4170466;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3479071;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3479071;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4937078;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;4937078;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4939294;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4939294;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3406247;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3406247;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3475595;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3475595;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4619997;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;4619997;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;3479931;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3479931;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4168901;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168901;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4940785;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;4940785;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;2811472;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;2811472;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;4172336;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172336;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3629130;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3629130;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3483665;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3483665;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3328519;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3328519;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3481316;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3481316;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4508755;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4508755;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3481785;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3481785;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;3475033;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3475033;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3475002;IVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3475002;IVB01;Walls;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3478662;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3478662;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3475226;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3475226;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3478790;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3478790;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3480558;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3480558;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3457023;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3457023;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;3480723;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3480723;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3479928;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3479928;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3482138;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3482138;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3480408;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3480408;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3629000;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3629000;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3475577;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3475577;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3483519;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3483519;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;2924774;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;2924774;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3483231;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3483231;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3480417;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3480417;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3483794;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3483794;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3478003;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3478003;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4488960;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4488960;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3480464;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3480464;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3478650;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3478650;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3479028;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3479028;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3482139;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3482139;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3466031;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3466031;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;3483751;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3483751;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3482274;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3482274;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3480563;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3480563;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3475191;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3475191;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;3480040;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3480040;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;4172383;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172383;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3475587;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3475587;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3484187;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3484187;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3481288;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3481288;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3484092;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3484092;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;4936464;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4936464;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3628833;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3628833;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;2815433;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;2815433;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3159047;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3159047;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3481311;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3481311;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3484054;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3484054;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3466537;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3466537;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;3482830;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3482830;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;4256641;PB01;Structural Columns;instans;MMI;;375
+Ä1-Ä2;4256641;PB01;Structural Columns;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;3478896;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3478896;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3482820;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3482820;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;3484154;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3484154;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3478004;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3478004;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3482972;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3482972;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4172319;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172319;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3479919;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3479919;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4172374;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172374;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3484164;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3484164;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;2813444;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;2813444;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3482350;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3482350;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3480296;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3480296;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4377321;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;4377321;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P16
+Ä1-Ä2;3477912;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3477912;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4170611;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4170611;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3477170;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3477170;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3235892;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3235892;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;4172393;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172393;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;4172405;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172405;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3482798;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3482798;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3310079;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3310079;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4172333;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172333;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3477069;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3477069;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4509083;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;4509083;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3483188;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3483188;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3482765;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3482765;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4171023;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4171023;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4170644;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4170644;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3629160;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3629160;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;4171531;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4171531;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4490302;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4490302;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3468049;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3468049;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;3482649;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3482649;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4582278;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;4582278;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;3481014;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3481014;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4506979;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;4506979;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3479878;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3479878;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4486814;DPB03;Generic Models;instans;MMI;;375
+Ä1-Ä2;4486814;DPB03;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3478805;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3478805;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3483193;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3483193;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3481423;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3481423;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;3480039;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3480039;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;3478005;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3478005;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3310697;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3310697;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3483210;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3483210;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3480415;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3480415;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3479020;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3479020;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3480316;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3480316;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4506133;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4506133;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4172399;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172399;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3479498;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3479498;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3479322;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3479322;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3481802;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3481802;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;4509070;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;4509070;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3479364;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3479364;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3402231;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3402231;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3479900;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3479900;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3482822;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3482822;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;4168972;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168972;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;2813723;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;2813723;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;3484088;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3484088;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3330814;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3330814;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3483190;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3483190;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3479021;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3479021;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3481554;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3481554;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;3326689;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3326689;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4506950;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4506950;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3481267;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3481267;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3481686;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3481686;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3235921;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3235921;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;3296642;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3296642;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3482276;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3482276;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3482595;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3482595;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;3481804;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3481804;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3480452;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3480452;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4488908;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4488908;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3479063;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3479063;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3481818;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3481818;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3307022;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3307022;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4509084;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;4509084;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3483073;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3483073;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;2814194;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;2814194;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;2813206;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;2813206;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3480053;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3480053;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;4257321;PB03;Structural Columns;instans;MMI;;375
+Ä1-Ä2;4257321;PB03;Structural Columns;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;4168140;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168140;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3483528;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3483528;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3480378;BJL01;Floors;instans;MMI;;375
+Ä1-Ä2;3480378;BJL01;Floors;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;3475035;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3475035;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4506988;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4506988;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4509096;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4509096;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3480885;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3480885;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3482971;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3482971;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3483805;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3483805;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3478024;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3478024;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3326697;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3326697;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3482127;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3482127;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4172390;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172390;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3480020;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3480020;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3469783;FO02;Windows;instans;MMI;;375
+Ä1-Ä2;3469783;FO02;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3482813;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3482813;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;3480414;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3480414;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4938467;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4938467;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3402285;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3402285;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4172397;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172397;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;4172373;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172373;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3484155;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3484155;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4256826;PB02;Structural Columns;instans;MMI;;375
+Ä1-Ä2;4256826;PB02;Structural Columns;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;3477162;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3477162;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3484097;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3484097;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;4506976;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;4506976;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4172404;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172404;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3482697;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3482697;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3481437;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3481437;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;3480961;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3480961;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3629215;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3629215;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3481426;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3481426;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;3480420;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3480420;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4172344;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172344;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3479899;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3479899;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3479818;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3479818;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3481435;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3481435;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;3483237;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3483237;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;3482112;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3482112;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3483191;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3483191;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3212264;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3212264;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4172376;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172376;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;4489525;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4489525;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3480043;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3480043;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;3479499;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3479499;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3483194;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3483194;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3475598;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3475598;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4938043;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4938043;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3475454;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3475454;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3328674;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3328674;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3484091;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3484091;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3481764;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3481764;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3481807;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3481807;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3483093;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3483093;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3328723;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3328723;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3482775;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3482775;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3479031;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3479031;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3475153;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3475153;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3235872;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3235872;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;3567228;FF02;Windows;instans;MMI;;375
+Ä1-Ä2;3567228;FF02;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;4506977;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;4506977;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3480411;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3480411;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;2815715;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;2815715;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;3480188;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3480188;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;3483745;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3483745;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3480967;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3480967;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;2816685;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;2816685;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;4172348;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172348;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3469781;FO04;Windows;instans;MMI;;375
+Ä1-Ä2;3469781;FO04;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3402145;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3402145;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3479487;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3479487;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3482821;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3482821;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;3479935;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3479935;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3159169;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3159169;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4936991;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;4936991;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4167702;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4167702;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3483336;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3483336;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3480453;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3480453;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3480410;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3480410;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3480042;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3480042;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;3477161;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3477161;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3475141;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3475141;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;3310595;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3310595;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3479625;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3479625;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3481684;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3481684;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3478657;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3478657;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;3628981;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3628981;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3481784;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3481784;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;3464933;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3464933;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;3482701;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3482701;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3482707;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3482707;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3629011;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3629011;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;4172370;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172370;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3475455;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3475455;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4172351;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172351;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4488799;DPB04;Generic Models;instans;MMI;;375
+Ä1-Ä2;4488799;DPB04;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3629159;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3629159;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3479820;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3479820;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3483199;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3483199;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4936346;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;4936346;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3480704;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3480704;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3483238;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3483238;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3426416;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3426416;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3475605;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3475605;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3475373;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3475373;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3480297;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3480297;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4257118;PB01;Structural Columns;instans;MMI;;375
+Ä1-Ä2;4257118;PB01;Structural Columns;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3477066;IV08;Walls;instans;MMI;;375
+Ä1-Ä2;3477066;IV08;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3480906;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3480906;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3314593;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3314593;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4506987;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4506987;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3475225;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3475225;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;4168982;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168982;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3482173;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3482173;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4171687;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4171687;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3235913;BJL01;Floors;instans;MMI;;375
+Ä1-Ä2;3235913;BJL01;Floors;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;3479032;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3479032;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3326685;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3326685;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4172308;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172308;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4168971;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168971;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4172352;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172352;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3192192;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3192192;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3481015;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3481015;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3481322;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3481322;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3477065;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3477065;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3482403;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3482403;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4377320;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;4377320;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P16
+Ä1-Ä2;4938388;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;4938388;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3480391;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3480391;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;3478658;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3478658;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;3408124;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3408124;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4172307;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172307;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3484102;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3484102;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3479920;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3479920;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3480193;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3480193;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3482831;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3482831;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;3328157;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3328157;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3479024;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3479024;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3459457;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3459457;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;3479027;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3479027;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3482824;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3482824;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;3482596;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3482596;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;3481809;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3481809;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3483094;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3483094;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3482680;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3482680;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4172338;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172338;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3482361;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3482361;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3480044;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3480044;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;4506145;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;4506145;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3480905;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3480905;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4509085;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;4509085;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3484045;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3484045;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4508730;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;4508730;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3475159;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3475159;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3481798;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3481798;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;4487469;DPB03;Generic Models;instans;MMI;;375
+Ä1-Ä2;4487469;DPB03;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;4172364;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172364;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3479987;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3479987;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;2923437;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;2923437;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;3477228;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3477228;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3480753;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3480753;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4928231;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;4928231;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;3306501;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3306501;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3267772;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3267772;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3481276;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3481276;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3310698;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3310698;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3477038;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3477038;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3481556;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3481556;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3475200;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3475200;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;3480459;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3480459;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;4172302;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172302;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3310075;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3310075;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3481317;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3481317;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3481674;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3481674;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3480749;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3480749;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4172312;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172312;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3484090;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3484090;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;4171445;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4171445;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3477033;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3477033;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4172347;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172347;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3483739;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3483739;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3412192;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3412192;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3475154;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3475154;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4938525;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4938525;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3483144;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3483144;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;3482708;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3482708;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;4172335;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172335;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3314562;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3314562;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3481292;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3481292;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3480784;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3480784;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3480886;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3480886;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3310784;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3310784;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3446806;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3446806;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;3481774;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3481774;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3478647;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3478647;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3483225;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3483225;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3480412;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3480412;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3478011;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3478011;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4489945;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4489945;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3480413;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3480413;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3402288;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3402288;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3477178;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3477178;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3235919;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3235919;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;3072141;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3072141;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;3481683;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3481683;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3475356;BJL01;Floors;instans;MMI;;375
+Ä1-Ä2;3475356;BJL01;Floors;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;3479043;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3479043;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3482275;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3482275;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3326670;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3326670;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3480960;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3480960;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4172358;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172358;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3235877;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3235877;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;2810604;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;2810604;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;3479025;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3479025;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3482699;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3482699;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3469780;FO04;Windows;instans;MMI;;375
+Ä1-Ä2;3469780;FO04;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3481291;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3481291;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3482277;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3482277;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3479929;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3479929;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3477876;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3477876;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3484098;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3484098;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;4172315;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172315;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4508756;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4508756;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3483489;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3483489;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4172398;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172398;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;4168296;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168296;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4172325;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172325;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3310699;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3310699;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4293548;BJL01;Floors;instans;MMI;;375
+Ä1-Ä2;4293548;BJL01;Floors;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;4172356;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172356;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3406245;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3406245;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4172299;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172299;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3483153;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3483153;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4509051;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4509051;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3482814;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3482814;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;3326696;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3326696;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3475202;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3475202;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;4617684;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;4617684;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P16
+Ä1-Ä2;4172318;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172318;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4377319;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;4377319;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P16
+Ä1-Ä2;3480409;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3480409;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4172313;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172313;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3480738;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3480738;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3480179;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3480179;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3220164;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3220164;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;3628831;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3628831;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3478907;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3478907;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3483173;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3483173;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;2809737;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;2809737;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;2811706;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;2811706;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3479934;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3479934;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4172409;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172409;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3479174;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3479174;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3481685;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3481685;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3483793;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3483793;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4506943;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4506943;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3480394;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3480394;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;4489919;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4489919;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3480973;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3480973;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4508408;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;4508408;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3480285;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3480285;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4172330;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172330;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3480033;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3480033;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;3481799;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3481799;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3475209;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3475209;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;4489599;DPB03;Generic Models;instans;MMI;;375
+Ä1-Ä2;4489599;DPB03;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;4172367;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172367;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;4172357;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172357;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3475012;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3475012;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3469779;FO04;Windows;instans;MMI;;375
+Ä1-Ä2;3469779;FO04;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3478995;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3478995;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3479396;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3479396;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3475484;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3475484;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3310596;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3310596;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3481849;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3481849;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3478656;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3478656;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;3459702;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3459702;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;3478804;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3478804;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;2815613;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;2815613;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;4172378;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172378;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3478648;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3478648;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;4255530;LP01;Floors;instans;MMI;;375
+Ä1-Ä2;4255530;LP01;Floors;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;3483985;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3483985;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;3475174;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3475174;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3303520;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3303520;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3475485;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3475485;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4509095;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4509095;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3480741;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3480741;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3324855;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3324855;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;4172324;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172324;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4488840;DPB03;Generic Models;instans;MMI;;375
+Ä1-Ä2;4488840;DPB03;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;4171354;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4171354;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3480294;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3480294;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3481016;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3481016;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3483482;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3483482;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3475034;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3475034;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3484070;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3484070;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3477181;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3477181;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3481293;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3481293;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4172392;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172392;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;4486753;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4486753;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;4172310;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172310;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3422283;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3422283;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4172328;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172328;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4509099;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;4509099;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3479988;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3479988;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3475175;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3475175;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4172400;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172400;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3475018;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3475018;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3481842;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3481842;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3480050;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3480050;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;3310049;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3310049;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3417275;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3417275;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3481310;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3481310;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3480194;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3480194;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3483189;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3483189;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3478646;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3478646;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;4172320;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172320;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3567244;FF02;Windows;instans;MMI;;375
+Ä1-Ä2;3567244;FF02;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3481854;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3481854;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4509088;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;4509088;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3479395;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3479395;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4617874;BJL02;Floors;instans;MMI;;375
+Ä1-Ä2;4617874;BJL02;Floors;instans;LotNumberID;;TF4-STOMME-P16
+Ä1-Ä2;3475013;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3475013;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3479887;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3479887;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4172380;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172380;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3628795;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3628795;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3483663;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3483663;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3483531;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3483531;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3483341;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3483341;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3479058;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3479058;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4172391;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172391;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3219886;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3219886;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;3479933;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3479933;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3483162;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3483162;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3480460;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3480460;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3325155;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3325155;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3434709;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3434709;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4508371;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4508371;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3481428;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3481428;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;3479360;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3479360;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3481436;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3481436;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;3629039;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3629039;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3482713;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3482713;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;4508405;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;4508405;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3481704;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3481704;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3328725;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3328725;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4257249;PB01;Structural Columns;instans;MMI;;375
+Ä1-Ä2;4257249;PB01;Structural Columns;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3479023;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3479023;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3479925;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3479925;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3220468;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3220468;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;4168162;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168162;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3628969;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3628969;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;4257280;PB02;Structural Columns;instans;MMI;;375
+Ä1-Ä2;4257280;PB02;Structural Columns;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3484101;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3484101;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3058838;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3058838;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3483074;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3483074;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3479997;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3479997;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3480051;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3480051;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;3328552;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3328552;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3478908;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3478908;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3328518;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3328518;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4171206;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4171206;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4488831;DPB03;Generic Models;instans;MMI;;375
+Ä1-Ä2;4488831;DPB03;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3483063;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3483063;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3483527;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3483527;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3479903;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3479903;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3310028;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3310028;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3466275;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3466275;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;3475009;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3475009;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;3479075;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3479075;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4168911;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168911;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3483515;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3483515;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3235878;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3235878;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;4172369;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172369;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3480049;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3480049;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;4172402;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172402;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3483562;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3483562;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3480366;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3480366;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;3480421;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3480421;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3481577;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3481577;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;4170964;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4170964;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4935619;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4935619;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3483206;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3483206;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4170815;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4170815;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4172316;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172316;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3481805;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3481805;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3479019;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3479019;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3480972;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3480972;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3402287;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3402287;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4172041;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172041;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3280167;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3280167;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3310772;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3310772;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3481027;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3481027;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3402225;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3402225;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4172371;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172371;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;4508747;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;4508747;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3411048;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3411048;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3480384;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3480384;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4171492;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4171492;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3328729;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3328729;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4936129;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;4936129;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4172395;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172395;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3297643;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3297643;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3407855;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3407855;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3483207;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3483207;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3481806;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3481806;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3478655;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3478655;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;3467297;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3467297;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;3480041;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3480041;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;3443838;BJL01;Floors;instans;MMI;;375
+Ä1-Ä2;3443838;BJL01;Floors;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3482828;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3482828;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;4172323;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172323;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3481441;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3481441;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;3479026;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3479026;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3479022;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3479022;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3475212;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3475212;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3480429;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3480429;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4489657;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4489657;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3310687;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3310687;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3628999;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3628999;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3266640;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3266640;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3296746;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3296746;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3481289;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3481289;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;2814074;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;2814074;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;4172343;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172343;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4172381;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172381;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3479076;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3479076;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3479352;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3479352;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3482294;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3482294;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3481817;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3481817;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3482700;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3482700;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3480518;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3480518;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3479927;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3479927;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3478659;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3478659;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;3479517;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3479517;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3479169;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3479169;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4508718;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4508718;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3481705;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3481705;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3329502;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3329502;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3479349;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3479349;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3235890;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3235890;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;3478799;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3478799;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;3628803;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3628803;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;4171974;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4171974;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3475142;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3475142;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;4168968;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168968;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4172389;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172389;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3479496;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3479496;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3475001;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3475001;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;4172350;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172350;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4292359;BJL01;Floors;instans;MMI;;375
+Ä1-Ä2;4292359;BJL01;Floors;instans;LotNumberID;;TF4-STOMME-P16
+Ä1-Ä2;4172359;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172359;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;4170362;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4170362;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3481821;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3481821;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4489909;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4489909;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3467957;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3467957;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;3293524;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3293524;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4172317;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172317;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4172388;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172388;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3482362;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3482362;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3482936;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3482936;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4168969;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168969;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3478663;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3478663;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;3469787;FO04;Windows;instans;MMI;;375
+Ä1-Ä2;3469787;FO04;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3484099;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3484099;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3482416;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3482416;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3482957;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3482957;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4937376;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4937376;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3328318;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3328318;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3481803;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3481803;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3482265;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3482265;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4168976;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168976;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3310063;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3310063;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4172321;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172321;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3479817;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3479817;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3482827;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3482827;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;4171610;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4171610;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3458973;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3458973;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;4508748;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;4508748;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3402289;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3402289;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3479497;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3479497;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4617148;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;4617148;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P16
+Ä1-Ä2;3482665;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3482665;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3629139;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3629139;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3475204;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3475204;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3482356;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3482356;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4172394;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172394;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3402233;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3402233;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3482826;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3482826;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;3479627;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3479627;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3478778;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3478778;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4168602;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168602;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3481947;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3481947;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3482698;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3482698;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3479637;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3479637;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4168548;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168548;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3481772;IV02;Walls;instans;MMI;;375
+Ä1-Ä2;3481772;IV02;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4935669;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4935669;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3475486;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3475486;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3477881;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3477881;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4940299;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;4940299;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4168891;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168891;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4170105;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4170105;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3323961;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3323961;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3326658;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3326658;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3479626;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3479626;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3480167;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3480167;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4927871;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;4927871;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;3479007;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3479007;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;3185858;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3185858;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;3481321;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3481321;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3629008;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3629008;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3477908;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3477908;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4256626;LP01;Floors;instans;MMI;;375
+Ä1-Ä2;4256626;LP01;Floors;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;4172337;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172337;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4506160;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;4506160;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3530456;FO04;Windows;instans;MMI;;375
+Ä1-Ä2;3530456;FO04;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;4171848;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4171848;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4302926;LP01;Floors;instans;MMI;;375
+Ä1-Ä2;4302926;LP01;Floors;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;3477880;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3477880;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4172339;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172339;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3482142;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3482142;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4508419;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;4508419;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4172407;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172407;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;4257323;PB04;Structural Columns;instans;MMI;;375
+Ä1-Ä2;4257323;PB04;Structural Columns;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;4506163;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;4506163;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3477188;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3477188;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4257120;PB02;Structural Columns;instans;MMI;;375
+Ä1-Ä2;4257120;PB02;Structural Columns;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3469782;FD02;Windows;instans;MMI;;375
+Ä1-Ä2;3469782;FD02;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;4172382;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172382;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;4937331;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;4937331;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3479638;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3479638;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3481309;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3481309;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3328520;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3328520;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3482415;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3482415;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;4172363;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172363;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3479922;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3479922;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4509058;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4509058;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3480315;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3480315;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3446807;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3446807;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;3479039;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3479039;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3478927;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3478927;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3328724;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3328724;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4172305;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172305;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3475645;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3475645;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3481841;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3481841;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3475586;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3475586;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4508404;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;4508404;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3481207;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3481207;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;3628845;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3628845;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3483075;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3483075;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3481438;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3481438;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;4257125;PB02;Structural Columns;instans;MMI;;375
+Ä1-Ä2;4257125;PB02;Structural Columns;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;4941378;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;4941378;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3407472;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3407472;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3406246;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3406246;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4939352;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4939352;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4939249;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;4939249;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3628830;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3628830;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3310065;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3310065;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3481781;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3481781;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;3480052;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3480052;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;3478994;IV02;Walls;instans;MMI;;375
+Ä1-Ä2;3478994;IV02;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3480036;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3480036;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;3481783;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3481783;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;4168692;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168692;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4172332;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172332;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4172340;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172340;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3483737;IV02;Walls;instans;MMI;;375
+Ä1-Ä2;3483737;IV02;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3483187;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3483187;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3235880;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3235880;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;3629141;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3629141;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3481324;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3481324;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;2811704;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;2811704;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3479924;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3479924;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3235918;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3235918;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;3235875;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3235875;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;3483296;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3483296;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3475176;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3475176;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4168970;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168970;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3304296;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3304296;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4508743;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;4508743;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3484066;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3484066;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3629142;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3629142;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;4490206;DPB03;Generic Models;instans;MMI;;375
+Ä1-Ä2;4490206;DPB03;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3475193;IVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3475193;IVB01;Walls;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;4169842;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4169842;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3469785;FD02;Windows;instans;MMI;;375
+Ä1-Ä2;3469785;FD02;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3446091;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3446091;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;3477160;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3477160;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3481755;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3481755;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;3482943;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3482943;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;4257124;PB02;Structural Columns;instans;MMI;;375
+Ä1-Ä2;4257124;PB02;Structural Columns;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;4172349;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172349;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4172365;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172365;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3481429;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3481429;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;3482825;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3482825;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;3479578;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3479578;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3480034;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3480034;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;3459934;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3459934;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;3479932;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3479932;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3475482;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3475482;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3480047;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3480047;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;3480428;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3480428;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3291637;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3291637;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3310716;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3310716;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3567712;FF02;Windows;instans;MMI;;375
+Ä1-Ä2;3567712;FF02;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3483156;BJL01;Floors;instans;MMI;;375
+Ä1-Ä2;3483156;BJL01;Floors;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;4168800;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168800;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3483664;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3483664;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3326650;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3326650;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4506159;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;4506159;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4264320;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;4264320;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;3481442;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3481442;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;3459286;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3459286;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;3481431;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3481431;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;4172309;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172309;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4168979;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168979;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3479361;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3479361;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3482128;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3482128;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4508416;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4508416;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3478653;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3478653;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3478906;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3478906;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3481800;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3481800;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3484086;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3484086;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;4171919;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4171919;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3482656;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3482656;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3629221;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3629221;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3482829;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3482829;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;3481323;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3481323;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4490100;DPB03;Generic Models;instans;MMI;;375
+Ä1-Ä2;4490100;DPB03;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3159159;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3159159;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3481773;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3481773;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4172403;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172403;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3475584;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3475584;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3479904;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3479904;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3294351;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3294351;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3280499;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3280499;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3310068;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3310068;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3159172;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3159172;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3483198;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3483198;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3307120;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3307120;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3530457;FO02;Windows;instans;MMI;;375
+Ä1-Ä2;3530457;FO02;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;4172314;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172314;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4172304;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172304;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4172372;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172372;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3484038;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3484038;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4170182;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4170182;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3569991;FF01;Windows;instans;MMI;;375
+Ä1-Ä2;3569991;FF01;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3289954;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3289954;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3480392;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3480392;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;3482815;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3482815;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;4168973;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168973;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3478905;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3478905;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4168974;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168974;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4940435;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4940435;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3480418;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3480418;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3482812;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3482812;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;3628815;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3628815;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3310037;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3310037;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3310076;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3310076;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4488986;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4488986;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;4172412;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172412;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3483174;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3483174;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;4172353;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172353;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3481315;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3481315;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3479571;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3479571;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4293203;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;4293203;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P16
+Ä1-Ä2;3235922;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3235922;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;4172342;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172342;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3479002;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3479002;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;3483804;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3483804;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;4168977;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168977;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3629140;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3629140;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;4169836;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4169836;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3481582;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3481582;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3481853;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3481853;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4506158;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;4506158;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3235885;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3235885;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;4172331;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172331;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3482682;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3482682;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3310779;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3310779;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3484094;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3484094;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;4172322;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172322;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3480158;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3480158;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3328393;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3328393;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3484071;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3484071;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;2900757;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;2900757;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3482704;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3482704;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3481797;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3481797;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3482711;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3482711;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3328728;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3328728;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3483654;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3483654;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3484096;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3484096;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;4171153;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4171153;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4171094;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4171094;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3484095;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3484095;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3479350;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3479350;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3481318;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3481318;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3475450;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3475450;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;4489421;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4489421;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3479584;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3479584;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3567567;FF02;Windows;instans;MMI;;375
+Ä1-Ä2;3567567;FF02;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3480393;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3480393;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;3628997;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3628997;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;4620221;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;4620221;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;4172411;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172411;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3481320;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3481320;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4508745;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;4508745;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3530458;FO04;Windows;instans;MMI;;375
+Ä1-Ä2;3530458;FO04;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3482709;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3482709;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3481568;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3481568;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3482404;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3482404;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4172298;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172298;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;2812458;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;2812458;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3434710;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3434710;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3477168;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3477168;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3479334;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3479334;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3422245;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3422245;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3212263;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3212263;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3475345;BJL01;Floors;instans;MMI;;375
+Ä1-Ä2;3475345;BJL01;Floors;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;4172345;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172345;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3482131;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3482131;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;2812391;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;2812391;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3478072;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3478072;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3480739;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3480739;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3482130;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3482130;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3478989;BJL01;Floors;instans;MMI;;375
+Ä1-Ä2;3478989;BJL01;Floors;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3478654;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3478654;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3483984;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3483984;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;3481439;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3481439;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;3282538;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3282538;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3483172;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3483172;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;4172300;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172300;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3483163;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3483163;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3483738;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3483738;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4170525;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4170525;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3483230;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3483230;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4172401;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172401;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3162012;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3162012;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3478977;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3478977;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;3483186;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3483186;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3479005;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3479005;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;3427293;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3427293;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4937468;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4937468;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3476956;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3476956;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3200799;BJL01;Floors;instans;MMI;;375
+Ä1-Ä2;3200799;BJL01;Floors;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3570251;FF02;Windows;instans;MMI;;375
+Ä1-Ä2;3570251;FF02;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3421067;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3421067;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;3162077;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3162077;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3477068;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3477068;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4509087;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;4509087;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3235024;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3235024;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;4172386;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172386;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;4490396;DPB04;Generic Models;instans;MMI;;375
+Ä1-Ä2;4490396;DPB04;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3480395;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3480395;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;3477910;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3477910;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4508759;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;4508759;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3530455;FO04;Windows;instans;MMI;;375
+Ä1-Ä2;3530455;FO04;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;4172408;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172408;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;4172368;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172368;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3479064;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3479064;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3483192;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3483192;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3446090;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3446090;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;3481308;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3481308;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3480383;IV02;Walls;instans;MMI;;375
+Ä1-Ä2;3480383;IV02;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3628995;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3628995;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;4172377;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172377;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3477169;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3477169;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3459034;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3459034;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;4257322;PB04;Structural Columns;instans;MMI;;375
+Ä1-Ä2;4257322;PB04;Structural Columns;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;3481440;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3481440;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;3482126;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3482126;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3483563;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3483563;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3478012;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3478012;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4171269;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4171269;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3482598;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3482598;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;4928079;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;4928079;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;3479348;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3479348;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3479871;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3479871;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3628962;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3628962;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3446124;BJL01;Floors;instans;MMI;;375
+Ä1-Ä2;3446124;BJL01;Floors;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;3629226;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3629226;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;4168981;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168981;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3483792;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3483792;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3478926;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3478926;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;2814132;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;2814132;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;2812518;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;2812518;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;4377322;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;4377322;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P16
+Ä1-Ä2;3475579;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3475579;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3484067;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3484067;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4257119;PB02;Structural Columns;instans;MMI;;375
+Ä1-Ä2;4257119;PB02;Structural Columns;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3469788;FO04;Windows;instans;MMI;;375
+Ä1-Ä2;3469788;FO04;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;4506170;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4506170;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3481907;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3481907;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3479570;IV02;Walls;instans;MMI;;375
+Ä1-Ä2;3479570;IV02;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3477911;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3477911;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3482819;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3482819;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;4172354;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172354;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3480785;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3480785;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3483683;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3483683;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3478645;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3478645;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;4508407;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;4508407;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3629213;IV02;Walls;instans;MMI;;375
+Ä1-Ä2;3629213;IV02;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3449414;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3449414;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;4172361;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172361;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3567754;FF03;Windows;instans;MMI;;375
+Ä1-Ä2;3567754;FF03;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3479572;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3479572;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3481782;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3481782;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;2811709;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;2811709;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;4168980;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168980;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;2815378;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;2815378;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3477909;IV08;Walls;instans;MMI;;375
+Ä1-Ä2;3477909;IV08;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4169796;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4169796;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3469786;FO02;Windows;instans;MMI;;375
+Ä1-Ä2;3469786;FO02;Windows;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3482348;IV02;Walls;instans;MMI;;375
+Ä1-Ä2;3482348;IV02;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3332147;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3332147;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3482811;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3482811;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;4172362;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172362;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3628834;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3628834;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3479516;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3479516;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3421183;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3421183;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;4172329;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172329;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3628829;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3628829;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;4172375;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172375;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3480959;IV02;Walls;instans;MMI;;375
+Ä1-Ä2;3480959;IV02;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4508403;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;4508403;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3629007;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3629007;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;2813840;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;2813840;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;3478661;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3478661;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3480048;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3480048;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;3408322;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3408322;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4506980;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;4506980;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3482945;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3482945;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4169838;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4169838;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3483242;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3483242;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4172385;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172385;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3480385;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3480385;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4508744;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;4508744;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3326684;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3326684;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3483243;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3483243;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3482823;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3482823;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;3323231;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3323231;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3481422;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3481422;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;3482818;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3482818;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P15
+Ä1-Ä2;4257138;LP01;Floors;instans;MMI;;375
+Ä1-Ä2;4257138;LP01;Floors;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3475224;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3475224;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3483520;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3483520;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3212262;IV02;Walls;instans;MMI;;375
+Ä1-Ä2;3212262;IV02;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4508711;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4508711;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3481952;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3481952;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3235920;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3235920;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;3479129;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3479129;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3484069;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3484069;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3482681;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3482681;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4940830;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4940830;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3475143;IVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3475143;IVB01;Walls;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;4487031;DPB04;Generic Models;instans;MMI;;375
+Ä1-Ä2;4487031;DPB04;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3282566;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3282566;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4506991;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;4506991;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3479921;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3479921;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3482766;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3482766;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3482966;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3482966;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;3328105;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3328105;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4172387;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172387;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3159170;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3159170;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3478652;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3478652;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;4172327;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172327;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;4172303;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172303;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4172301;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172301;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3159171;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3159171;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4940636;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;4940636;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3475021;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3475021;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;3479006;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3479006;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;3307075;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3307075;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3310696;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3310696;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3267347;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3267347;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3465751;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3465751;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;3481409;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3481409;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3479315;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3479315;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3480750;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3480750;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3483171;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3483171;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P15
+Ä1-Ä2;3480035;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3480035;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;4489458;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4489458;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P10
+Ä1-Ä2;3310771;IV02;Walls;instans;MMI;;375
+Ä1-Ä2;3310771;IV02;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3475578;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3475578;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3478010;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3478010;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3480037;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3480037;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;3482100;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3482100;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3480165;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3480165;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;3481836;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3481836;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3483666;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3483666;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4506162;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;4506162;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3420236;IVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3420236;IVB01;Walls;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;4506975;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;4506975;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3481313;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3481313;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3480416;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3480416;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3483195;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3483195;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4256816;PB02;Structural Columns;instans;MMI;;375
+Ä1-Ä2;4256816;PB02;Structural Columns;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;4172341;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172341;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P13
+Ä1-Ä2;3481206;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3481206;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;3480447;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3480447;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3475203;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3475203;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;4169861;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4169861;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4508390;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;4508390;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3477229;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3477229;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3480046;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3480046;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;3477167;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3477167;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3629214;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3629214;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;3480711;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3480711;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3480888;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3480888;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3478996;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3478996;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3328675;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3328675;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4172311;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172311;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P12
+Ä1-Ä2;4168178;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4168178;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3480887;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3480887;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3481547;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3481547;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3479353;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3479353;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3482678;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3482678;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;2811710;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;2811710;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3481424;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3481424;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;3419375;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3419375;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P11
+Ä1-Ä2;3475646;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3475646;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3484093;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3484093;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3446093;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3446093;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P10
+Ä1-Ä2;3483684;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3483684;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3482295;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3482295;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3480465;IV05;Walls;instans;MMI;;375
+Ä1-Ä2;3480465;IV05;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;4167883;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4167883;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3482349;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3482349;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;3481432;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3481432;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P14
+Ä1-Ä2;4506962;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;4506962;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3477799;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3477799;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4506174;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;4506174;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3482712;FD01;Windows;instans;MMI;;375
+Ä1-Ä2;3482712;FD01;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;4940922;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4940922;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3310785;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3310785;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3475152;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3475152;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;3434708;FO03;Windows;instans;MMI;;375
+Ä1-Ä2;3434708;FO03;Windows;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;3475011;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3475011;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;3314514;IV01;Walls;instans;MMI;;375
+Ä1-Ä2;3314514;IV01;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;4940385;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;4940385;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P12
+Ä1-Ä2;3480876;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3480876;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3483072;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3483072;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4927558;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;4927558;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P14
+Ä1-Ä2;3481377;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3481377;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3478071;IV03;Walls;instans;MMI;;375
+Ä1-Ä2;3478071;IV03;Walls;instans;LotNumberID;;TF2-INNERVAGG-P14
+Ä1-Ä2;4508415;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4508415;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3482705;FO01;Windows;instans;MMI;;375
+Ä1-Ä2;3482705;FO01;Windows;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3481386;IV07;Walls;instans;MMI;;375
+Ä1-Ä2;3481386;IV07;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3235868;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3235868;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P10
+Ä1-Ä2;3478651;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3478651;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P12
+Ä1-Ä2;3483517;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3483517;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;3628996;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3628996;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä1-Ä2;4172360;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172360;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P14
+Ä1-Ä2;3479004;ISO01;Walls;instans;MMI;;375
+Ä1-Ä2;3479004;ISO01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P12
+Ä1-Ä2;4257123;PB01;Structural Columns;instans;MMI;;375
+Ä1-Ä2;4257123;PB01;Structural Columns;instans;LotNumberID;;TF4-STOMME-P13
+Ä1-Ä2;4172410;DPB02;Generic Models;instans;MMI;;375
+Ä1-Ä2;4172410;DPB02;Generic Models;instans;LotNumberID;;TF1-FONSTER-P15
+Ä1-Ä2;3480045;YVB01;Walls;instans;MMI;;375
+Ä1-Ä2;3480045;YVB01;Walls;instans;LotNumberID;;TF3-YTTERVAGG-P13
+Ä1-Ä2;3324952;IVB02;Walls;instans;MMI;;375
+Ä1-Ä2;3324952;IVB02;Walls;instans;LotNumberID;;TF4-STOMME-P11
+Ä1-Ä2;3310067;IV10;Walls;instans;MMI;;375
+Ä1-Ä2;3310067;IV10;Walls;instans;LotNumberID;;TF2-INNERVAGG-P11
+Ä1-Ä2;3483750;IV06;Walls;instans;MMI;;375
+Ä1-Ä2;3483750;IV06;Walls;instans;LotNumberID;;TF2-INNERVAGG-P15
+Ä1-Ä2;4170287;DPB01;Generic Models;instans;MMI;;375
+Ä1-Ä2;4170287;DPB01;Generic Models;instans;LotNumberID;;TF1-FONSTER-P11
+Ä1-Ä2;4508378;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;4508378;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P13
+Ä1-Ä2;3628841;IV04;Walls;instans;MMI;;375
+Ä1-Ä2;3628841;IV04;Walls;instans;LotNumberID;;TF2-INNERVAGG-P10
+Ä8;1307376;BJL01;Floors;typ;AcousticRating;;Ljudklass B (SS 25267)
+Ä8;1307376;BJL01;Floors;typ;FireRating;;REI 60
+Ä9;1307376;BJL01;Floors;typ;Status;;NEW
+Ä10;1307376;BJL01;Floors;typ;IfcName[Type];;BJL01
+Ä11;1307376;BJL01;Floors;typ;Type IFC Predefined Type;;FLOOR
+Ä12;1307376;BJL01;Floors;typ;ClassificationCode(6);;[SE:BSAB]27.F/11:Byggdel
+Ä12;1307376;BJL01;Floors;typ;ClassificationCode(7);;[SE:BSAB]ESE.241:Produktionsresultat
+Ä12;1307376;BJL01;Floors;typ;Assembly Code;ESE.241;
+Ä13;3481767;BJL01;Floors;instans;Structural;0;1
+Ä13;3475256;BJL01;Floors;instans;Structural;0;1
+Ä13;3480378;BJL01;Floors;instans;Structural;0;1
+Ä13;3475356;BJL01;Floors;instans;Structural;0;1
+Ä13;4293548;BJL01;Floors;instans;Structural;0;1
+Ä13;3443838;BJL01;Floors;instans;Structural;0;1
+Ä13;4292359;BJL01;Floors;instans;Structural;0;1
+Ä13;3483156;BJL01;Floors;instans;Structural;0;1
+Ä13;3475345;BJL01;Floors;instans;Structural;0;1
+Ä13;3478989;BJL01;Floors;instans;Structural;0;1
+Ä13;3200799;BJL01;Floors;instans;Structural;0;1
+Ä13;3446124;BJL01;Floors;instans;Structural;0;1
+Ä8;4619033;BJL02;Floors;typ;AcousticRating;;Inget krav
+Ä8;4619033;BJL02;Floors;typ;FireRating;;REI 60
+Ä9;4619033;BJL02;Floors;typ;Status;;NEW
+Ä10;4619033;BJL02;Floors;typ;IfcName[Type];;BJL02
+Ä11;4619033;BJL02;Floors;typ;Type IFC Predefined Type;;FLOOR
+Ä12;4619033;BJL02;Floors;typ;ClassificationCode(6);;[SE:BSAB]27.F/31:Byggdel
+Ä12;4619033;BJL02;Floors;typ;ClassificationCode(7);;[SE:BSAB]GSC.61:Produktionsresultat
+Ä12;4619033;BJL02;Floors;typ;Assembly Code;GSC.61;
+Ä13;4617874;BJL02;Floors;instans;Structural;0;1
+Ä8;2607873;DPB01;Generic Models;typ;AcousticRating;;Inget krav
+Ä8;2607873;DPB01;Generic Models;typ;FireRating;;Inget krav
+Ä9;2607873;DPB01;Generic Models;typ;Status;;NEW
+Ä10;2607873;DPB01;Generic Models;typ;IfcName[Type];;DPB01
+Ä11;2607873;DPB01;Generic Models;typ;Type IFC Predefined Type;;USERDEFINED
+Ä11;2607873;DPB01;Generic Models;typ;IfcObjectType;;FLASHING
+Ä11;2607873;DPB01;Generic Models;typ;IfcElementType[Type];;FLASHING
+Ä12;2607873;DPB01;Generic Models;typ;ClassificationCode(6);;[SE:BSAB]45.B:Byggdel
+Ä12;2607873;DPB01;Generic Models;typ;ClassificationCode(7);;[SE:BSAB]JTJ.5221:Produktionsresultat
+Ä12;2607873;DPB01;Generic Models;typ;Assembly Code;JTJ.5221;
+Ä8;2607875;DPB02;Generic Models;typ;AcousticRating;;Inget krav
+Ä8;2607875;DPB02;Generic Models;typ;FireRating;;Inget krav
+Ä9;2607875;DPB02;Generic Models;typ;Status;;NEW
+Ä10;2607875;DPB02;Generic Models;typ;IfcName[Type];;DPB02
+Ä11;2607875;DPB02;Generic Models;typ;Type IFC Predefined Type;;USERDEFINED
+Ä11;2607875;DPB02;Generic Models;typ;IfcObjectType;;FLASHING
+Ä11;2607875;DPB02;Generic Models;typ;IfcElementType[Type];;FLASHING
+Ä12;2607875;DPB02;Generic Models;typ;ClassificationCode(6);;[SE:BSAB]45.B:Byggdel
+Ä12;2607875;DPB02;Generic Models;typ;ClassificationCode(7);;[SE:BSAB]JTJ.5221:Produktionsresultat
+Ä12;2607875;DPB02;Generic Models;typ;Assembly Code;JTJ.5221;
+Ä8;4487355;DPB03;Generic Models;typ;AcousticRating;;Inget krav
+Ä8;4487355;DPB03;Generic Models;typ;FireRating;;Inget krav
+Ä9;4487355;DPB03;Generic Models;typ;Status;;NEW
+Ä10;4487355;DPB03;Generic Models;typ;IfcName[Type];;DPB03
+Ä11;4487355;DPB03;Generic Models;typ;Type IFC Predefined Type;;USERDEFINED
+Ä11;4487355;DPB03;Generic Models;typ;IfcObjectType;;FLASHING
+Ä11;4487355;DPB03;Generic Models;typ;IfcElementType[Type];;FLASHING
+Ä12;4487355;DPB03;Generic Models;typ;ClassificationCode(6);;[SE:BSAB]45.B:Byggdel
+Ä12;4487355;DPB03;Generic Models;typ;ClassificationCode(7);;[SE:BSAB]JTJ.5221:Produktionsresultat
+Ä12;4487355;DPB03;Generic Models;typ;Assembly Code;JTJ.5221;
+Ä8;4488743;DPB04;Generic Models;typ;AcousticRating;;Inget krav
+Ä8;4488743;DPB04;Generic Models;typ;FireRating;;Inget krav
+Ä9;4488743;DPB04;Generic Models;typ;Status;;NEW
+Ä10;4488743;DPB04;Generic Models;typ;IfcName[Type];;DPB04
+Ä11;4488743;DPB04;Generic Models;typ;Type IFC Predefined Type;;USERDEFINED
+Ä11;4488743;DPB04;Generic Models;typ;IfcObjectType;;FLASHING
+Ä11;4488743;DPB04;Generic Models;typ;IfcElementType[Type];;FLASHING
+Ä12;4488743;DPB04;Generic Models;typ;ClassificationCode(6);;[SE:BSAB]45.B:Byggdel
+Ä12;4488743;DPB04;Generic Models;typ;ClassificationCode(7);;[SE:BSAB]JTJ.5221:Produktionsresultat
+Ä12;4488743;DPB04;Generic Models;typ;Assembly Code;JTJ.5221;
+Ä8;4248221;FD01;Windows;typ;AcousticRating;;Rw 35 dB
+Ä8;4248221;FD01;Windows;typ;FireRating;;Inget krav
+Ä8;4248221;FD01;Windows;typ;ThermalTransmittance;;0,9000
+Ä9;4248221;FD01;Windows;typ;Pset_WindowCommon.Status;;NEW
+Ä10;4248221;FD01;Windows;typ;IfcName[Type];;FD01
+Ä11;4248221;FD01;Windows;typ;Type IFC Predefined Type;;WINDOW
+Ä12;4248221;FD01;Windows;typ;ClassificationCode(6);;[SE:BSAB]42.DB:Byggdel
+Ä12;4248221;FD01;Windows;typ;ClassificationCode(7);;[SE:BSAB]NSC.11:Produktionsresultat
+Ä12;4248221;FD01;Windows;typ;Assembly Code;NSC.11;
+Ä8;4254877;FD02;Windows;typ;AcousticRating;;Rw 35 dB
+Ä8;4254877;FD02;Windows;typ;FireRating;;Inget krav
+Ä8;4254877;FD02;Windows;typ;ThermalTransmittance;;0,9000
+Ä9;4254877;FD02;Windows;typ;Pset_WindowCommon.Status;;NEW
+Ä10;4254877;FD02;Windows;typ;IfcName[Type];;FD02
+Ä11;4254877;FD02;Windows;typ;Type IFC Predefined Type;;WINDOW
+Ä12;4254877;FD02;Windows;typ;ClassificationCode(6);;[SE:BSAB]42.DB:Byggdel
+Ä12;4254877;FD02;Windows;typ;ClassificationCode(7);;[SE:BSAB]NSC.11:Produktionsresultat
+Ä12;4254877;FD02;Windows;typ;Assembly Code;NSC.11;
+Ä8;3570787;FF01;Windows;typ;AcousticRating;;Rw 35 dB
+Ä8;3570787;FF01;Windows;typ;FireRating;;Inget krav
+Ä8;3570787;FF01;Windows;typ;FireRating;;Inget krav
+Ä8;3570787;FF01;Windows;typ;ThermalTransmittance;;0,9000
+Ä9;3570787;FF01;Windows;typ;Pset_WindowCommon.Status;;NEW
+Ä10;3570787;FF01;Windows;typ;IfcName[Type];;FF01
+Ä11;3570787;FF01;Windows;typ;Type IFC Predefined Type;;WINDOW
+Ä12;3570787;FF01;Windows;typ;ClassificationCode(6);;[SE:BSAB]42.DB:Byggdel
+Ä12;3570787;FF01;Windows;typ;ClassificationCode(7);;[SE:BSAB]NSC.11:Produktionsresultat
+Ä12;3570787;FF01;Windows;typ;Assembly Code;NSC.11;
+Ä8;3566751;FF02;Windows;typ;AcousticRating;;Rw 35 dB
+Ä8;3566751;FF02;Windows;typ;FireRating;;Inget krav
+Ä8;3566751;FF02;Windows;typ;FireRating;;Inget krav
+Ä8;3566751;FF02;Windows;typ;ThermalTransmittance;;0,9000
+Ä9;3566751;FF02;Windows;typ;Pset_WindowCommon.Status;;NEW
+Ä10;3566751;FF02;Windows;typ;IfcName[Type];;FF02
+Ä11;3566751;FF02;Windows;typ;Type IFC Predefined Type;;WINDOW
+Ä12;3566751;FF02;Windows;typ;ClassificationCode(6);;[SE:BSAB]42.DB:Byggdel
+Ä12;3566751;FF02;Windows;typ;ClassificationCode(7);;[SE:BSAB]NSC.11:Produktionsresultat
+Ä12;3566751;FF02;Windows;typ;Assembly Code;NSC.11;
+Ä8;3567949;FF03;Windows;typ;AcousticRating;;Rw 35 dB
+Ä8;3567949;FF03;Windows;typ;FireRating;;Inget krav
+Ä8;3567949;FF03;Windows;typ;FireRating;;Inget krav
+Ä8;3567949;FF03;Windows;typ;ThermalTransmittance;;0,9000
+Ä9;3567949;FF03;Windows;typ;Pset_WindowCommon.Status;;NEW
+Ä10;3567949;FF03;Windows;typ;IfcName[Type];;FF03
+Ä11;3567949;FF03;Windows;typ;Type IFC Predefined Type;;WINDOW
+Ä12;3567949;FF03;Windows;typ;ClassificationCode(6);;[SE:BSAB]42.DB:Byggdel
+Ä12;3567949;FF03;Windows;typ;ClassificationCode(7);;[SE:BSAB]NSC.11:Produktionsresultat
+Ä12;3567949;FF03;Windows;typ;Assembly Code;NSC.11;
+Ä8;3603506;FO01;Windows;typ;AcousticRating;;Rw 35 dB
+Ä8;3603506;FO01;Windows;typ;FireRating;;Inget krav
+Ä8;3603506;FO01;Windows;typ;FireRating;;Inget krav
+Ä8;3603506;FO01;Windows;typ;ThermalTransmittance;;0,9000
+Ä9;3603506;FO01;Windows;typ;Pset_WindowCommon.Status;;NEW
+Ä10;3603506;FO01;Windows;typ;IfcName[Type];;FO01
+Ä11;3603506;FO01;Windows;typ;Type IFC Predefined Type;;WINDOW
+Ä12;3603506;FO01;Windows;typ;ClassificationCode(6);;[SE:BSAB]42.DB:Byggdel
+Ä12;3603506;FO01;Windows;typ;ClassificationCode(7);;[SE:BSAB]NSC.11:Produktionsresultat
+Ä12;3603506;FO01;Windows;typ;Assembly Code;NSC.11;
+Ä8;3566709;FO02;Windows;typ;AcousticRating;;Rw 35 dB
+Ä8;3566709;FO02;Windows;typ;FireRating;;Inget krav
+Ä8;3566709;FO02;Windows;typ;FireRating;;Inget krav
+Ä8;3566709;FO02;Windows;typ;ThermalTransmittance;;0,9000
+Ä9;3566709;FO02;Windows;typ;Pset_WindowCommon.Status;;NEW
+Ä10;3566709;FO02;Windows;typ;IfcName[Type];;FO02
+Ä11;3566709;FO02;Windows;typ;Type IFC Predefined Type;;WINDOW
+Ä12;3566709;FO02;Windows;typ;ClassificationCode(6);;[SE:BSAB]42.DB:Byggdel
+Ä12;3566709;FO02;Windows;typ;ClassificationCode(7);;[SE:BSAB]NSC.11:Produktionsresultat
+Ä12;3566709;FO02;Windows;typ;Assembly Code;NSC.11;
+Ä8;3613917;FO03;Windows;typ;AcousticRating;;Rw 35 dB
+Ä8;3613917;FO03;Windows;typ;Fire Rating;;Inget krav
+Ä8;3613917;FO03;Windows;typ;FireRating;;Inget krav
+Ä8;3613917;FO03;Windows;typ;ThermalTransmittance;;0,9000
+Ä9;3613917;FO03;Windows;typ;Pset_WindowCommon.Status;;NEW
+Ä10;3613917;FO03;Windows;typ;IfcName[Type];;FO03
+Ä11;3613917;FO03;Windows;typ;Type IFC Predefined Type;;WINDOW
+Ä12;3613917;FO03;Windows;typ;ClassificationCode(6);;[SE:BSAB]42.DB:Byggdel
+Ä12;3613917;FO03;Windows;typ;ClassificationCode(7);;[SE:BSAB]NSC.11:Produktionsresultat
+Ä12;3613917;FO03;Windows;typ;Assembly Code;NSC.11;
+Ä8;3614292;FO04;Windows;typ;AcousticRating;;Rw 35 dB
+Ä8;3614292;FO04;Windows;typ;Fire Rating;;Inget krav
+Ä8;3614292;FO04;Windows;typ;FireRating;;Inget krav
+Ä8;3614292;FO04;Windows;typ;ThermalTransmittance;;0,9000
+Ä9;3614292;FO04;Windows;typ;Pset_WindowCommon.Status;;NEW
+Ä10;3614292;FO04;Windows;typ;IfcName[Type];;FO04
+Ä11;3614292;FO04;Windows;typ;Type IFC Predefined Type;;WINDOW
+Ä12;3614292;FO04;Windows;typ;ClassificationCode(6);;[SE:BSAB]42.DB:Byggdel
+Ä12;3614292;FO04;Windows;typ;ClassificationCode(7);;[SE:BSAB]NSC.11:Produktionsresultat
+Ä12;3614292;FO04;Windows;typ;Assembly Code;NSC.11;
+Ä8;3219753;ISO01;Walls;typ;AcousticRating;;Inget krav
+Ä8;3219753;ISO01;Walls;typ;Fire Rating;;Inget krav
+Ä9;3219753;ISO01;Walls;typ;Status;;NEW
+Ä10;3219753;ISO01;Walls;typ;IfcName[Type];;ISO01
+Ä11;3219753;ISO01;Walls;typ;Type IFC Predefined Type;;INSULATION
+Ä12;3219753;ISO01;Walls;typ;ClassificationCode(6);;[SE:BSAB]27.C:Byggdel
+Ä12;3219753;ISO01;Walls;typ;ClassificationCode(7);;[SE:BSAB]IBE.2:Produktionsresultat
+Ä12;3219753;ISO01;Walls;typ;Assembly Code;IBE.2;
+Ä8;2692947;IV01;Walls;typ;AcousticRating;;Rw 35 dB
+Ä8;2692947;IV01;Walls;typ;Fire Rating;;Inget krav
+Ä9;2692947;IV01;Walls;typ;Status;;NEW
+Ä10;2692947;IV01;Walls;typ;IfcName[Type];;IV01
+Ä11;2692947;IV01;Walls;typ;Type IFC Predefined Type;;PARTITIONING
+Ä12;2692947;IV01;Walls;typ;ClassificationCode(6);;[SE:BSAB]43.CB:Byggdel
+Ä12;2692947;IV01;Walls;typ;ClassificationCode(7);;[SE:BSAB]HSB.1121:Produktionsresultat
+Ä12;2692947;IV01;Walls;typ;ClassificationCode(8);;[SE:BSAB]KEB.21:Produktionsresultat
+Ä12;2692947;IV01;Walls;typ;ClassificationCode(9);;[SE:BSAB]KBC.3212:Produktionsresultat
+Ä12;2692947;IV01;Walls;typ;Assembly Code;HSB.1121, KEB.21, KBC.3212;
+Ä8;2692796;IV02;Walls;typ;AcousticRating;;Rw 35 dB
+Ä8;2692796;IV02;Walls;typ;Fire Rating;;Inget krav
+Ä9;2692796;IV02;Walls;typ;Status;;NEW
+Ä10;2692796;IV02;Walls;typ;IfcName[Type];;IV02
+Ä11;2692796;IV02;Walls;typ;Type IFC Predefined Type;;PARTITIONING
+Ä12;2692796;IV02;Walls;typ;ClassificationCode(6);;[SE:BSAB]43.CB:Byggdel
+Ä12;2692796;IV02;Walls;typ;ClassificationCode(7);;[SE:BSAB]HSB.1121:Produktionsresultat
+Ä12;2692796;IV02;Walls;typ;ClassificationCode(8);;[SE:BSAB]KEB.21:Produktionsresultat
+Ä12;2692796;IV02;Walls;typ;ClassificationCode(9);;[SE:BSAB]KBC.3212:Produktionsresultat
+Ä12;2692796;IV02;Walls;typ;Assembly Code;HSB.1121, KEB.21, KBC.3212;
+Ä8;2693199;IV03;Walls;typ;AcousticRating;;Rw 35 dB
+Ä8;2693199;IV03;Walls;typ;Fire Rating;;Inget krav
+Ä9;2693199;IV03;Walls;typ;Status;;NEW
+Ä10;2693199;IV03;Walls;typ;IfcName[Type];;IV03
+Ä11;2693199;IV03;Walls;typ;Type IFC Predefined Type;;PARTITIONING
+Ä12;2693199;IV03;Walls;typ;ClassificationCode(6);;[SE:BSAB]43.CB:Byggdel
+Ä12;2693199;IV03;Walls;typ;ClassificationCode(7);;[SE:BSAB]HSB.1121:Produktionsresultat
+Ä12;2693199;IV03;Walls;typ;ClassificationCode(8);;[SE:BSAB]KEB.21:Produktionsresultat
+Ä12;2693199;IV03;Walls;typ;ClassificationCode(9);;[SE:BSAB]KBC.3212:Produktionsresultat
+Ä12;2693199;IV03;Walls;typ;Assembly Code;HSB.1121, KEB.21, KBC.3212;
+Ä8;2899969;IV04;Walls;typ;AcousticRating;;Rw 35 dB
+Ä8;2899969;IV04;Walls;typ;Fire Rating;;Inget krav
+Ä9;2899969;IV04;Walls;typ;Status;;NEW
+Ä10;2899969;IV04;Walls;typ;IfcName[Type];;IV04
+Ä11;2899969;IV04;Walls;typ;Type IFC Predefined Type;;PARTITIONING
+Ä12;2899969;IV04;Walls;typ;ClassificationCode(6);;[SE:BSAB]43.CB:Byggdel
+Ä12;2899969;IV04;Walls;typ;ClassificationCode(7);;[SE:BSAB]HSB.1121:Produktionsresultat
+Ä12;2899969;IV04;Walls;typ;ClassificationCode(8);;[SE:BSAB]KEB.21:Produktionsresultat
+Ä12;2899969;IV04;Walls;typ;ClassificationCode(9);;[SE:BSAB]KBC.3212:Produktionsresultat
+Ä12;2899969;IV04;Walls;typ;Assembly Code;HSB.1121, KEB.21, KBC.3212;
+Ä8;2693721;IV05;Walls;typ;AcousticRating;;Rw 35 dB
+Ä8;2693721;IV05;Walls;typ;Fire Rating;;Inget krav
+Ä9;2693721;IV05;Walls;typ;Status;;NEW
+Ä10;2693721;IV05;Walls;typ;IfcName[Type];;IV05
+Ä11;2693721;IV05;Walls;typ;Type IFC Predefined Type;;PARTITIONING
+Ä12;2693721;IV05;Walls;typ;ClassificationCode(6);;[SE:BSAB]43.CB:Byggdel
+Ä12;2693721;IV05;Walls;typ;ClassificationCode(7);;[SE:BSAB]HSB.1121:Produktionsresultat
+Ä12;2693721;IV05;Walls;typ;ClassificationCode(8);;[SE:BSAB]KEB.21:Produktionsresultat
+Ä12;2693721;IV05;Walls;typ;ClassificationCode(9);;[SE:BSAB]KBC.3212:Produktionsresultat
+Ä12;2693721;IV05;Walls;typ;Assembly Code;HSB.1121, KEB.21, KBC.3212;
+Ä8;2695847;IV06;Walls;typ;AcousticRating;;Rw 40 dB
+Ä8;2695847;IV06;Walls;typ;Fire Rating;;Inget krav
+Ä9;2695847;IV06;Walls;typ;Status;;NEW
+Ä10;2695847;IV06;Walls;typ;IfcName[Type];;IV06
+Ä11;2695847;IV06;Walls;typ;Type IFC Predefined Type;;PARTITIONING
+Ä12;2695847;IV06;Walls;typ;ClassificationCode(6);;[SE:BSAB]43.CB:Byggdel
+Ä12;2695847;IV06;Walls;typ;ClassificationCode(7);;[SE:BSAB]HSB.1121:Produktionsresultat
+Ä12;2695847;IV06;Walls;typ;ClassificationCode(8);;[SE:BSAB]KEB.21:Produktionsresultat
+Ä12;2695847;IV06;Walls;typ;ClassificationCode(9);;[SE:BSAB]KBC.3212:Produktionsresultat
+Ä12;2695847;IV06;Walls;typ;Assembly Code;HSB.1121, KEB.21, KBC.3212;
+Ä8;2696032;IV07;Walls;typ;AcousticRating;;Rw 44 dB
+Ä8;2696032;IV07;Walls;typ;Fire Rating;;Inget krav
+Ä9;2696032;IV07;Walls;typ;Status;;NEW
+Ä10;2696032;IV07;Walls;typ;IfcName[Type];;IV07
+Ä11;2696032;IV07;Walls;typ;Type IFC Predefined Type;;PARTITIONING
+Ä12;2696032;IV07;Walls;typ;ClassificationCode(6);;[SE:BSAB]43.CB:Byggdel
+Ä12;2696032;IV07;Walls;typ;ClassificationCode(7);;[SE:BSAB]HSB.1121:Produktionsresultat
+Ä12;2696032;IV07;Walls;typ;ClassificationCode(8);;[SE:BSAB]KEB.21:Produktionsresultat
+Ä12;2696032;IV07;Walls;typ;ClassificationCode(9);;[SE:BSAB]KBC.3212:Produktionsresultat
+Ä12;2696032;IV07;Walls;typ;Assembly Code;HSB.1121, KEB.21, KBC.3212;
+Ä8;2693438;IV08;Walls;typ;AcousticRating;;Rw 40 dB
+Ä8;2693438;IV08;Walls;typ;Fire Rating;;Inget krav
+Ä9;2693438;IV08;Walls;typ;Status;;NEW
+Ä10;2693438;IV08;Walls;typ;IfcName[Type];;IV08
+Ä11;2693438;IV08;Walls;typ;Type IFC Predefined Type;;PARTITIONING
+Ä12;2693438;IV08;Walls;typ;ClassificationCode(6);;[SE:BSAB]43.CB:Byggdel
+Ä12;2693438;IV08;Walls;typ;ClassificationCode(7);;[SE:BSAB]HSB.1121:Produktionsresultat
+Ä12;2693438;IV08;Walls;typ;ClassificationCode(8);;[SE:BSAB]KEB.21:Produktionsresultat
+Ä12;2693438;IV08;Walls;typ;ClassificationCode(9);;[SE:BSAB]KBC.3212:Produktionsresultat
+Ä12;2693438;IV08;Walls;typ;Assembly Code;HSB.1121, KEB.21, KBC.3212;
+Ä8;2817956;IV10;Walls;typ;AcousticRating;;Rw 40 dB
+Ä8;2817956;IV10;Walls;typ;Fire Rating;;Inget krav
+Ä9;2817956;IV10;Walls;typ;Status;;NEW
+Ä10;2817956;IV10;Walls;typ;IfcName[Type];;IV10
+Ä11;2817956;IV10;Walls;typ;Type IFC Predefined Type;;PARTITIONING
+Ä12;2817956;IV10;Walls;typ;ClassificationCode(6);;[SE:BSAB]43.CB:Byggdel
+Ä12;2817956;IV10;Walls;typ;ClassificationCode(7);;[SE:BSAB]HSB.1121:Produktionsresultat
+Ä12;2817956;IV10;Walls;typ;ClassificationCode(8);;[SE:BSAB]KEB.21:Produktionsresultat
+Ä12;2817956;IV10;Walls;typ;ClassificationCode(9);;[SE:BSAB]KBC.3212:Produktionsresultat
+Ä12;2817956;IV10;Walls;typ;Assembly Code;HSB.1121, KEB.21, KBC.3212;
+Ä8;3639964;IVB01;Walls;typ;AcousticRating;;Ljudklass B (SS 25267)
+Ä8;3639964;IVB01;Walls;typ;Fire Rating;EI60;EI60
+Ä9;3639964;IVB01;Walls;typ;Status;;NEW
+Ä10;3639964;IVB01;Walls;typ;IfcName[Type];;IVB01
+Ä11;3639964;IVB01;Walls;typ;Type IFC Predefined Type;;SOLIDWALL
+Ä12;3639964;IVB01;Walls;typ;ClassificationCode(6);;[SE:BSAB]27.B:Byggdel
+Ä12;3639964;IVB01;Walls;typ;ClassificationCode(7);;[SE:BSAB]GSC.52:Produktionsresultat
+Ä12;3639964;IVB01;Walls;typ;Assembly Code;GSC.52;
+Ä8;1939;IVB02;Walls;typ;AcousticRating;;Ljudklass B (SS 25267)
+Ä8;1939;IVB02;Walls;typ;Fire Rating;EI60;EI60
+Ä9;1939;IVB02;Walls;typ;Status;;NEW
+Ä10;1939;IVB02;Walls;typ;IfcName[Type];;IVB02
+Ä11;1939;IVB02;Walls;typ;Type IFC Predefined Type;;SOLIDWALL
+Ä12;1939;IVB02;Walls;typ;ClassificationCode(6);;[SE:BSAB]27.B:Byggdel
+Ä12;1939;IVB02;Walls;typ;ClassificationCode(7);;[SE:BSAB]GSC.52:Produktionsresultat
+Ä12;1939;IVB02;Walls;typ;Assembly Code;GSC.52;
+Ä8;4254959;LP01;Floors;typ;AcousticRating;;Inget krav
+Ä8;4254959;LP01;Floors;typ;FireRating;;REI 60
+Ä9;4254959;LP01;Floors;typ;Status;;NEW
+Ä10;4254959;LP01;Floors;typ;IfcName[Type];;LP01
+Ä11;4254959;LP01;Floors;typ;Type IFC Predefined Type;;FLOOR
+Ä12;4254959;LP01;Floors;typ;ClassificationCode(6);;[SE:BSAB]27.F/31:Byggdel
+Ä12;4254959;LP01;Floors;typ;ClassificationCode(7);;[SE:BSAB]GSC.652:Produktionsresultat
+Ä12;4254959;LP01;Floors;typ;Assembly Code;GSC.652;
+Ä13;4256612;LP01;Floors;instans;Structural;0;1
+Ä13;4255530;LP01;Floors;instans;Structural;0;1
+Ä13;4256626;LP01;Floors;instans;Structural;0;1
+Ä13;4302926;LP01;Floors;instans;Structural;0;1
+Ä13;4257138;LP01;Floors;instans;Structural;0;1
+Ä13;4254959;LP01;Floors;typ;Function;0;1
+Ä8;1647429;PB01;Structural Columns;typ;FireRating;;R 60
+Ä9;1647429;PB01;Structural Columns;typ;Status;;NEW
+Ä10;1647429;PB01;Structural Columns;typ;IfcName[Type];;PB01
+Ä11;1647429;PB01;Structural Columns;typ;Type IFC Predefined Type;;COLUMN
+Ä12;1647429;PB01;Structural Columns;typ;ClassificationCode(6);;[SE:BSAB]27.D:Byggdel
+Ä12;1647429;PB01;Structural Columns;typ;ClassificationCode(7);;[SE:BSAB]GSC.41:Produktionsresultat
+Ä12;1647429;PB01;Structural Columns;typ;Assembly Code;GSC.41;
+Ä8;4256953;PB02;Structural Columns;typ;FireRating;;R 60
+Ä9;4256953;PB02;Structural Columns;typ;Status;;NEW
+Ä10;4256953;PB02;Structural Columns;typ;IfcName[Type];;PB02
+Ä11;4256953;PB02;Structural Columns;typ;Type IFC Predefined Type;;COLUMN
+Ä12;4256953;PB02;Structural Columns;typ;ClassificationCode(6);;[SE:BSAB]27.D:Byggdel
+Ä12;4256953;PB02;Structural Columns;typ;ClassificationCode(7);;[SE:BSAB]GSC.41:Produktionsresultat
+Ä12;4256953;PB02;Structural Columns;typ;Assembly Code;GSC.41;
+Ä8;4590866;PB03;Structural Columns;typ;FireRating;;R 60
+Ä9;4590866;PB03;Structural Columns;typ;Status;;NEW
+Ä10;4590866;PB03;Structural Columns;typ;IfcName[Type];;PB03
+Ä11;4590866;PB03;Structural Columns;typ;Type IFC Predefined Type;;COLUMN
+Ä12;4590866;PB03;Structural Columns;typ;ClassificationCode(6);;[SE:BSAB]27.D:Byggdel
+Ä12;4590866;PB03;Structural Columns;typ;ClassificationCode(7);;[SE:BSAB]GSC.41:Produktionsresultat
+Ä12;4590866;PB03;Structural Columns;typ;Assembly Code;GSC.41;
+Ä8;4590942;PB04;Structural Columns;typ;FireRating;;R 60
+Ä9;4590942;PB04;Structural Columns;typ;Status;;NEW
+Ä10;4590942;PB04;Structural Columns;typ;IfcName[Type];;PB04
+Ä11;4590942;PB04;Structural Columns;typ;Type IFC Predefined Type;;COLUMN
+Ä12;4590942;PB04;Structural Columns;typ;ClassificationCode(6);;[SE:BSAB]27.D:Byggdel
+Ä12;4590942;PB04;Structural Columns;typ;ClassificationCode(7);;[SE:BSAB]GSC.41:Produktionsresultat
+Ä12;4590942;PB04;Structural Columns;typ;Assembly Code;GSC.41;
+Ä8;3216343;YVB01;Walls;typ;AcousticRating;;Ljudklass B (SS 25267)
+Ä8;3216343;YVB01;Walls;typ;Fire Rating;;REI 60
+Ä8;3216343;YVB01;Walls;typ;ThermalTransmittance;;0,1800
+Ä9;3216343;YVB01;Walls;typ;Status;;NEW
+Ä10;3216343;YVB01;Walls;typ;IfcName[Type];;YVB01
+Ä11;3216343;YVB01;Walls;typ;Type IFC Predefined Type;;SOLIDWALL
+Ä12;3216343;YVB01;Walls;typ;ClassificationCode(6);;[SE:BSAB]27.C:Byggdel
+Ä12;3216343;YVB01;Walls;typ;ClassificationCode(7);;[SE:BSAB]GSC.51:Produktionsresultat
+Ä12;3216343;YVB01;Walls;typ;Assembly Code;GSC.51;

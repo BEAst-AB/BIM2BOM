@@ -1,0 +1,49 @@
+{
+ "exports": {},
+ "revit": "27.0.10.13",
+ "rvt": "<repo>/models\\SBUF 14489 Slutleverans  Publika BIM-modeller inom samh\u00e4llsbyggnadssektorn\\A-40-V-00.rvt",
+ "status": "sparad i sessionen",
+ "\u00e4ndringar": {
+  "bindningar": {},
+  "fel": [],
+  "poster": [["\u00c410", "1307376", "BJL01", "Floors", "typ", "IfcName[Type]", "BJL01", ""], ["\u00c410", "4619033", "BJL02", "Floors", "typ", "IfcName[Type]", "BJL02", ""], ["\u00c410", "2607873", "DPB01", "Generic Models", "typ", "IfcName[Type]", "DPB01", ""], ["\u00c410", "2607875", "DPB02", "Generic Models", "typ", "IfcName[Type]", "DPB02", ""], ["\u00c410", "4487355", "DPB03", "Generic Models", "typ", "IfcName[Type]", "DPB03", ""], ["\u00c410", "4488743", "DPB04", "Generic Models", "typ", "IfcName[Type]", "DPB04", ""], ["\u00c410", "4248221", "FD01", "Windows", "typ", "IfcName[Type]", "FD01", ""], ["\u00c410", "4254877", "FD02", "Windows", "typ", "IfcName[Type]", "FD02", ""], ["\u00c410", "3570787", "FF01", "Windows", "typ", "IfcName[Type]", "FF01", ""], ["\u00c410", "3566751", "FF02", "Windows", "typ", "IfcName[Type]", "FF02", ""], ["\u00c410", "3567949", "FF03", "Windows", "typ", "IfcName[Type]", "FF03", ""], ["\u00c410", "3603506", "FO01", "Windows", "typ", "IfcName[Type]", "FO01", ""], ["\u00c410", "3566709", "FO02", "Windows", "typ", "IfcName[Type]", "FO02", ""], ["\u00c410", "3613917", "FO03", "Windows", "typ", "IfcName[Type]", "FO03", ""], ["\u00c410", "3614292", "FO04", "Windows", "typ", "IfcName[Type]", "FO04", ""], ["\u00c410", "3219753", "ISO01", "Walls", "typ", "IfcName[Type]", "ISO01", ""], ["\u00c410", "2692947", "IV01", "Walls", "typ", "IfcName[Type]", "IV01", ""], ["\u00c410", "2692796", "IV02", "Walls", "typ", "IfcName[Type]", "IV02", ""], ["\u00c410", "2693199", "IV03", "Walls", "typ", "IfcName[Type]", "IV03", ""], ["\u00c410", "2899969", "IV04", "Walls", "typ", "IfcName[Type]", "IV04", ""], ["\u00c410", "2693721", "IV05", "Walls", "typ", "IfcName[Type]", "IV05", ""], ["\u00c410", "2695847", "IV06", "Walls", "typ", "IfcName[Type]", "IV06", ""], ["\u00c410", "2696032", "IV07", "Walls", "typ", "IfcName[Type]", "IV07", ""], ["\u00c410", "2693438", "IV08", "Walls", "typ", "IfcName[Type]", "IV08", ""], ["\u00c410", "2817956", "IV10", "Walls", "typ", "IfcName[Type]", "IV10", ""], ["\u00c410", "3639964", "IVB01", "Walls", "typ", "IfcName[Type]", "IVB01", ""], ["\u00c410", "1939", "IVB02", "Walls", "typ", "IfcName[Type]", "IVB02", ""], ["\u00c410", "4254959", "LP01", "Floors", "typ", "IfcName[Type]", "LP01", ""], ["\u00c410", "1647429", "PB01", "Structural Columns", "typ", "IfcName[Type]", "PB01", ""], ["\u00c410", "4256953", "PB02", "Structural Columns", "typ", "IfcName[Type]", "PB02", ""], ["\u00c410", "4590866", "PB03", "Structural Columns", "typ", "IfcName[Type]", "PB03", ""], ["\u00c410", "4590942", "PB04", "Structural Columns", "typ", "IfcName[Type]", "PB04", ""], ["\u00c410", "3216343", "YVB01", "Walls", "typ", "IfcName[Type]", "YVB01", ""]],
+  "\u00c410": {
+   "borttagen parameter": "IfcName[Type]",
+   "element": 1
+  },
+  "\u00c414": {
+   "efter": {
+    "base_quantities": true,
+    "common": true,
+    "common_mappning": {
+     "Pset_ColumnCommon": ["Reference <- Type Mark"],
+     "Pset_CoveringCommon": ["Reference <- Type Mark"],
+     "Pset_SlabCommon": ["Reference <- Type Mark"],
+     "Pset_WallCommon": ["Reference <- Type Mark"],
+     "Pset_WindowCommon": ["Reference <- Type Mark"]
+    },
+    "namn": "BIM2BOM steg 2 IFC 4.3",
+    "psets": [{
+      "klasser": 27,
+      "mappning": ["LotNumberID <- LotNumberID", "MMI <- MMI", "TypeID <- Type Mark"],
+      "namn": "BIP"
+     }],
+    "revit_psets": false,
+    "ud": true
+   },
+   "f\u00f6re": {
+    "base_quantities": true,
+    "common": true,
+    "common_mappning": {},
+    "namn": "BIM2BOM steg 2 IFC 4.3",
+    "psets": [{
+      "klasser": 27,
+      "mappning": ["LotNumberID <- LotNumberID", "MMI <- MMI"],
+      "namn": "BIP"
+     }],
+    "revit_psets": false,
+    "ud": true
+   }
+  }
+ }
+}
