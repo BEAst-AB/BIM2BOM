@@ -4,13 +4,14 @@
 
 Kontrollerar:
   1. cac:Item-barnens ordning enligt UBL 2.1 (ItemType-sekvensen)
-  2. ID-kontraktet: CDEGuid = IFC GlobalId, AuthoringToolId = IfcElement.Tag (med --ifc-xml),
+  2. ID-kontraktet: GlobalId = rad-ID med bSDD-URI i cbc:ID (XSLT v2.4, guide 5.4), inget CDEGuid, AuthoringToolId = IfcElement.Tag (med --ifc-xml),
      LotNumberID både i cac:ItemInstance och som BIP-egenskap, unika rad-ID:n
   3. NameCode/listID bara SE:BIP-koder eller ORG:BEAst
   4. Täckning mot scope.csv (GlobalId) om den anges
   5. Innehåll enligt egenskapskontraktet (IFC 4.3, XSLT v2.3): TypeID finns och är lika med
      SellersItemIdentification, CommodityClassification med SE:BSAB och IFC-klass (listID ZZZ). Med scope.csv
      även TypeID = scope-filens TypeID och Dimension WD/HT på fönster (IfcWindow)
+  6. OrderableUnit H87 (guide 5.6) och bSDD-URI på Harmony-egenskaperna (Pset_<Klass>Common)
 Returnerar exit-kod 1 om något fallerar.
 """
 
@@ -61,6 +62,9 @@ def ifc_ids(path):
     return tags
 
 
+HARMONY = {"IsExternal", "FireRating", "AcousticRating", "ThermalTransmittance", "LoadBearing"}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("catalogue", type=Path)
@@ -89,8 +93,22 @@ def main():
         elif seq != sorted(seq):
             fail("cac:Item i fel UBL-ordning", lid)
         p = props(item)
-        if p.get("CDEGuid") != [lid]:
-            fail("CDEGuid != rad-ID (GlobalId)", lid)
+        if p.get("GlobalId") != [lid]:
+            fail("GlobalId != rad-ID", lid)
+        if "CDEGuid" in p:
+            fail("CDEGuid används (ska vara GlobalId)", lid)
+        for aip in item.findall(CAC + "AdditionalItemProperty"):
+            name = aip.findtext(CBC + "Name")
+            bsdd = aip.find(CBC + "ID")
+            uri = (bsdd.text or "") if bsdd is not None else ""
+            if name == "GlobalId" and not uri.endswith("/prop/Attributes/GlobalId"):
+                fail("GlobalId saknar bSDD-URI", lid)
+            if name in HARMONY and not re.search(r"/class/Ifc\w+/prop/Pset_\w+Common/" + name + "$", uri):
+                fail("Harmony-egenskap saknar bSDD-URI", lid)
+            if bsdd is not None and (bsdd.get("schemeID") != "bSDD" or not bsdd.get("schemeDataURI")):
+                fail("bSDD-ID utan schemeID/schemeDataURI", lid)
+        if l.findtext(CBC + "OrderableUnit") != "H87":
+            fail("OrderableUnit är inte H87", lid)
         atid = (p.get("AuthoringToolId") or [None])[0]
         if not atid or not re.fullmatch(r"\d+", atid):
             fail("AuthoringToolId saknas eller är inte ett ElementId", lid)

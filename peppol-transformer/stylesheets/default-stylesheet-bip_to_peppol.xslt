@@ -5,8 +5,8 @@
     This stylesheet transforms IFC XML files (exported from Revit or other BIM tools)
     into Peppol BIS Catalogue format with BIP (BIM In Production) property mapping.
     
-    Version: 2.3
-    Date: 2026-12-18
+    Version: 2.4
+    Date: 2026-12-21
     XSLT Version: 2.0
     
     Input: IFC XML file with IFC building elements (IfcWall, IfcDoor, IfcWindow, IfcSlab, 
@@ -14,6 +14,12 @@
     Output: Peppol Catalogue (UBL 2.1) with cac:AdditionalItemProperty for BIP properties
     
     Change Log:
+    - v2.4 (2026-12-21): Steg 2, guide 5.4 and 5.6. GlobalId replaces CDEGuid: AdditionalItemProperty with
+                         cbc:ID = bSDD URI .../class/[IfcClass]/prop/Attributes/GlobalId (schemeID bSDD,
+                         schemeDataURI = IFC 4.3 dictionary). Harmony properties carry their bSDD class property
+                         URI .../class/[IfcClass]/prop/Pset_[Class]Common/[Property] in cbc:ID. OrderableUnit is
+                         H87 (piece): every catalogue line is one model object. BIP properties keep NameCode
+                         SE:BIP-koder (national pset name).
     - v2.3 (2026-12-18): Steg 2, IFC 4.3. Reads the standard carriers when the BIP pset does not have them:
                          Item/Name = type name (IfcTypeObject.Name), Pset_[Class]Common (instance first, then
                          type) gives IsExternal, FireRating, AcousticRating, ThermalTransmittance (D55) and
@@ -77,6 +83,8 @@
     <!-- v2.3: property sets and types by reference (xlink:href="#id"); a node-set argument gives the union -->
     <xsl:key name="psetByHref" match="IfcPropertySet[@id]" use="concat('#', @id)"/>
     <xsl:key name="typeByHref" match="types/*[@id]" use="concat('#', @id)"/>
+    <!-- v2.4: bSDD IFC 4.3 dictionary (guide 5.4) -->
+    <xsl:variable name="bsddIfc">https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3</xsl:variable>
     <xsl:variable name="lengthUnitCode">
         <xsl:choose>
             <xsl:when test="/*/units/IfcSIUnit[@UnitType='LENGTHUNIT']/@Prefix = 'MILLI'">MMT</xsl:when>
@@ -220,8 +228,8 @@
             <!-- Orderable Indicator -->
             <cbc:OrderableIndicator>true</cbc:OrderableIndicator>
             
-            <!-- Orderable Unit (Ref §4.4) -->
-            <cbc:OrderableUnit>MTR</cbc:OrderableUnit>
+            <!-- Orderable Unit (Ref §4.4). v2.4: H87 piece, one line per model object (guide 5.6) -->
+            <cbc:OrderableUnit>H87</cbc:OrderableUnit>
             
             <!-- Item Details -->
             <cac:Item>
@@ -390,9 +398,10 @@
                 </xsl:for-each>
                 
                 <!-- 9. AdditionalItemProperty, BEAst (Ref §10.1) -->
+                <!-- v2.4: GlobalId with bSDD URI (guide 5.4, AP1 punkt 15). Replaces CDEGuid -->
                 <cac:AdditionalItemProperty>
-                    <cbc:Name>CDEGuid</cbc:Name>
-                    <cbc:NameCode listID="ORG:BEAst">CDEGuid</cbc:NameCode>
+                    <cbc:ID schemeID="bSDD" schemeDataURI="{$bsddIfc}"><xsl:value-of select="concat($bsddIfc, '/class/', local-name($ifcElement), '/prop/Attributes/GlobalId')"/></cbc:ID>
+                    <cbc:Name>GlobalId</cbc:Name>
                     <cbc:Value><xsl:value-of select="$ifcElement/@id"/></cbc:Value>
                 </cac:AdditionalItemProperty>
                 <cac:AdditionalItemProperty>
@@ -507,6 +516,9 @@
         </xsl:variable>
         <xsl:if test="$value != '' and not($propSet/IfcPropertySingleValue[@Name = $property])">
             <cac:AdditionalItemProperty>
+                <!-- v2.4: bSDD class property URI (guide 5.4) -->
+                <xsl:variable name="ifcClass" select="local-name($ifcElement)"/>
+                <cbc:ID schemeID="bSDD" schemeDataURI="{$bsddIfc}"><xsl:value-of select="concat($bsddIfc, '/class/', $ifcClass, '/prop/Pset_', substring-after($ifcClass, 'Ifc'), 'Common/', $property)"/></cbc:ID>
                 <cbc:Name><xsl:value-of select="$property"/></cbc:Name>
                 <xsl:choose>
                     <xsl:when test="$property = 'ThermalTransmittance' and number($value) = number($value)">

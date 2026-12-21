@@ -19,7 +19,7 @@ Kräver `lxml` (AGENTS.md pinnar 6.0.2, 6.1.3 fungerar också) och `ifcopenshell
 ## Vad `check_catalogue.py` kontrollerar
 
 - `cac:Item`-barnen i UBL 2.1:s sekvens
-- `CDEGuid` = rad-ID = IFC GlobalId, `AuthoringToolId` = `IfcElement.Tag` (ElementId)
+- `GlobalId` = rad-ID = IFC GlobalId, med bSDD-URI i `cbc:ID` (XSLT v2.4; tidigare `CDEGuid`), `AuthoringToolId` = `IfcElement.Tag` (ElementId)
 - `LotNumberID` i `cac:ItemInstance` och som BIP-egenskap, med samma värde
 - bara `SE:BIP-koder` och `ORG:BEAst` som `listID`, ingen rad med MMI under 375
 - täckning mot `scope.csv`: inget saknas, inget utanför, och `AuthoringToolId` stämmer med ElementId i scope-filen (från Archinova-exporten, alltså en oberoende källa)
@@ -51,7 +51,7 @@ Första valideringen gav 1 237 fel, ett per rad: `PEPPOL-T19-R012` (varje artike
 
 | Innehåll | Rader |
 |---|---|
-| TypeID, SellersItemIdentification, LotNumberID, MMI, CDEGuid, AuthoringToolId | 1 237 |
+| TypeID, SellersItemIdentification, LotNumberID, MMI, GlobalId (bSDD), AuthoringToolId, OrderableUnit H87 | 1 237 |
 | SE:BSAB (byggdel och produktionsresultat) | 1 237 |
 | IFC-klass (PredefinedType) | 1 041 (droppblecken är USERDEFINED och får Keyword i stället) |
 | IsExternal, FireRating | 1 237 |

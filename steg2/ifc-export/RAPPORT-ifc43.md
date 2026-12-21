@@ -90,15 +90,17 @@ Full tabell med bSDD-URI och Peppol-fält: [egenskapskontrakt-ifc43.json](egensk
 
 ## 7. Pipelinepåverkan
 
-XSLT:n är uppdaterad till v2.3 och läser IFC 4.3-bärarna. Kontrollerat i `testfall/TF1-fonster-MTO/xml/catalogue.xml` (018). För äldre BIP-exporter ger den samma BIP-innehåll (kontrollerat på 004).
+XSLT:n är uppdaterad till v2.4 och läser IFC 4.3-bärarna. Kontrollerat i `testfall/TF1–TF4/xml/catalogue.xml` (018) och med `check_catalogue.py`. För äldre BIP-exporter ger den samma BIP-innehåll (kontrollerat på 004).
 
 | Ändring i transformatorn | Status |
 |---|---|
-| GlobalId som egen AdditionalItemProperty (i dag namnet CDEGuid, 788 i TF1) | Kvar |
-| bSDD-URI i `cbc:ID` med `schemeDataURI` (i dag 0) | Kvar |
+| GlobalId som AdditionalItemProperty med bSDD-URI `…/class/<IfcKlass>/prop/Attributes/GlobalId` (v2.4) | Gjort, 1237/1237 |
+| bSDD-URI i `cbc:ID` (schemeID bSDD, `schemeDataURI` = IFC 4.3) på GlobalId och Harmony-egenskaperna (v2.4) | Gjort |
 | CommodityClassification: listID ZZZ med SE:BSAB, och IFC-klass | Gjort |
-| OrderableUnit H87 (styck) i stället för MTR (i dag MTR på alla 394 TF1-rader) | Kvar |
-| CDEGuid används inte (byt namn, se första raden) | Kvar |
+| OrderableUnit H87 (styck) i stället för MTR (v2.4). Varje rad är ett modellobjekt, så MTK används inte | Gjort, 1237/1237 |
+| CDEGuid används inte | Gjort, 0 i katalogerna |
+| BIP-egenskaperna (LotNumberID, MMI, TypeID) behåller NameCode `SE:BIP-koder` (guide 5.4 punkt 3) | Beslutat |
+| Meddelandekedjan (`make_messages.py`) skriver fortfarande CDEGuid | Öppet (F5) |
 | Harmony-egenskaper och fönstermått (Dimension WD/HT) | Gjort |
 | Status: bara NEW beställs | Gjort |
 | Description och våningsplan finns inte i IFC 4.3-kontraktet, så de saknas i katalogen | Öppet |
