@@ -4,7 +4,7 @@ Datum 2026-12-21. Modell: SBUF-modellen Hus 2 (`A-40-V-00.rvt`, SBUF 14489 Kv. E
 
 ## 1. Resultat
 
-Export 018 (IFC4X3_ADD2) är grön för alla 1 237 testfallsobjekt i 26 inköpspaket. Källa: [018/status-klar.md](iterationer/018-ifc43-utan-kolumnmappning/status-klar.md) och [018/report.md](iterationer/018-ifc43-utan-kolumnmappning/report.md).
+Export 018 (IFC4X3_ADD2) är grön för alla 1 237 testfallsobjekt i 26 inköpspaket. Export 020 (2026-12-21) från den synkade modellen, där mallen är rättad (Ä15), är också grön och ger samma katalog. Källa: [018/status-klar.md](iterationer/018-ifc43-utan-kolumnmappning/status-klar.md) och [018/report.md](iterationer/018-ifc43-utan-kolumnmappning/report.md).
 
 | Krav | Resultat | Källa |
 |---|---|---|
@@ -23,7 +23,7 @@ Export 018 (IFC4X3_ADD2) är grön för alla 1 237 testfallsobjekt i 26 inköpsp
 
 ## 2. Ändringar i Revit-modellen
 
-Gjorda i livesessionen, synkade av Jonatan. Loggar per rad (före/efter): [008](iterationer/008-live-andringar/andringar.md), [010](iterationer/010-live-reference/andringar.md), [014](iterationer/014-live-fas/andringar.md). Objektens ElementId och GlobalId är oförändrade. Inga objekt skapade eller borttagna.
+Gjorda i livesessionen, synkade av Jonatan. Loggar per rad (före/efter): [008](iterationer/008-live-andringar/andringar.md), [010](iterationer/010-live-reference/andringar.md), [014](iterationer/014-live-fas/andringar.md), [019](iterationer/019-live-mall/andringar.md). Objektens ElementId och GlobalId är oförändrade. Inga objekt skapade eller borttagna.
 
 | Ändring | Detalj | Varför | Status |
 |---|---|---|---|
@@ -35,7 +35,7 @@ Gjorda i livesessionen, synkade av Jonatan. Loggar per rad (före/efter): [008](
 | Ä12 | SE:BSAB via ClassificationCode(6–9). Assembly Code tömd på 33 typer (gamla värden i loggen) | Exportören märkte Assembly Code som Uniformat | Beslutat |
 | Ä13 | Structural = Yes på LP01, BJL01, BJL02. Function = Exterior på LP01 | LoadBearing och IsExternal rätt | Antagande (LP01 loftgång) |
 | Ä14 | IFC-parametermall och sparad exportinställning "BIM2BOM steg 2 IFC 4.3" (byggd i Revits dialog) | API-skapade mallar läses inte av exportören | Beslutat |
-| Ä15 | Mallens `Pset_ColumnCommon.Reference ← Type Mark` tas bort i exporttransaktionen | Gav pelarna typnamnet som Reference | Beslutat. Ska också tas bort i modellen (se 6) |
+| Ä15 | Mallens `Pset_ColumnCommon.Reference ← Type Mark` borttagen. Först i exporttransaktionen (018), sedan i modellens mall (019, 2026-12-21) | Gav pelarna typnamnet som Reference | Beslutat. Gjort i modellen |
 
 ## 3. Mappningstabell
 
@@ -62,7 +62,6 @@ Full tabell med bSDD-URI och Peppol-fält: [egenskapskontrakt-ifc43.json](egensk
 | MMI = 375 på alla testfallsobjekt | Exempelvärde för urval | Antagande |
 | LotNumberID `<TF>-<KATEGORI>-P<plan>` | Exempelformat | Antagande |
 | Harmony-exempelvärden (Ä8) | Modellen saknade värden | Antagande |
-| Export via RBP med Ä15 i transaktionen | Mallen i modellen har kvar pelarmappningen | Tills a1 är gjord |
 
 ## 5. Gaps
 
@@ -82,7 +81,7 @@ Full tabell med bSDD-URI och Peppol-fält: [egenskapskontrakt-ifc43.json](egensk
 
 | # | Fråga |
 |---|---|
-| F1 | a1: ta bort `Pset_ColumnCommon.Reference` i IFC-parametermallen och synka, så att export från dialogen blir rätt? |
+| F1 | Besvarad 2026-12-21: mappningen är borttagen i modellens mall (019) och modellen är synkad |
 | F2 | Ska guiden 5.2 skrivas om så att `Reference` bär typbeteckningen (G19)? |
 | F3 | Ska ClassificationCode-parametrarna bytas till Autodesks officiella GUID (G22)? |
 | F4 | Ska geometriavvikelserna mot referensen (G17) bli ett krav? |

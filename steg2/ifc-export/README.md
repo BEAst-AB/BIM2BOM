@@ -142,7 +142,7 @@ Från iteration 005 exporteras IFC 4.3 (IFC4X3_ADD2) med Revit 2027 från `model
 
 ### Ä15: mallens Reference-mappning
 
-Mallen **BIM2BOM steg 2 IFC 4.3** i modellen har en Common-mappning `Pset_ColumnCommon.Reference ← Type Mark`. Med den fick pelarna typnamnet (`200x200 - 2650mm`) som Reference på instansen (015–017). RBP-exporten tar bort mappningen i exporttransaktionen (`remove_common_reference`, rullas tillbaka). Ta bort den också i modellen, så att en export från dialogen blir rätt: öppna IFC-parametermallen **BIM2BOM steg 2 IFC 4.3** från exportinställningen, ta bort raden Reference under Pset_ColumnCommon och spara modellen. Övriga Common-Pset har ingen Reference-mappning i mallen och ska inte få någon.
+Mallen **BIM2BOM steg 2 IFC 4.3** i modellen har en Common-mappning `Pset_ColumnCommon.Reference ← Type Mark`. Med den fick pelarna typnamnet (`200x200 - 2650mm`) som Reference på instansen (015–017). Export 018 tog bort mappningen i exporttransaktionen (`remove_common_reference`, rullas tillbaka). Sedan 2026-12-21 (019) är den borttagen i modellens mall, så en export från dialogen blir rätt och RBP-skriptet har `remove_common_reference: False`. Övriga Common-Pset har ingen Reference-mappning i mallen och ska inte få någon.
 
 ```bash
 python steg2/ifc-export/rbp/run_rbp_ifc43.py --name 018-ifc43-utan-kolumnmappning --rvt "<models/SBUF 14489 …/A-40-V-00.rvt>" --stage "<tom mapp>" --variants inst43
@@ -155,3 +155,5 @@ python steg2/ifc-export/iterate_ifc43.py --name 018-ifc43-utan-kolumnmappning --
 | [016](iterationer/016-ifc43-typemark/report.md) | TypeID heter TypeMark | Inget värde. IDS grön |
 | [017](iterationer/017-ifc43-typeid/report.md) | BIP.TypeID ← Type Mark i mappningstabellen | TypeID 1 237/1 237. Pelarna kvar (Reference 0/15). [status-klar](iterationer/017-ifc43-typeid/status-klar.md) |
 | [018](iterationer/018-ifc43-utan-kolumnmappning/report.md) | Mallens Reference-mappning borttagen i exporttransaktionen (Ä15) | **Grönt.** Alla stoppvillkor, 1 237/1 237. [status-klar](iterationer/018-ifc43-utan-kolumnmappning/status-klar.md) |
+| [019](iterationer/019-live-mall/andringar.md) | Live: Pset_ColumnCommon.Reference borttagen ur modellens mall (Ä15), synkad 2026-12-21 | Ändringslogg |
+| [020](iterationer/020-ifc43-mall-utan-kolumnmappning/report.md) | Export från den synkade modellen, skriptet tar inte bort något | **Grönt.** Pelarna Reference = PB01/PB02 (15/15), IDS 0 fel. Katalogerna lika 018 (utom datum) |

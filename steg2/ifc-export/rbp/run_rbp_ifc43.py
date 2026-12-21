@@ -97,9 +97,9 @@ def config(name, variants, stage):
         "bip_mappings": [["LotNumberID", "LotNumberID"], ["MMI", "MMI"], ["TypeID", "Type Mark"]],
         "bip_entities": bip_entities(),
         "parameter_template": "BIM2BOM steg 2 IFC 4.3",
-        # Ä15: mallens Common-mappning av Reference tas bort i exporttransaktionen (rullas tillbaka).
-        # Mappningstabellen ger Reference <- Type Mark. Pset_ColumnCommon-mappningen gav typnamnet (015-017).
-        "remove_common_reference": True,
+        # Ä15: Pset_ColumnCommon.Reference gav pelarna typnamnet (015-017). 018 tog bort den i exporttransaktionen.
+        # Sedan 019 är den borttagen i modellens mall, så skriptet behöver inte göra det (True = ta bort ändå).
+        "remove_common_reference": False,
         "export_configuration": "BIM2BOM steg 2 IFC 4.3",
         "mapping_file": str(EXPORT / "BIM2BOM-steg2-ifc43-parametermappning.txt"),
         "ifc_export_dll": r"C:\Program Files\Autodesk\Revit 2027\Revit.IFC.Export.dll",
