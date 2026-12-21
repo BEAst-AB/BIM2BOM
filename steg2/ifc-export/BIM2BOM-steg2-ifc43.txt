@@ -1,0 +1,22 @@
+#
+# BIM2BOM steg 2, IFC 4.3-mappning - User Defined Property Set Definition File (Revit IFC-export)
+# Modell: SBUF-modellen Hus 2, A-40-V-00.rvt
+# Kontrakt: steg2/ifc-export/egenskapskontrakt-ifc43.json
+#
+# Harmony-egenskaperna (IsExternal, FireRating, AcousticRating, ThermalTransmittance, LoadBearing)
+# skrivs av Revits egna Pset_<Klass>Common (common psets pa). De definieras inte har, sa att inget
+# objekt far tva Pset med samma namn. Typbeteckning och status bars av Pset_<Klass>Common.Reference och
+# .Status (mappningstabellen), BSAB av IfcClassificationReference (SE:BSAB).
+#
+# BIP innehaller bara det som saknar standardbarare i IFC 4.3:
+#   LotNumberID  inkopspaket, etikett utan sarskild form (SE:BIP)
+#   MMI          processtatus (Harmony tabell 2.1.1), beslut 2026-12-18: bars av BIP.MMI
+#
+# Klasslistan innehaller inte IfcElement (da arver IfcOpeningElement egenskaperna, iteration 003).
+# TypeID: exportoren ignorerar Revit-kolumnen har (den ger Revits Type ID). Vardet kommer fran
+# mappningstabellen BIM2BOM-steg2-ifc43-parametermappning.txt (BIP TypeID <- Type Mark), iteration 017.
+#
+PropertySet:	BIP	I	IfcBuildingElementProxy, IfcBeam, IfcColumn, IfcCovering, IfcCurtainWall, IfcDiscreteAccessory, IfcDoor, IfcElectricAppliance, IfcFastener, IfcFurniture, IfcFurnishingElement, IfcMember, IfcPipeFitting, IfcPipeSegment, IfcPlate, IfcRailing, IfcRoof, IfcSanitaryTerminal, IfcSlab, IfcStair, IfcStairFlight, IfcSystemFurnitureElement, IfcTransportElement, IfcValve, IfcWall, IfcWallStandardCase, IfcWindow
+	LotNumberID			Label	LotNumberID
+	MMI					Label	MMI
+	TypeID				Label	Type Mark

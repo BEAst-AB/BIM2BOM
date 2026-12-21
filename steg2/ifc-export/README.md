@@ -114,3 +114,46 @@ Målet är att:
 | [004 klassisk](iterationer/004-revit2026-klassisk/report.md) | RBP, Revit 2026. `IfcElement` borttagen ur klasslistan, sessionsmallen satt | **Grönt.** 1 237/1 237 objekt med Tag och full BIP, alla 19 IDS-specar godkända, 0 avvikelser mot referensen, 1 237 Catalogue-rader i 26 inköpspaket och 0 utanför. Mallvarianten ([004 mall](iterationer/004-revit2026-mall/report.md)) ger fortfarande ingen BIP |
 
 **Slutsats:** exportera med den klassiska pset-filen `BIP-steg2.txt` (named options `ExportUserDefinedPsets` och `ExportUserDefinedPsetsFileName`), med sessionsmallens flaggor för common psets och base quantities påslagna. Mallen `Export - Hus 2` (IFCParameterTemplate) bär inte BIP i Revit 26.4 via API:t.
+
+## IFC 4.3 (Revit 2027, 2026-12)
+
+Sammanfattning, ändringar i modellen, gaps och frågor: [RAPPORT-ifc43.md](RAPPORT-ifc43.md).
+
+Från iteration 005 exporteras IFC 4.3 (IFC4X3_ADD2) med Revit 2027 från `models/SBUF 14489 …/A-40-V-00.rvt`, med den sparade exportinställningen **BIM2BOM steg 2 IFC 4.3**. Harmony-egenskaperna bärs av IFC:s standard-Pset, inte av BIP.
+
+| Fil | Vad |
+|---|---|
+| [egenskapskontrakt-ifc43.json](egenskapskontrakt-ifc43.json) | Kontraktet: Harmony → IFC 4.3 → bSDD → Peppol, med Revit-källa per egenskap |
+| [BIM2BOM-steg2-ifc43.txt](BIM2BOM-steg2-ifc43.txt) | Pset `BIP`: LotNumberID, MMI, TypeID |
+| [BIM2BOM-steg2-ifc43-parametermappning.txt](BIM2BOM-steg2-ifc43-parametermappning.txt) | Mappningstabellen: `Pset_<Klass>Common.Reference` och `BIP.TypeID` ← Type Mark, `Status` ← Phase Created |
+| [BIM2BOM-steg2-ifc43.ids](BIM2BOM-steg2-ifc43.ids) | IDS, en specifikation per IFC-klass. Krav: Tag, Reference och SE:BSAB finns. Inga krav på värden. Genereras av [make_ids_ifc43.py](make_ids_ifc43.py) |
+| [iterate_ifc43.py](iterate_ifc43.py) | Mäter en export: IDS, ID-kontrakt (inkl. BIP.TypeID = Type Mark), Harmony, Catalogue-rader |
+| [rbp/run_rbp_ifc43.py](rbp/run_rbp_ifc43.py) | Export med RBP. Modellen ändras i en transaktion som rullas tillbaka och sparas aldrig |
+
+### Beslut (2026-12-18)
+
+| Fråga | Beslut |
+|---|---|
+| MMI | Bärs av `BIP.MMI` |
+| LotNumberID | Etikett (IfcLabel) utan särskild form |
+| Manufacturer, ArticleNumber | Värden som Revit skriver ur familjerna utanför testfallen får stå kvar. Steg 2 skriver dem inte |
+| IDS | Kräver att egenskaperna finns, inte ett visst värde |
+| Reference | Kommer från mappningstabellen. IFC-parametermallen ska inte mappa Reference (Ä15) |
+
+### Ä15: mallens Reference-mappning
+
+Mallen **BIM2BOM steg 2 IFC 4.3** i modellen har en Common-mappning `Pset_ColumnCommon.Reference ← Type Mark`. Med den fick pelarna typnamnet (`200x200 - 2650mm`) som Reference på instansen (015–017). Export 018 tog bort mappningen i exporttransaktionen (`remove_common_reference`, rullas tillbaka). Sedan 2026-12-21 (019) är den borttagen i modellens mall, så en export från dialogen blir rätt och RBP-skriptet har `remove_common_reference: False`. Övriga Common-Pset har ingen Reference-mappning i mallen och ska inte få någon.
+
+```bash
+python steg2/ifc-export/rbp/run_rbp_ifc43.py --name 018-ifc43-utan-kolumnmappning --rvt "<models/SBUF 14489 …/A-40-V-00.rvt>" --stage "<tom mapp>" --variants inst43
+python steg2/ifc-export/iterate_ifc43.py --name 018-ifc43-utan-kolumnmappning --ifc steg2/ifc-export/iterationer/018-ifc43-utan-kolumnmappning/A-40-V-00_Hus2_IFC4X3_inst.ifc --prev 017-ifc43-typeid
+```
+
+| # | Export | Resultat |
+|---|---|---|
+| [015](iterationer/015-ifc43-installning/report.md) | Sparad exportinställning, pset-fil, mappningstabell | BIP och Harmony fulla. Pelarnas Reference = typnamn, BIP.TypeID = Revits Type ID |
+| [016](iterationer/016-ifc43-typemark/report.md) | TypeID heter TypeMark | Inget värde. IDS grön |
+| [017](iterationer/017-ifc43-typeid/report.md) | BIP.TypeID ← Type Mark i mappningstabellen | TypeID 1 237/1 237. Pelarna kvar (Reference 0/15). [status-klar](iterationer/017-ifc43-typeid/status-klar.md) |
+| [018](iterationer/018-ifc43-utan-kolumnmappning/report.md) | Mallens Reference-mappning borttagen i exporttransaktionen (Ä15) | **Grönt.** Alla stoppvillkor, 1 237/1 237. [status-klar](iterationer/018-ifc43-utan-kolumnmappning/status-klar.md) |
+| [019](iterationer/019-live-mall/andringar.md) | Live: Pset_ColumnCommon.Reference borttagen ur modellens mall (Ä15), synkad 2026-12-21 | Ändringslogg |
+| [020](iterationer/020-ifc43-mall-utan-kolumnmappning/report.md) | Export från den synkade modellen, skriptet tar inte bort något | **Grönt.** Pelarna Reference = PB01/PB02 (15/15), IDS 0 fel. Katalogerna lika 018 (utom datum) |

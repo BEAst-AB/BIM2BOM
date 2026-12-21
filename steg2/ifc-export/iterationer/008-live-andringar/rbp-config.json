@@ -1,0 +1,288 @@
+{
+ "out_dir": "<repo>/steg2\\ifc-export\\iterationer\\008-live-andringar",
+ "module_dir": "<repo>/steg2\\ifc-export\\rbp",
+ "file_stem": "A-40-V-00_Hus2",
+ "view": "Export - Hus 2",
+ "shared_parameters_out": "<repo>/steg2\\ifc-export\\BIM2BOM-steg2-ifc43-SharedParameters.txt",
+ "example_values": "<repo>/steg2\\ifc-export\\exempelvarden.json",
+ "example_values_ifc43": "<repo>/steg2\\ifc-export\\exempelvarden-ifc43.json",
+ "psets_file": "<repo>/steg2\\ifc-export\\BIM2BOM-steg2-ifc43.txt",
+ "mmi": "375",
+ "parameters": [
+  {
+   "name": "MMI",
+   "guid": "65b8573b-1e13-4f3d-835b-f8566502c4b1",
+   "binding": "instance",
+   "categories": "model",
+   "description": "Ä1. Modell Mognads Index, interim BIP.MMI (öppet: bärare i IFC 4.3)"
+  },
+  {
+   "name": "LotNumberID",
+   "guid": "9911f41c-6818-47f4-bbd4-570aa0b870b8",
+   "binding": "instance",
+   "categories": "model",
+   "description": "Ä2. Inköpspaket, BIP.LotNumberID (antagande)"
+  },
+  {
+   "name": "AcousticRating",
+   "guid": "09eb9b26-1e52-469f-b748-abe10b3f3b1a",
+   "binding": "type",
+   "categories": [
+    "Walls",
+    "Windows",
+    "Floors",
+    "GenericModel",
+    "StructuralColumns"
+   ],
+   "description": "Ä8. Pset_<Klass>Common.AcousticRating"
+  },
+  {
+   "name": "ThermalTransmittance",
+   "guid": "477aea54-e72a-4213-8d26-5b0059d6d7f2",
+   "spec": "htc",
+   "binding": "type",
+   "categories": [
+    "Walls",
+    "Windows"
+   ],
+   "description": "Ä8. Pset_<Klass>Common.ThermalTransmittance, W/(m²·K)"
+  },
+  {
+   "name": "FireRating",
+   "guid": "a6ad0b33-4137-4c95-8ccb-70f2f714c25e",
+   "binding": "type",
+   "categories": [
+    "Windows",
+    "Floors",
+    "GenericModel",
+    "StructuralColumns"
+   ],
+   "description": "Ä8. Pset_<Klass>Common.FireRating för kategorier utan inbyggd Fire Rating"
+  },
+  {
+   "name": "Pset_WindowCommon.Status",
+   "guid": "3ed862de-8a7c-47ce-b091-b3609c93ddf7",
+   "binding": "type",
+   "categories": [
+    "Windows"
+   ],
+   "description": "Ä9. Pset_WindowCommon.Status (test av namnformen Pset.Egenskap)"
+  },
+  {
+   "name": "Status",
+   "guid": "84c0c8c3-e8ee-41aa-b2e0-eebe1303752c",
+   "binding": "type",
+   "categories": [
+    "Walls",
+    "Floors",
+    "GenericModel",
+    "StructuralColumns"
+   ],
+   "description": "Ä9. Pset_<Klass>Common.Status (test av namnformen Egenskap)"
+  },
+  {
+   "name": "IfcName[Type]",
+   "guid": "f3134887-b44c-4780-bd94-be7cab659714",
+   "binding": "type",
+   "categories": [
+    "Walls",
+    "Windows",
+    "Floors",
+    "GenericModel",
+    "StructuralColumns"
+   ],
+   "description": "Ä10. IfcTypeObject.Name = Type Mark"
+  },
+  {
+   "name": "IfcObjectType",
+   "guid": "17cc357d-f2c9-446b-9f94-9e7bb5a5333a",
+   "binding": "type",
+   "categories": [
+    "GenericModel"
+   ],
+   "description": "Ä11. ObjectType när PredefinedType = USERDEFINED (droppbleck)"
+  },
+  {
+   "name": "IfcElementType[Type]",
+   "guid": "817252cc-be0a-482a-85ef-dd5072f5d8f2",
+   "binding": "type",
+   "categories": [
+    "GenericModel"
+   ],
+   "description": "Ä11. ElementType på typen när PredefinedType = USERDEFINED (droppbleck)"
+  },
+  {
+   "name": "ClassificationCode(6)",
+   "guid": "db9d5ab9-f62b-40b2-949a-e9419f8d933c",
+   "binding": "type",
+   "categories": [
+    "Walls",
+    "Windows",
+    "Floors",
+    "GenericModel",
+    "StructuralColumns"
+   ],
+   "description": "Ä12. SE:BSAB byggdel (Keynote)"
+  },
+  {
+   "name": "ClassificationCode(7)",
+   "guid": "393c9c29-c462-4da9-b7a7-a6938804bef3",
+   "binding": "type",
+   "categories": [
+    "Walls",
+    "Windows",
+    "Floors",
+    "GenericModel",
+    "StructuralColumns"
+   ],
+   "description": "Ä12. SE:BSAB produktionsresultat 1 (Assembly Code)"
+  },
+  {
+   "name": "ClassificationCode(8)",
+   "guid": "1e339db5-61a4-449b-bf07-3b95c5c64b60",
+   "binding": "type",
+   "categories": [
+    "Walls",
+    "Windows",
+    "Floors",
+    "GenericModel",
+    "StructuralColumns"
+   ],
+   "description": "Ä12. SE:BSAB produktionsresultat 2"
+  },
+  {
+   "name": "ClassificationCode(9)",
+   "guid": "dd5c67f7-3864-4704-b306-1aad1b91e21b",
+   "binding": "type",
+   "categories": [
+    "Walls",
+    "Windows",
+    "Floors",
+    "GenericModel",
+    "StructuralColumns"
+   ],
+   "description": "Ä12. SE:BSAB produktionsresultat 3"
+  }
+ ],
+ "status": "NEW",
+ "status_parameters": [
+  "Pset_WindowCommon.Status",
+  "Status"
+ ],
+ "type_name_parameter": "IfcName[Type]",
+ "predefined_types": [
+  [
+   "FO",
+   "WINDOW"
+  ],
+  [
+   "FF",
+   "WINDOW"
+  ],
+  [
+   "FD",
+   "WINDOW"
+  ],
+  [
+   "DPB",
+   "USERDEFINED"
+  ],
+  [
+   "ISO",
+   "INSULATION"
+  ],
+  [
+   "IVB",
+   "SOLIDWALL"
+  ],
+  [
+   "IV",
+   "PARTITIONING"
+  ],
+  [
+   "YVB",
+   "SOLIDWALL"
+  ],
+  [
+   "PB",
+   "COLUMN"
+  ],
+  [
+   "LP",
+   "FLOOR"
+  ],
+  [
+   "BJL",
+   "FLOOR"
+  ]
+ ],
+ "userdefined_types": {
+  "DPB": "FLASHING"
+ },
+ "userdefined_parameters": [
+  "IfcObjectType",
+  "IfcElementType[Type]"
+ ],
+ "bip_properties": [
+  "LotNumberID",
+  "MMI"
+ ],
+ "bip_entities": [
+  "IfcBuildingElementProxy",
+  "IfcBeam",
+  "IfcColumn",
+  "IfcCovering",
+  "IfcCurtainWall",
+  "IfcDiscreteAccessory",
+  "IfcDoor",
+  "IfcElectricAppliance",
+  "IfcFastener",
+  "IfcFurniture",
+  "IfcFurnishingElement",
+  "IfcMember",
+  "IfcPipeFitting",
+  "IfcPipeSegment",
+  "IfcPlate",
+  "IfcRailing",
+  "IfcRoof",
+  "IfcSanitaryTerminal",
+  "IfcSlab",
+  "IfcStair",
+  "IfcStairFlight",
+  "IfcSystemFurnitureElement",
+  "IfcTransportElement",
+  "IfcValve",
+  "IfcWall",
+  "IfcWallStandardCase",
+  "IfcWindow"
+ ],
+ "bsab_prefix": "[SE:BSAB]",
+ "classification_parameters": [
+  "ClassificationCode(6)",
+  "ClassificationCode(7)",
+  "ClassificationCode(8)",
+  "ClassificationCode(9)"
+ ],
+ "clear_assembly_code": true,
+ "load_bearing_types": [
+  "LP01",
+  "BJL01",
+  "BJL02"
+ ],
+ "exterior_types": [
+  "LP01"
+ ],
+ "variants": [
+  {
+   "name": "IFC4X3",
+   "version": "IFC4x3",
+   "psets": "fil"
+  },
+  {
+   "name": "IFC4RV",
+   "version": "IFC4RV",
+   "psets": "fil"
+  }
+ ],
+ "parameter_template": "BIM2BOM steg 2 IFC 4.3"
+}

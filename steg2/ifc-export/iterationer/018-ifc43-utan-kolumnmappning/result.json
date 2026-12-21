@@ -1,0 +1,61 @@
+{
+ "borttagna_common_mappningar": {
+  "borttagen i": ["Pset_ColumnCommon"],
+  "efter": {
+   "Pset_ColumnCommon": []
+  },
+  "egenskap": "Reference",
+  "mall": "BIM2BOM steg 2 IFC 4.3"
+ },
+ "exports": {
+  "IFC4X3_inst": {
+   "path": "<repo>/steg2\\ifc-export\\iterationer\\018-ifc43-utan-kolumnmappning\\A-40-V-00_Hus2_IFC4X3_inst.ifc",
+   "returned": true,
+   "size": 44035412,
+   "version": "IFC4x3"
+  }
+ },
+ "revit": "27.0.10.13",
+ "rvt": "<temp>",
+ "sessionsmall": {
+  "IFC4X3_inst": {
+   "Export2DElements": "True",
+   "ExportBaseQuantities": "True",
+   "ExportIFCCommonPropertySets": "True",
+   "ExportInternalRevitPropertySets": "False",
+   "ExportRoomsInView": "True",
+   "ExportUserDefinedParameterMapping": "True",
+   "ExportUserDefinedPsets": "True",
+   "IFCVersion": "IFC4x3",
+   "Name": "BIM2BOM steg 2 IFC 4.3",
+   "PropertyMapping": "BIM2BOM steg 2 IFC 4.3",
+   "UseTypeNameOnlyForIfcType": "True",
+   "UseTypePropertiesInInstacePSets": "True",
+   "mapping_file": "BIM2BOM-steg2-ifc43-parametermappning.txt",
+   "psets_file": "BIM2BOM-steg2-ifc43.txt"
+  }
+ },
+ "\u00e4ndringar": {
+  "kontroll": {
+   "LotNumberID": 1237,
+   "MMI": 1237,
+   "aktiv mall": {
+    "base_quantities": true,
+    "common": true,
+    "common_mappning": {
+     "Pset_ColumnCommon": ["Reference <- Type Mark"]
+    },
+    "namn": "BIM2BOM steg 2 IFC 4.3",
+    "psets": [{
+      "klasser": 0,
+      "mappning": ["LotNumberID <- LotNumberID", "MMI <- MMI"],
+      "namn": "BIP"
+     }],
+    "revit_psets": false,
+    "ud": true
+   },
+   "objekt": 1237,
+   "ok": true
+  }
+ }
+}

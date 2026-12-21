@@ -1,0 +1,13 @@
+# BIM2BOM steg 2 - parametermappning (Revit IFC-export, ExportUserDefinedParameterMapping)
+# Format: <Pset>	<IFC-egenskap>	<Revit-parameter>
+Pset_WallCommon	Reference	Type Mark
+Pset_WindowCommon	Reference	Type Mark
+Pset_CoveringCommon	Reference	Type Mark
+Pset_ColumnCommon	Reference	Type Mark
+Pset_SlabCommon	Reference	Type Mark
+Pset_WallCommon	Status	Phase Created
+Pset_WindowCommon	Status	Phase Created
+Pset_CoveringCommon	Status	Phase Created
+Pset_ColumnCommon	Status	Phase Created
+Pset_SlabCommon	Status	Phase Created
+BIP	TypeID	Type Mark

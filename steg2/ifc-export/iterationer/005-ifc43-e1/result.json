@@ -1,0 +1,335 @@
+{
+ "exports": {
+  "IFC4RV": {
+   "path": "<repo>/steg2\\ifc-export\\iterationer\\005-ifc43-e1\\A-40-V-00_Hus2_IFC4RV.ifc",
+   "returned": true,
+   "size": 47926900,
+   "version": "IFC4RV"
+  },
+  "IFC4X3": {
+   "path": "<repo>/steg2\\ifc-export\\iterationer\\005-ifc43-e1\\A-40-V-00_Hus2_IFC4X3.ifc",
+   "returned": true,
+   "size": 40851429,
+   "version": "IFC4x3"
+  }
+ },
+ "revit": "27.0.10.13",
+ "rvt": "<temp>",
+ "sessionsmall": "<In-Session Setup>",
+ "\u00e4ndringar": {
+  "bindningar": {
+   "AcousticRating": true,
+   "ClassificationCode(6)": true,
+   "ClassificationCode(7)": true,
+   "ClassificationCode(8)": true,
+   "ClassificationCode(9)": true,
+   "FireRating": true,
+   "IfcName[Type]": true,
+   "LotNumberID": true,
+   "MMI": true,
+   "Pset_WindowCommon.Status": true,
+   "Status": true,
+   "ThermalTransmittance": true
+  },
+  "fel": [],
+  "typer": 33,
+  "\u00c41-\u00c42": {
+   "objekt": 1237
+  },
+  "\u00c410": {
+   "BJL01": "IfcName[Type]",
+   "BJL02": "IfcName[Type]",
+   "DPB01": "IfcName[Type]",
+   "DPB02": "IfcName[Type]",
+   "DPB03": "IfcName[Type]",
+   "DPB04": "IfcName[Type]",
+   "FD01": "IfcName[Type]",
+   "FD02": "IfcName[Type]",
+   "FF01": "IfcName[Type]",
+   "FF02": "IfcName[Type]",
+   "FF03": "IfcName[Type]",
+   "FO01": "IfcName[Type]",
+   "FO02": "IfcName[Type]",
+   "FO03": "IfcName[Type]",
+   "FO04": "IfcName[Type]",
+   "ISO01": "IfcName[Type]",
+   "IV01": "IfcName[Type]",
+   "IV02": "IfcName[Type]",
+   "IV03": "IfcName[Type]",
+   "IV04": "IfcName[Type]",
+   "IV05": "IfcName[Type]",
+   "IV06": "IfcName[Type]",
+   "IV07": "IfcName[Type]",
+   "IV08": "IfcName[Type]",
+   "IV10": "IfcName[Type]",
+   "IVB01": "IfcName[Type]",
+   "IVB02": "IfcName[Type]",
+   "LP01": "IfcName[Type]",
+   "PB01": "IfcName[Type]",
+   "PB02": "IfcName[Type]",
+   "PB03": "IfcName[Type]",
+   "PB04": "IfcName[Type]",
+   "YVB01": "IfcName[Type]"
+  },
+  "\u00c411": {
+   "BJL01": "FLOOR",
+   "BJL02": "FLOOR",
+   "DPB01": "FLASHING",
+   "DPB02": "FLASHING",
+   "DPB03": "FLASHING",
+   "DPB04": "FLASHING",
+   "FD01": "WINDOW",
+   "FD02": "WINDOW",
+   "FF01": "WINDOW",
+   "FF02": "WINDOW",
+   "FF03": "WINDOW",
+   "FO01": "WINDOW",
+   "FO02": "WINDOW",
+   "FO03": "WINDOW",
+   "FO04": "WINDOW",
+   "ISO01": "INSULATION",
+   "IV01": "PARTITIONING",
+   "IV02": "PARTITIONING",
+   "IV03": "PARTITIONING",
+   "IV04": "PARTITIONING",
+   "IV05": "PARTITIONING",
+   "IV06": "PARTITIONING",
+   "IV07": "PARTITIONING",
+   "IV08": "PARTITIONING",
+   "IV10": "PARTITIONING",
+   "IVB01": "SOLIDWALL",
+   "IVB02": "SOLIDWALL",
+   "LP01": "FLOOR",
+   "PB01": "COLUMN",
+   "PB02": "COLUMN",
+   "PB03": "COLUMN",
+   "PB04": "COLUMN",
+   "YVB01": "SOLIDWALL"
+  },
+  "\u00c412": {
+   "BJL01": ["[SE:BSAB]27.F/11:Byggdel", "[SE:BSAB]ESE.241:Produktionsresultat"],
+   "BJL02": ["[SE:BSAB]27.F/31:Byggdel", "[SE:BSAB]GSC.61:Produktionsresultat"],
+   "DPB01": ["[SE:BSAB]45.B:Byggdel", "[SE:BSAB]JTJ.5221:Produktionsresultat"],
+   "DPB02": ["[SE:BSAB]45.B:Byggdel", "[SE:BSAB]JTJ.5221:Produktionsresultat"],
+   "DPB03": ["[SE:BSAB]45.B:Byggdel", "[SE:BSAB]JTJ.5221:Produktionsresultat"],
+   "DPB04": ["[SE:BSAB]45.B:Byggdel", "[SE:BSAB]JTJ.5221:Produktionsresultat"],
+   "FD01": ["[SE:BSAB]42.DB:Byggdel", "[SE:BSAB]NSC.11:Produktionsresultat"],
+   "FD02": ["[SE:BSAB]42.DB:Byggdel", "[SE:BSAB]NSC.11:Produktionsresultat"],
+   "FF01": ["[SE:BSAB]42.DB:Byggdel", "[SE:BSAB]NSC.11:Produktionsresultat"],
+   "FF02": ["[SE:BSAB]42.DB:Byggdel", "[SE:BSAB]NSC.11:Produktionsresultat"],
+   "FF03": ["[SE:BSAB]42.DB:Byggdel", "[SE:BSAB]NSC.11:Produktionsresultat"],
+   "FO01": ["[SE:BSAB]42.DB:Byggdel", "[SE:BSAB]NSC.11:Produktionsresultat"],
+   "FO02": ["[SE:BSAB]42.DB:Byggdel", "[SE:BSAB]NSC.11:Produktionsresultat"],
+   "FO03": ["[SE:BSAB]42.DB:Byggdel", "[SE:BSAB]NSC.11:Produktionsresultat"],
+   "FO04": ["[SE:BSAB]42.DB:Byggdel", "[SE:BSAB]NSC.11:Produktionsresultat"],
+   "ISO01": ["[SE:BSAB]27.C:Byggdel", "[SE:BSAB]IBE.2:Produktionsresultat"],
+   "IV01": ["[SE:BSAB]43.CB:Byggdel", "[SE:BSAB]HSB.1121:Produktionsresultat", "[SE:BSAB]KEB.21:Produktionsresultat", "[SE:BSAB]KBC.3212:Produktionsresultat"],
+   "IV02": ["[SE:BSAB]43.CB:Byggdel", "[SE:BSAB]HSB.1121:Produktionsresultat", "[SE:BSAB]KEB.21:Produktionsresultat", "[SE:BSAB]KBC.3212:Produktionsresultat"],
+   "IV03": ["[SE:BSAB]43.CB:Byggdel", "[SE:BSAB]HSB.1121:Produktionsresultat", "[SE:BSAB]KEB.21:Produktionsresultat", "[SE:BSAB]KBC.3212:Produktionsresultat"],
+   "IV04": ["[SE:BSAB]43.CB:Byggdel", "[SE:BSAB]HSB.1121:Produktionsresultat", "[SE:BSAB]KEB.21:Produktionsresultat", "[SE:BSAB]KBC.3212:Produktionsresultat"],
+   "IV05": ["[SE:BSAB]43.CB:Byggdel", "[SE:BSAB]HSB.1121:Produktionsresultat", "[SE:BSAB]KEB.21:Produktionsresultat", "[SE:BSAB]KBC.3212:Produktionsresultat"],
+   "IV06": ["[SE:BSAB]43.CB:Byggdel", "[SE:BSAB]HSB.1121:Produktionsresultat", "[SE:BSAB]KEB.21:Produktionsresultat", "[SE:BSAB]KBC.3212:Produktionsresultat"],
+   "IV07": ["[SE:BSAB]43.CB:Byggdel", "[SE:BSAB]HSB.1121:Produktionsresultat", "[SE:BSAB]KEB.21:Produktionsresultat", "[SE:BSAB]KBC.3212:Produktionsresultat"],
+   "IV08": ["[SE:BSAB]43.CB:Byggdel", "[SE:BSAB]HSB.1121:Produktionsresultat", "[SE:BSAB]KEB.21:Produktionsresultat", "[SE:BSAB]KBC.3212:Produktionsresultat"],
+   "IV10": ["[SE:BSAB]43.CB:Byggdel", "[SE:BSAB]HSB.1121:Produktionsresultat", "[SE:BSAB]KEB.21:Produktionsresultat", "[SE:BSAB]KBC.3212:Produktionsresultat"],
+   "IVB01": ["[SE:BSAB]27.B:Byggdel", "[SE:BSAB]GSC.52:Produktionsresultat"],
+   "IVB02": ["[SE:BSAB]27.B:Byggdel", "[SE:BSAB]GSC.52:Produktionsresultat"],
+   "LP01": ["[SE:BSAB]27.F/31:Byggdel", "[SE:BSAB]GSC.652:Produktionsresultat"],
+   "PB01": ["[SE:BSAB]27.D:Byggdel", "[SE:BSAB]GSC.41:Produktionsresultat"],
+   "PB02": ["[SE:BSAB]27.D:Byggdel", "[SE:BSAB]GSC.41:Produktionsresultat"],
+   "PB03": ["[SE:BSAB]27.D:Byggdel", "[SE:BSAB]GSC.41:Produktionsresultat"],
+   "PB04": ["[SE:BSAB]27.D:Byggdel", "[SE:BSAB]GSC.41:Produktionsresultat"],
+   "YVB01": ["[SE:BSAB]27.C:Byggdel", "[SE:BSAB]GSC.51:Produktionsresultat"]
+  },
+  "\u00c413": {
+   "BJL01": {
+    "Structural satt till Yes": 12,
+    "av": 13
+   },
+   "BJL02": {
+    "Structural satt till Yes": 1,
+    "av": 1
+   },
+   "LP01": {
+    "Structural satt till Yes": 5,
+    "av": 5
+   },
+   "LP01 Function": "Exterior"
+  },
+  "\u00c48": {
+   "BJL01": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "FireRating"
+   },
+   "BJL02": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "FireRating"
+   },
+   "DPB01": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "FireRating"
+   },
+   "DPB02": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "FireRating"
+   },
+   "DPB03": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "FireRating"
+   },
+   "DPB04": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "FireRating"
+   },
+   "FD01": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "FireRating",
+    "ThermalTransmittance": "ThermalTransmittance"
+   },
+   "FD02": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "FireRating",
+    "ThermalTransmittance": "ThermalTransmittance"
+   },
+   "FF01": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "FireRating",
+    "ThermalTransmittance": "ThermalTransmittance"
+   },
+   "FF02": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "FireRating",
+    "ThermalTransmittance": "ThermalTransmittance"
+   },
+   "FF03": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "FireRating",
+    "ThermalTransmittance": "ThermalTransmittance"
+   },
+   "FO01": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "FireRating",
+    "ThermalTransmittance": "ThermalTransmittance"
+   },
+   "FO02": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "FireRating",
+    "ThermalTransmittance": "ThermalTransmittance"
+   },
+   "FO03": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "Fire Rating, FireRating",
+    "ThermalTransmittance": "ThermalTransmittance"
+   },
+   "FO04": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "Fire Rating, FireRating",
+    "ThermalTransmittance": "ThermalTransmittance"
+   },
+   "ISO01": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "Fire Rating"
+   },
+   "IV01": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "Fire Rating"
+   },
+   "IV02": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "Fire Rating"
+   },
+   "IV03": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "Fire Rating"
+   },
+   "IV04": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "Fire Rating"
+   },
+   "IV05": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "Fire Rating"
+   },
+   "IV06": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "Fire Rating"
+   },
+   "IV07": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "Fire Rating"
+   },
+   "IV08": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "Fire Rating"
+   },
+   "IV10": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "Fire Rating"
+   },
+   "IVB01": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "Fire Rating"
+   },
+   "IVB02": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "Fire Rating"
+   },
+   "LP01": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "FireRating"
+   },
+   "PB01": {
+    "FireRating": "FireRating"
+   },
+   "PB02": {
+    "FireRating": "FireRating"
+   },
+   "PB03": {
+    "FireRating": "FireRating"
+   },
+   "PB04": {
+    "FireRating": "FireRating"
+   },
+   "YVB01": {
+    "AcousticRating": "AcousticRating",
+    "FireRating": "Fire Rating",
+    "ThermalTransmittance": "ThermalTransmittance"
+   }
+  },
+  "\u00c49": {
+   "BJL01": "Status",
+   "BJL02": "Status",
+   "DPB01": "Status",
+   "DPB02": "Status",
+   "DPB03": "Status",
+   "DPB04": "Status",
+   "FD01": "Pset_WindowCommon.Status",
+   "FD02": "Pset_WindowCommon.Status",
+   "FF01": "Pset_WindowCommon.Status",
+   "FF02": "Pset_WindowCommon.Status",
+   "FF03": "Pset_WindowCommon.Status",
+   "FO01": "Pset_WindowCommon.Status",
+   "FO02": "Pset_WindowCommon.Status",
+   "FO03": "Pset_WindowCommon.Status",
+   "FO04": "Pset_WindowCommon.Status",
+   "ISO01": "Status",
+   "IV01": "Status",
+   "IV02": "Status",
+   "IV03": "Status",
+   "IV04": "Status",
+   "IV05": "Status",
+   "IV06": "Status",
+   "IV07": "Status",
+   "IV08": "Status",
+   "IV10": "Status",
+   "IVB01": "Status",
+   "IVB02": "Status",
+   "LP01": "Status",
+   "PB01": "Status",
+   "PB02": "Status",
+   "PB03": "Status",
+   "PB04": "Status",
+   "YVB01": "Status"
+  }
+ }
+}

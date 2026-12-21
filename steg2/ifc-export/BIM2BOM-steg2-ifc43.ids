@@ -1,0 +1,541 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ids xmlns="http://standards.buildingsmart.org/IDS" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd">
+    <info>
+        <title>BIM2BOM steg 2 – IFC 4.3 – SBUF-modellen Hus 2</title>
+        <version>0.5</version>
+        <description>Krav: Tag, typbeteckning (Reference) och SE:BSAB. Övriga egenskaper valbara. IFC 4.3-namn och bSDD-URI:er. BIP bär LotNumberID (etikett, fri form), MMI och TypeID (från Revit Type Mark via mappningstabellen).</description>
+        <author>jonatan.jacobsson@byggstyrning.se</author>
+        <purpose>Validering av IFC-export före Catalogue Request/Catalogue (steg 2)</purpose>
+    </info>
+    <specifications>
+        <specification name="IfcWindow – BIM2BOM" ifcVersion="IFC4 IFC4X3_ADD2" description="Testfallsobjekt (BIP.LotNumberID finns). Krav: Tag, typbeteckning och SE:BSAB. Övrigt valbart.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCWINDOW</simpleValue>
+                    </name>
+                </entity>
+                <property>
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>LotNumberID</simpleValue>
+                    </baseName>
+                </property>
+            </applicability>
+            <requirements>
+                <classification cardinality="required" instructions="Krav. BSAB 96. Revit: ClassificationCode(6)–(9) från Keynote och Assembly Code">
+                    <system>
+                        <simpleValue>SE:BSAB</simpleValue>
+                    </system>
+                </classification>
+                <attribute cardinality="required" instructions="Krav. AuthoringToolId = Revit ElementId, skrivs av Revits IFC-export">
+                    <name>
+                        <simpleValue>Tag</simpleValue>
+                    </name>
+                </attribute>
+                <property dataType="IFCIDENTIFIER" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow/prop/Pset_WindowCommon/Reference" cardinality="required" instructions="Krav. Typbeteckning (guide 4.1). Revit: Type Mark via mappningstabellen">
+                    <propertySet>
+                        <simpleValue>Pset_WindowCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>Reference</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" cardinality="required" instructions="Urval: testfallsobjekt. Inköpspaket, etikett utan särskild form (SE:BIP). Revit: LotNumberID">
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>LotNumberID</simpleValue>
+                    </baseName>
+                </property>
+                <property cardinality="optional" instructions="Valbar. Processtatus (Harmony: Process Status Code), bärs av BIP.MMI. Revit: MMI">
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>MMI</simpleValue>
+                    </baseName>
+                </property>
+                <property cardinality="optional" instructions="Valbar. Revit: Type Mark via mappningstabellen (samma källa som Reference). Utan mappningen tar exporten Revits Type ID">
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>TypeID</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow/prop/Pset_WindowCommon/AcousticRating" cardinality="optional" instructions="Valbar. AcousticRating (Harmony: Acoustical property). Revit: Projektparametern AcousticRating (Ä8, typ). Familjernas Sound Rating är tom">
+                    <propertySet>
+                        <simpleValue>Pset_WindowCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>AcousticRating</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow/prop/Pset_WindowCommon/FireRating" cardinality="optional" instructions="Valbar. FireRating (Harmony: Fire rating). Revit: Fire Rating / FireRating (familjens shared parameter, typ) eller projektparametern FireRating (Ä8)">
+                    <propertySet>
+                        <simpleValue>Pset_WindowCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>FireRating</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCBOOLEAN" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow/prop/Pset_WindowCommon/IsExternal" cardinality="optional" instructions="Valbar. IsExternal (Harmony: External). Revit: Beräknas av exportören från värdväggens Function">
+                    <propertySet>
+                        <simpleValue>Pset_WindowCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>IsExternal</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCTHERMALTRANSMITTANCEMEASURE" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow/prop/Pset_WindowCommon/ThermalTransmittance" cardinality="optional" instructions="Valbar. ThermalTransmittance (Harmony: U-value). Revit: Projektparametern ThermalTransmittance (Ä8, typ, Heat Transfer Coefficient). Inbyggd Thermal Transmittance (U) är skrivskyddad">
+                    <propertySet>
+                        <simpleValue>Pset_WindowCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>ThermalTransmittance</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow/prop/Pset_WindowCommon/Status" cardinality="optional" instructions="Valbar. Revit: Phase Created via mappningstabellen (fasen NEW)">
+                    <propertySet>
+                        <simpleValue>Pset_WindowCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>Status</simpleValue>
+                    </baseName>
+                </property>
+                <property uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow/prop/Pset_ManufacturerTypeInformation/Manufacturer" cardinality="optional" instructions="Valbar. Svar från leverantören. Skrivs inte i projekteringen">
+                    <propertySet>
+                        <simpleValue>Pset_ManufacturerTypeInformation</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>Manufacturer</simpleValue>
+                    </baseName>
+                </property>
+                <property uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow/prop/Pset_ManufacturerTypeInformation/ArticleNumber" cardinality="optional" instructions="Valbar. Svar från leverantören. Skrivs inte i projekteringen">
+                    <propertySet>
+                        <simpleValue>Pset_ManufacturerTypeInformation</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>ArticleNumber</simpleValue>
+                    </baseName>
+                </property>
+                <property uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow/prop/Pset_ManufacturerTypeInformation/GlobalTradeItemNumber" cardinality="optional" instructions="Valbar. Svar från leverantören. Skrivs inte i projekteringen">
+                    <propertySet>
+                        <simpleValue>Pset_ManufacturerTypeInformation</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>GlobalTradeItemNumber</simpleValue>
+                    </baseName>
+                </property>
+                <property uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWindow/prop/Pset_ManufacturerOccurrence/SerialNumber" cardinality="optional" instructions="Valbar. Svar från leverantören. Skrivs inte i projekteringen">
+                    <propertySet>
+                        <simpleValue>Pset_ManufacturerOccurrence</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>SerialNumber</simpleValue>
+                    </baseName>
+                </property>
+            </requirements>
+        </specification>
+        <specification name="IfcCovering – BIM2BOM" ifcVersion="IFC4 IFC4X3_ADD2" description="Testfallsobjekt (BIP.LotNumberID finns). Krav: Tag, typbeteckning och SE:BSAB. Övrigt valbart.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCCOVERING</simpleValue>
+                    </name>
+                </entity>
+                <property>
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>LotNumberID</simpleValue>
+                    </baseName>
+                </property>
+            </applicability>
+            <requirements>
+                <classification cardinality="required" instructions="Krav. BSAB 96. Revit: ClassificationCode(6)–(9) från Keynote och Assembly Code">
+                    <system>
+                        <simpleValue>SE:BSAB</simpleValue>
+                    </system>
+                </classification>
+                <attribute cardinality="required" instructions="Krav. AuthoringToolId = Revit ElementId, skrivs av Revits IFC-export">
+                    <name>
+                        <simpleValue>Tag</simpleValue>
+                    </name>
+                </attribute>
+                <property dataType="IFCIDENTIFIER" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCovering/prop/Pset_CoveringCommon/Reference" cardinality="required" instructions="Krav. Typbeteckning (guide 4.1). Revit: Type Mark via mappningstabellen">
+                    <propertySet>
+                        <simpleValue>Pset_CoveringCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>Reference</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" cardinality="required" instructions="Urval: testfallsobjekt. Inköpspaket, etikett utan särskild form (SE:BIP). Revit: LotNumberID">
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>LotNumberID</simpleValue>
+                    </baseName>
+                </property>
+                <property cardinality="optional" instructions="Valbar. Processtatus (Harmony: Process Status Code), bärs av BIP.MMI. Revit: MMI">
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>MMI</simpleValue>
+                    </baseName>
+                </property>
+                <property cardinality="optional" instructions="Valbar. Revit: Type Mark via mappningstabellen (samma källa som Reference). Utan mappningen tar exporten Revits Type ID">
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>TypeID</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCovering/prop/Pset_CoveringCommon/AcousticRating" cardinality="optional" instructions="Valbar. AcousticRating (Harmony: Acoustical property). Revit: Projektparametern AcousticRating (Ä8, typ). Familjernas Sound Rating är tom">
+                    <propertySet>
+                        <simpleValue>Pset_CoveringCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>AcousticRating</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCovering/prop/Pset_CoveringCommon/FireRating" cardinality="optional" instructions="Valbar. FireRating (Harmony: Fire rating). Revit: Fire Rating (väggtyp, ISO01) eller projektparametern FireRating (Ä8, Generic Models)">
+                    <propertySet>
+                        <simpleValue>Pset_CoveringCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>FireRating</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCBOOLEAN" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCovering/prop/Pset_CoveringCommon/IsExternal" cardinality="optional" instructions="Valbar. IsExternal (Harmony: External). Revit: Beräknas av exportören (Function på värdtypen eller placering)">
+                    <propertySet>
+                        <simpleValue>Pset_CoveringCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>IsExternal</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCovering/prop/Pset_CoveringCommon/Status" cardinality="optional" instructions="Valbar. Revit: Phase Created via mappningstabellen (fasen NEW)">
+                    <propertySet>
+                        <simpleValue>Pset_CoveringCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>Status</simpleValue>
+                    </baseName>
+                </property>
+            </requirements>
+        </specification>
+        <specification name="IfcWall – BIM2BOM" ifcVersion="IFC4 IFC4X3_ADD2" description="Testfallsobjekt (BIP.LotNumberID finns). Krav: Tag, typbeteckning och SE:BSAB. Övrigt valbart.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCWALL</simpleValue>
+                    </name>
+                </entity>
+                <property>
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>LotNumberID</simpleValue>
+                    </baseName>
+                </property>
+            </applicability>
+            <requirements>
+                <classification cardinality="required" instructions="Krav. BSAB 96. Revit: ClassificationCode(6)–(9) från Keynote och Assembly Code">
+                    <system>
+                        <simpleValue>SE:BSAB</simpleValue>
+                    </system>
+                </classification>
+                <attribute cardinality="required" instructions="Krav. AuthoringToolId = Revit ElementId, skrivs av Revits IFC-export">
+                    <name>
+                        <simpleValue>Tag</simpleValue>
+                    </name>
+                </attribute>
+                <property dataType="IFCIDENTIFIER" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall/prop/Pset_WallCommon/Reference" cardinality="required" instructions="Krav. Typbeteckning (guide 4.1). Revit: Type Mark via mappningstabellen">
+                    <propertySet>
+                        <simpleValue>Pset_WallCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>Reference</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" cardinality="required" instructions="Urval: testfallsobjekt. Inköpspaket, etikett utan särskild form (SE:BIP). Revit: LotNumberID">
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>LotNumberID</simpleValue>
+                    </baseName>
+                </property>
+                <property cardinality="optional" instructions="Valbar. Processtatus (Harmony: Process Status Code), bärs av BIP.MMI. Revit: MMI">
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>MMI</simpleValue>
+                    </baseName>
+                </property>
+                <property cardinality="optional" instructions="Valbar. Revit: Type Mark via mappningstabellen (samma källa som Reference). Utan mappningen tar exporten Revits Type ID">
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>TypeID</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall/prop/Pset_WallCommon/AcousticRating" cardinality="optional" instructions="Valbar. AcousticRating (Harmony: Acoustical property). Revit: Projektparametern AcousticRating (Ä8, typ). Familjernas Sound Rating är tom">
+                    <propertySet>
+                        <simpleValue>Pset_WallCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>AcousticRating</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall/prop/Pset_WallCommon/FireRating" cardinality="optional" instructions="Valbar. FireRating (Harmony: Fire rating). Revit: Fire Rating (inbyggd typparameter)">
+                    <propertySet>
+                        <simpleValue>Pset_WallCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>FireRating</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCBOOLEAN" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall/prop/Pset_WallCommon/IsExternal" cardinality="optional" instructions="Valbar. IsExternal (Harmony: External). Revit: Function (väggtyp, Exterior/Interior), beräknas av exportören">
+                    <propertySet>
+                        <simpleValue>Pset_WallCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>IsExternal</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCBOOLEAN" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall/prop/Pset_WallCommon/LoadBearing" cardinality="optional" instructions="Valbar. LoadBearing (Harmony: Load-bearing). Revit: Structural (instans, WALL_STRUCTURAL_SIGNIFICANT)">
+                    <propertySet>
+                        <simpleValue>Pset_WallCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>LoadBearing</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCTHERMALTRANSMITTANCEMEASURE" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall/prop/Pset_WallCommon/ThermalTransmittance" cardinality="optional" instructions="Valbar. ThermalTransmittance (Harmony: U-value). Revit: Projektparametern ThermalTransmittance (Ä8, typ, Heat Transfer Coefficient). Inbyggd Thermal Transmittance (U) är skrivskyddad">
+                    <propertySet>
+                        <simpleValue>Pset_WallCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>ThermalTransmittance</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcWall/prop/Pset_WallCommon/Status" cardinality="optional" instructions="Valbar. Revit: Phase Created via mappningstabellen (fasen NEW)">
+                    <propertySet>
+                        <simpleValue>Pset_WallCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>Status</simpleValue>
+                    </baseName>
+                </property>
+            </requirements>
+        </specification>
+        <specification name="IfcColumn – BIM2BOM" ifcVersion="IFC4 IFC4X3_ADD2" description="Testfallsobjekt (BIP.LotNumberID finns). Krav: Tag, typbeteckning och SE:BSAB. Övrigt valbart.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCCOLUMN</simpleValue>
+                    </name>
+                </entity>
+                <property>
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>LotNumberID</simpleValue>
+                    </baseName>
+                </property>
+            </applicability>
+            <requirements>
+                <classification cardinality="required" instructions="Krav. BSAB 96. Revit: ClassificationCode(6)–(9) från Keynote och Assembly Code">
+                    <system>
+                        <simpleValue>SE:BSAB</simpleValue>
+                    </system>
+                </classification>
+                <attribute cardinality="required" instructions="Krav. AuthoringToolId = Revit ElementId, skrivs av Revits IFC-export">
+                    <name>
+                        <simpleValue>Tag</simpleValue>
+                    </name>
+                </attribute>
+                <property dataType="IFCIDENTIFIER" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcColumn/prop/Pset_ColumnCommon/Reference" cardinality="required" instructions="Krav. Typbeteckning (guide 4.1). Revit: Type Mark via mappningstabellen">
+                    <propertySet>
+                        <simpleValue>Pset_ColumnCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>Reference</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" cardinality="required" instructions="Urval: testfallsobjekt. Inköpspaket, etikett utan särskild form (SE:BIP). Revit: LotNumberID">
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>LotNumberID</simpleValue>
+                    </baseName>
+                </property>
+                <property cardinality="optional" instructions="Valbar. Processtatus (Harmony: Process Status Code), bärs av BIP.MMI. Revit: MMI">
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>MMI</simpleValue>
+                    </baseName>
+                </property>
+                <property cardinality="optional" instructions="Valbar. Revit: Type Mark via mappningstabellen (samma källa som Reference). Utan mappningen tar exporten Revits Type ID">
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>TypeID</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcColumn/prop/Pset_ColumnCommon/FireRating" cardinality="optional" instructions="Valbar. FireRating (Harmony: Fire rating). Revit: Projektparametern FireRating (Ä8, typ)">
+                    <propertySet>
+                        <simpleValue>Pset_ColumnCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>FireRating</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCBOOLEAN" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcColumn/prop/Pset_ColumnCommon/IsExternal" cardinality="optional" instructions="Valbar. IsExternal (Harmony: External). Revit: Beräknas av exportören">
+                    <propertySet>
+                        <simpleValue>Pset_ColumnCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>IsExternal</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCBOOLEAN" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcColumn/prop/Pset_ColumnCommon/LoadBearing" cardinality="optional" instructions="Valbar. LoadBearing (Harmony: Load-bearing). Revit: Kategori Structural Columns (alltid bärande)">
+                    <propertySet>
+                        <simpleValue>Pset_ColumnCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>LoadBearing</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcColumn/prop/Pset_ColumnCommon/Status" cardinality="optional" instructions="Valbar. Revit: Phase Created via mappningstabellen (fasen NEW)">
+                    <propertySet>
+                        <simpleValue>Pset_ColumnCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>Status</simpleValue>
+                    </baseName>
+                </property>
+            </requirements>
+        </specification>
+        <specification name="IfcSlab – BIM2BOM" ifcVersion="IFC4 IFC4X3_ADD2" description="Testfallsobjekt (BIP.LotNumberID finns). Krav: Tag, typbeteckning och SE:BSAB. Övrigt valbart.">
+            <applicability minOccurs="0" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCSLAB</simpleValue>
+                    </name>
+                </entity>
+                <property>
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>LotNumberID</simpleValue>
+                    </baseName>
+                </property>
+            </applicability>
+            <requirements>
+                <classification cardinality="required" instructions="Krav. BSAB 96. Revit: ClassificationCode(6)–(9) från Keynote och Assembly Code">
+                    <system>
+                        <simpleValue>SE:BSAB</simpleValue>
+                    </system>
+                </classification>
+                <attribute cardinality="required" instructions="Krav. AuthoringToolId = Revit ElementId, skrivs av Revits IFC-export">
+                    <name>
+                        <simpleValue>Tag</simpleValue>
+                    </name>
+                </attribute>
+                <property dataType="IFCIDENTIFIER" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab/prop/Pset_SlabCommon/Reference" cardinality="required" instructions="Krav. Typbeteckning (guide 4.1). Revit: Type Mark via mappningstabellen">
+                    <propertySet>
+                        <simpleValue>Pset_SlabCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>Reference</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" cardinality="required" instructions="Urval: testfallsobjekt. Inköpspaket, etikett utan särskild form (SE:BIP). Revit: LotNumberID">
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>LotNumberID</simpleValue>
+                    </baseName>
+                </property>
+                <property cardinality="optional" instructions="Valbar. Processtatus (Harmony: Process Status Code), bärs av BIP.MMI. Revit: MMI">
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>MMI</simpleValue>
+                    </baseName>
+                </property>
+                <property cardinality="optional" instructions="Valbar. Revit: Type Mark via mappningstabellen (samma källa som Reference). Utan mappningen tar exporten Revits Type ID">
+                    <propertySet>
+                        <simpleValue>BIP</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>TypeID</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab/prop/Pset_SlabCommon/AcousticRating" cardinality="optional" instructions="Valbar. AcousticRating (Harmony: Acoustical property). Revit: Projektparametern AcousticRating (Ä8, typ). Familjernas Sound Rating är tom">
+                    <propertySet>
+                        <simpleValue>Pset_SlabCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>AcousticRating</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab/prop/Pset_SlabCommon/FireRating" cardinality="optional" instructions="Valbar. FireRating (Harmony: Fire rating). Revit: Projektparametern FireRating (Ä8, typ)">
+                    <propertySet>
+                        <simpleValue>Pset_SlabCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>FireRating</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCBOOLEAN" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab/prop/Pset_SlabCommon/IsExternal" cardinality="optional" instructions="Valbar. IsExternal (Harmony: External). Revit: Function (bjälklagstyp, Exterior/Interior)">
+                    <propertySet>
+                        <simpleValue>Pset_SlabCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>IsExternal</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCBOOLEAN" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab/prop/Pset_SlabCommon/LoadBearing" cardinality="optional" instructions="Valbar. LoadBearing (Harmony: Load-bearing). Revit: Structural (instans, FLOOR_PARAM_IS_STRUCTURAL)">
+                    <propertySet>
+                        <simpleValue>Pset_SlabCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>LoadBearing</simpleValue>
+                    </baseName>
+                </property>
+                <property dataType="IFCLABEL" uri="https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcSlab/prop/Pset_SlabCommon/Status" cardinality="optional" instructions="Valbar. Revit: Phase Created via mappningstabellen (fasen NEW)">
+                    <propertySet>
+                        <simpleValue>Pset_SlabCommon</simpleValue>
+                    </propertySet>
+                    <baseName>
+                        <simpleValue>Status</simpleValue>
+                    </baseName>
+                </property>
+            </requirements>
+        </specification>
+    </specifications>
+</ids>
