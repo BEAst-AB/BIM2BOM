@@ -85,7 +85,7 @@ Full tabell med bSDD-URI och Peppol-fält: [egenskapskontrakt-ifc43.json](egensk
 | F2 | Ska guiden 5.2 skrivas om så att `Reference` bär typbeteckningen (G19)? |
 | F3 | Ska ClassificationCode-parametrarna bytas till Autodesks officiella GUID (G22)? |
 | F4 | Ska geometriavvikelserna mot referensen (G17) bli ett krav? |
-| F5 | Ska meddelandekedjan för TF1 (Order, Order Response, Despatch Advice) byggas om från v2.3-katalogen? |
+| F5 | Besvarad 2026-12-21: TF1-kedjan är byggd om från v2.4-katalogen och godkänd i Peppols validator |
 
 ## 7. Pipelinepåverkan
 
@@ -99,8 +99,7 @@ XSLT:n är uppdaterad till v2.4 och läser IFC 4.3-bärarna. Kontrollerat i `tes
 | OrderableUnit H87 (styck) i stället för MTR (v2.4). Varje rad är ett modellobjekt, så MTK används inte | Gjort, 1237/1237 |
 | CDEGuid används inte | Gjort, 0 i katalogerna |
 | BIP-egenskaperna (LotNumberID, MMI, TypeID) behåller NameCode `SE:BIP-koder` (guide 5.4 punkt 3) | Beslutat |
-| Meddelandekedjan (`make_messages.py`) skriver fortfarande CDEGuid | Öppet (F5) |
+| Meddelandekedjan (`make_messages.py`) skriver GlobalId med bSDD-URI, TypeID och H87 | Gjort 2026-12-21, T01/T76/T16 VALID |
 | Harmony-egenskaper och fönstermått (Dimension WD/HT) | Gjort |
 | Status: bara NEW beställs | Gjort |
 | Description och våningsplan finns inte i IFC 4.3-kontraktet, så de saknas i katalogen | Öppet |
-| Meddelandekedjan för TF1 är byggd på v2.2-katalogen | Öppet (F5) |
