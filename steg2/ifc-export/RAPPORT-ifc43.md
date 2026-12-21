@@ -18,8 +18,8 @@ Export 018 (IFC4X3_ADD2) är grön för alla 1 237 testfallsobjekt i 26 inköpsp
 | Dubbla Pset, LotNumberID utanför testfallen | 0, 0 | iterate_ifc43.py |
 | Manufacturer, GTIN, SerialNumber på testfallsobjekten | 0 skrivna | egen kontroll |
 | IDS 1.0 ([BIM2BOM-steg2-ifc43.ids](BIM2BOM-steg2-ifc43.ids), 5 specifikationer) | 0 fel | ifctester |
-| Catalogue (run_pipeline.py, XSLT v2.3) | 1237 rader i 26 paket, check_catalogue OK | steg2/pipeline |
-| Peppol BIS Catalogue 3.2 (T19) | TF1–TF4 VALID, 0 fel | Peppols validator 2026-12-18 |
+| Catalogue (run_pipeline.py, XSLT v2.4) | 1237 rader i 26 paket, check_catalogue OK | steg2/pipeline |
+| Peppol BIS Catalogue 3.2 (T19) | TF1–TF4 VALID, 0 fel (XSLT v2.4 med GlobalId, bSDD-URI och H87) | Peppols validator 2026-12-21 |
 
 ## 2. Ändringar i Revit-modellen
 

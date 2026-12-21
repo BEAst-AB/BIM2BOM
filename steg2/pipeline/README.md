@@ -60,7 +60,7 @@ Första valideringen gav 1 237 fel, ett per rad: `PEPPOL-T19-R012` (varje artike
 | ThermalTransmittance (D55) | 283 |
 | Dimension WD/HT | 198 fönster |
 
-**Peppols validator (BIS Catalogue 3.2, T19, 2026-12-18): alla fyra VALID**, 0 fel och 0 varningar. Det täcker det som är nytt mot v2.2: `CommodityClassification` (listID ZZZ med `name`), `Dimension` WD/HT och `AdditionalItemProperty` utan `NameCode`.
+**Peppols validator (BIS Catalogue 3.2, T19, 2026-12-18): alla fyra VALID**, 0 fel och 0 varningar. **Omkörd 2026-12-21 med XSLT v2.4** (GlobalId med bSDD-URI i `cbc:ID`, bSDD-URI på Harmony-egenskaperna, OrderableUnit H87): alla fyra VALID. Det täcker det som är nytt mot v2.2: `CommodityClassification` (listID ZZZ med `name`), `Dimension` WD/HT och `AdditionalItemProperty` utan `NameCode`.
 
 TypeDescription, BSABe, BSABwr, StatusConstruction, StoreyName, Appartment och Material ingår inte i IFC 4.3-kontraktet och finns inte längre i katalogen. Meddelandekedjan nedan är byggd på v2.2-katalogen och är inte regenererad.
 
