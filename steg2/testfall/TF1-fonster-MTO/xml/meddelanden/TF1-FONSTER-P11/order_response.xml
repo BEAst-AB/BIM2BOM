@@ -3,7 +3,7 @@
   <cbc:CustomizationID>urn:fdc:peppol.eu:poacc:trns:order_response:3</cbc:CustomizationID>
   <cbc:ProfileID>urn:fdc:peppol.eu:poacc:bis:ordering:3</cbc:ProfileID>
   <cbc:ID>ORS-TF1-FONSTER-P11</cbc:ID>
-  <cbc:IssueDate>2026-11-03</cbc:IssueDate>
+  <cbc:IssueDate>2026-12-21</cbc:IssueDate>
   <cbc:OrderResponseCode>AP</cbc:OrderResponseCode>
   <cbc:DocumentCurrencyCode>SEK</cbc:DocumentCurrencyCode>
   <cac:OrderReference>

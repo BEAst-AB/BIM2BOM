@@ -62,7 +62,7 @@ Första valideringen gav 1 237 fel, ett per rad: `PEPPOL-T19-R012` (varje artike
 
 **Peppols validator (BIS Catalogue 3.2, T19, 2026-12-18): alla fyra VALID**, 0 fel och 0 varningar. **Omkörd 2026-12-21 med XSLT v2.4** (GlobalId med bSDD-URI i `cbc:ID`, bSDD-URI på Harmony-egenskaperna, OrderableUnit H87): alla fyra VALID. Det täcker det som är nytt mot v2.2: `CommodityClassification` (listID ZZZ med `name`), `Dimension` WD/HT och `AdditionalItemProperty` utan `NameCode`.
 
-TypeDescription, BSABe, BSABwr, StatusConstruction, StoreyName, Appartment och Material ingår inte i IFC 4.3-kontraktet och finns inte längre i katalogen. Meddelandekedjan nedan är byggd på v2.2-katalogen och är inte regenererad.
+TypeDescription, BSABe, BSABwr, StatusConstruction, StoreyName, Appartment och Material ingår inte i IFC 4.3-kontraktet och finns inte längre i katalogen. Meddelandekedjan nedan är byggd om från v2.4-katalogen (2026-12-21).
 
 ## Ändringar i XSLT:n (v2.2 → v2.3)
 
@@ -98,7 +98,9 @@ python steg2/pipeline/make_messages.py --tf TF1-fonster-MTO --lot TF1-FONSTER-P1
 
 Ett inköpspaket (LotNumberID) blir en Order. Pilotpaketet `TF1-FONSTER-P11` har 72 rader. Filerna hamnar i `testfall/TF1-fonster-MTO/xml/meddelanden/TF1-FONSTER-P11/`. Parter, org.nummer (Luhn-giltiga platshållare), leveransadress, datum och GTIN är påhittade (G13).
 
-**Peppols validator 2026-11-03: Order 3.4 (T01), Order Response 3.2 (T76) och Despatch Advice 3.2 (T16) är alla VALID.** Första körningen gav fel som rättades:
+**Ombyggd 2026-12-21 från v2.4-katalogen.** Orderraden och följesedelsraden bär `GlobalId` med katalogens bSDD-URI i `cbc:ID` (i stället för `CDEGuid`), `AuthoringToolId` och `TypeID` (guide 7.3). Antalet har enheten H87 (styck), samma som katalogens `OrderableUnit` (tidigare C62). `Item/Name` är typnamnet ur IFC 4.3. Orderdatum 2026-12-21, leverans 2027-01-11–15. **Peppols validator 2026-12-21: Order (T01), Order Response 3.2 (T76) och Despatch Advice 3.2 (T16) är alla VALID**, 0 fel och 0 varningar. Det visar att `cbc:ID` med bSDD-URI godkänns i `AdditionalItemProperty` även i Order och Despatch Advice.
+
+Första versionen (v2.2-katalogen). **Peppols validator 2026-11-03: Order 3.4 (T01), Order Response 3.2 (T76) och Despatch Advice 3.2 (T16) är alla VALID.** Första körningen gav fel som rättades:
 
 | Meddelande | Fel | Åtgärd |
 |---|---|---|
@@ -110,7 +112,7 @@ Ett inköpspaket (LotNumberID) blir en Order. Pilotpaketet `TF1-FONSTER-P11` har
 | Despatch Advice | `DespatchAdviceTypeCode`, `PartyName` och `Item/Description` ryms inte | Borttagna |
 
 **Vad ID-kontraktet visar:**
-- **Order:** `CDEGuid` och `AuthoringToolId` kan bäras som `AdditionalItemProperty` på orderraden.
+- **Order:** `GlobalId` (tidigare `CDEGuid`), `AuthoringToolId` och `TypeID` kan bäras som `AdditionalItemProperty` på orderraden.
 - **Despatch Advice:** samma egenskaper, `ItemInstance/LotIdentification` (LotNumberID) och GTIN (schemeID 0160) godkänns på följesedelsraden.
 - **Order Response:** bär ingen `AdditionalItemProperty` och ingen GTIN. Kopplingen till modellen är orderradens nummer via `OrderLineReference/LineID`. Förslag till AP1: använd GlobalId som orderradens ID, så att nyckeln följer hela kedjan.
 
@@ -119,4 +121,4 @@ Lokalt: de 72 GlobalId i Order och Despatch Advice är identiska, i samma ordnin
 ## Kvar
 
 - `OrderableUnit` per make-process (G11), parter och projektinformation i rubriken (G13)
-- Meddelandekedjan från v2.3-katalogen (orderraderna tappar Description och våningsplan, som inte finns i IFC 4.3-kontraktet)
+- Meddelandekedjan för TF2–TF4 (AP2). TF1-kedjan saknar Description och våningsplan, som inte finns i IFC 4.3-kontraktet

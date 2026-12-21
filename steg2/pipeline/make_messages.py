@@ -2,13 +2,13 @@
 
     python steg2/pipeline/make_messages.py --tf TF1-fonster-MTO --lot TF1-FONSTER-P11
 
-Ett inköpspaket (LotNumberID) blir en Order. Varje katalograd blir en orderrad (antal 1 st, 1:1 med
-modellinstansen). Orderbekräftelsen accepterar alla rader utan ändring och lägger till leverantörens GTIN.
+Ett inköpspaket (LotNumberID) blir en Order. Varje katalograd blir en orderrad (antal 1 styck, H87 som
+katalogens OrderableUnit, 1:1 med modellinstansen). Orderbekräftelsen accepterar alla rader utan ändring och lägger till leverantörens GTIN.
 Följesedeln levererar alla rader och bär GTIN, GlobalId, ElementId och LotNumberID tillbaka.
 
-ID-kontraktet (G5, G6) följer med genom kedjan som cac:AdditionalItemProperty (CDEGuid, AuthoringToolId)
-och cac:ItemInstance/cac:LotIdentification (LotNumberID). Rad-ID i Order = löpnummer, orderradens koppling
-till modellen är CDEGuid.
+ID-kontraktet (G5, G6) följer med genom kedjan som cac:AdditionalItemProperty (GlobalId med katalogens
+bSDD-URI i cbc:ID, AuthoringToolId, TypeID) och cac:ItemInstance/cac:LotIdentification (LotNumberID).
+Rad-ID i Order = löpnummer, orderradens koppling till modellen är GlobalId (katalog v2.4, guide 7.3).
 
 Skriver till testfall/<TF>/xml/meddelanden/<lot>/{order,order_response,despatch_advice}.xml.
 Parterna och GTIN-värdena är platshållare (G13). GTIN får korrekt kontrollsiffra men är påhittade.
@@ -28,10 +28,11 @@ CAC = "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
 CBC = "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
 NS = {"cac": CAC, "cbc": CBC}
 
-ISSUE_DATE = "2026-11-03"
+ISSUE_DATE = "2026-12-21"
 ORDER_DATE = ISSUE_DATE
-DELIVERY_START = "2026-12-01"
-DELIVERY_END = "2026-12-05"
+DELIVERY_START = "2027-01-11"
+DELIVERY_END = "2027-01-15"
+UNIT = "H87"  # styck, samma som katalogens OrderableUnit (guide 5.6 och 7.3)
 ORDER_ID = "ORD-{lot}"
 BUYER = {"endpoint": "5560000001", "name": "Köpare (placeholder)", "city": "Stockholm", "street": "Köparvägen 1", "zip": "11120"}
 SELLER = {"endpoint": "5560000019", "name": "Leverantör (placeholder)", "city": "Nässjö", "street": "Fabriksgatan 2", "zip": "57131"}
@@ -106,12 +107,16 @@ def read_lines(tf_dir, lot):
             continue
         props = {p.findtext("cbc:Name", namespaces=NS): p.findtext("cbc:Value", namespaces=NS)
                  for p in item.findall("cac:AdditionalItemProperty", NS)}
+        gid = [p.find("cbc:ID", NS) for p in item.findall("cac:AdditionalItemProperty", NS)
+               if p.findtext("cbc:Name", namespaces=NS) == "GlobalId"]
         out.append({"guid": l.findtext("cbc:ID", namespaces=NS),
                     "name": item.findtext("cbc:Name", namespaces=NS),
                     "description": item.findtext("cbc:Description", namespaces=NS),
                     "type_id": item.findtext("cac:BuyersItemIdentification/cbc:ID", namespaces=NS),
                     "sellers_id": item.findtext("cac:SellersItemIdentification/cbc:ID", namespaces=NS),
                     "element_id": props.get("AuthoringToolId"),
+                    "type_id_prop": props.get("TypeID"),
+                    "gid_uri": gid[0] if gid and gid[0] is not None else None,
                     "storey": props.get("StoreyName")})
     return out
 
@@ -125,10 +130,18 @@ def item_block(parent, line, with_gtin=False, with_instance=False, lot=None, sli
     sub(sub(item, "cac:SellersItemIdentification"), "cbc:ID", line["sellers_id"])
     if with_gtin:
         sub(sub(item, "cac:StandardItemIdentification"), "cbc:ID", gtin_for(line["type_id"]), schemeID="0160")
-    for name, value in (("CDEGuid", line["guid"]), ("AuthoringToolId", line["element_id"])) if props else ():
+    if props:
         p = sub(item, "cac:AdditionalItemProperty")
-        sub(p, "cbc:Name", name)
-        sub(p, "cbc:Value", value)
+        if line["gid_uri"] is not None:  # bSDD-URI som i katalogen (guide 5.4)
+            u = line["gid_uri"]
+            sub(p, "cbc:ID", u.text, schemeID=u.get("schemeID"), schemeDataURI=u.get("schemeDataURI"))
+        sub(p, "cbc:Name", "GlobalId")
+        sub(p, "cbc:Value", line["guid"])
+        for name, value in (("AuthoringToolId", line["element_id"]), ("TypeID", line["type_id_prop"])):
+            if value:
+                p = sub(item, "cac:AdditionalItemProperty")
+                sub(p, "cbc:Name", name)
+                sub(p, "cbc:Value", value)
     if with_instance:
         sub(sub(sub(item, "cac:ItemInstance"), "cac:LotIdentification"), "cbc:LotNumberID", lot)
     return item
@@ -156,7 +169,7 @@ def make_order(lines, lot):
     for n, line in enumerate(lines, 1):
         li = sub(sub(r, "cac:OrderLine"), "cac:LineItem")
         sub(li, "cbc:ID", n)
-        sub(li, "cbc:Quantity", "1", unitCode="C62")
+        sub(li, "cbc:Quantity", "1", unitCode=UNIT)
         item_block(li, line, with_instance=False)
     return r
 
@@ -187,7 +200,7 @@ def make_despatch(lines, lot):
     for n, line in enumerate(lines, 1):
         dl = sub(r, "cac:DespatchLine")
         sub(dl, "cbc:ID", n)
-        sub(dl, "cbc:DeliveredQuantity", "1", unitCode="C62")
+        sub(dl, "cbc:DeliveredQuantity", "1", unitCode=UNIT)
         sub(sub(dl, "cac:OrderLineReference"), "cbc:LineID", n)
         item_block(dl, line, with_gtin=True, with_instance=True, lot=lot, slim=True)
     return r
